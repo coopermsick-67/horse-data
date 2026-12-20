@@ -1641,6 +1641,54 @@
     }
    }
   },
+  "[\"Turf Archive\",\"2026-12-20\",\"gulfstream-park\",9]": {
+   "source": "https://www.equibase.com/static/chart/summary/GP122026USA-EQB.html",
+   "picks": [
+    "1",
+    "2",
+    "3"
+   ],
+   "finish": [
+    "1",
+    "2",
+    "4"
+   ],
+   "scratches": [],
+   "prices": {
+    "win": {
+     "base": 200,
+     "paid": [
+      540
+     ]
+    },
+    "place": {
+     "base": 200,
+     "paid": [
+      300,
+      220
+     ]
+    },
+    "show": {
+     "base": 200,
+     "paid": [
+      260,
+      210,
+      280
+     ]
+    },
+    "tri": {
+     "base": 50,
+     "paid": [
+      540
+     ],
+     "order": [
+      "1",
+      "2",
+      "4"
+     ]
+    }
+   }
+  },
   "[\"Turf Archive\",\"2026-12-20\",\"oaklawn-park\",1]": {
    "source": "https://www.equibase.com/static/chart/summary/OP122026USA-EQB.html",
    "picks": [
@@ -1831,6 +1879,54 @@
       "8",
       "2",
       "1"
+     ]
+    }
+   }
+  },
+  "[\"Turf Archive\",\"2026-12-20\",\"oaklawn-park\",6]": {
+   "source": "https://www.equibase.com/static/chart/summary/OP122026USA-EQB.html",
+   "picks": [
+    "2",
+    "4",
+    "11"
+   ],
+   "finish": [
+    "9",
+    "10",
+    "3"
+   ],
+   "scratches": [],
+   "prices": {
+    "win": {
+     "base": 200,
+     "paid": [
+      3960
+     ]
+    },
+    "place": {
+     "base": 200,
+     "paid": [
+      1880,
+      1660
+     ]
+    },
+    "show": {
+     "base": 200,
+     "paid": [
+      1000,
+      860,
+      400
+     ]
+    },
+    "tri": {
+     "base": 50,
+     "paid": [
+      75975
+     ],
+     "order": [
+      "9",
+      "10",
+      "3"
      ]
     }
    }
