@@ -8,7 +8,7 @@ const numbers=a=>Array.isArray(a)&&a.every(x=>typeof x==='string'&&/^[1-9]\d?[A-
 const match=(a,b)=>a.every((v,i)=>v===b[i])
 export const key=r=>JSON.stringify([r.source,r.date,r.trackId,r.number])
 function predict(r,t){
- check(r.complete===true&&r.scratchesChecked===true,'Incomplete field or unconfirmed scratch check')
+ check(r.complete===true&&r.scratchesChecked===true,r.reason||'Incomplete field or unconfirmed scratch check')
  const active=r.runners.filter(h=>!h.scratched)
  check(active.length>=3,'Fewer than three starters')
  const cutoff=iso(t),observed=r.observed||cutoff
@@ -45,6 +45,7 @@ export function apply(old,r,t){
  if(a.checked&&stamp(a.checked)>t)throw Error('Clock went backwards')
  const p=a.versions.at(-1)
  if(a.closed&&r.status==='open')return a
+ if(a.results.length&&r.status==='pending')return a
  Object.assign(a,{post:r.post,checked:at,url:r.url,surface:r.surface||a.surface,reason:r.reason||'',score:null})
  if(r.status!=='open'||t>=Math.min(post,stamp(a.firstPost))-60000)a.closed=true
  if(r.status==='cancelled'){a.state='Cancelled';return a}
@@ -71,7 +72,7 @@ export function apply(old,r,t){
   const v=predict(r,t)
   const sig=x=>JSON.stringify([x.field,x.post,x.surface,x.kind,x.picks,x.wps,x.pool])
   if(!p||sig(v)!==sig(p))a.versions.push(v)
-  a.state='Forecast';a.blocked=false
+  a.state='Forecast';a.blocked=false;a.reason=''
  }catch(e){a.state='Pass';a.reason=e.message;a.blocked=true}
  return a
 }

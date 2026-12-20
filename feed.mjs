@@ -51,6 +51,7 @@ export function parseCard(html,trackId,date){
     scratched:marked.includes(program(row))||/\b(?:scr|scratched|scratch)\b/i.test(row.split('>')[0])||/\bSCR\b/i.test(clean(row))}))
    r.complete=r.runners.filter(h=>!h.scratched).length===Number(attr('n'))&&r.runners.every(h=>h.program&&h.name)
    r.scratchesChecked=/no scratches reported/i.test(scratchText)||/R\s*\d+\s*#\s*\d+/i.test(scratchText)
+   if(!r.complete||!r.scratchesChecked)r.reason='Listed '+attr('n')+', read '+r.runners.length+', active '+r.runners.filter(h=>!h.scratched).length+', missing names '+r.runners.filter(h=>!h.name).length+', scratches '+(r.scratchesChecked?'checked':'unconfirmed')
    r.discipline=/\b(?:QH|quarter horse|jumps|steeplechase|hurdle)\b|\b\d{3,4}\s*(?:y|yds|yards)\b/i.test(header)||/los-alamitos/.test(trackId)?'other':'flat_thoroughbred'
   }
   races.push(r)

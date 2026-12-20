@@ -17,6 +17,7 @@ jobs:
         with:
           node-version: 24
       - run: node --test
+      - run: node windows/manage.mjs check
       - name: Check public race-card format
         run: node probe.mjs
         continue-on-error: true
