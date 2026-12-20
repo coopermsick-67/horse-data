@@ -1,9 +1,18 @@
 # MAC Equine · Daily journal
 [2026-12-20](days/2026-12-20.md) · [2026-12-19](days/2026-12-19.md)
-Last check 2026-12-20T05:18:18.112Z UTC · 14/14 track cards · 128 races read.
+Last check 2026-12-20T05:21:32.996Z UTC · 12/12 track cards · 108 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
-2026-12-20   No dated track links found in daily index
+
+## Paper results by day
+
+|Day|Picks|Unresolved|Settled stake|Gross|Net|ROI|Status|
+|---|---|---|---|---|---|---|---|
+|[2026-12-20](days/2026-12-20.md)|70|70|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-19](days/2026-12-19.md)|5|4|$12.00|$13.60|$1.60|13.33%|Pending|
+
+## Accuracy
+
 The first pick counts for win, top two and top three. Covered means any selection won. Pair and exact require the predicted order. Box counts the same three in any order. Only scored races enter rates.
 
 |Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|
