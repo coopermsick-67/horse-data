@@ -1,0 +1,4443 @@
+{
+ "date": "2026-12-19",
+ "stats": {
+  "total": 137,
+  "forecast": 4,
+  "scored": 0,
+  "win": 0,
+  "place": 0,
+  "show": 0,
+  "pair": 0,
+  "exact": 0,
+  "box": 0,
+  "covered": 0,
+  "hits": 0
+ },
+ "races": [
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",8]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-19T05:01:00.000Z",
+   "post": "2026-12-19T05:01:00.000Z",
+   "checked": "2026-12-20T03:50:10.180Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",1]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "8",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T16:40:00.000Z",
+   "post": "2026-12-19T16:40:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-1",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",1]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:00:00.000Z",
+   "post": "2026-12-19T17:00:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",2]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "4",
+      "1"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 10,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:10:00.000Z",
+   "post": "2026-12-19T17:10:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-2",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",1]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "9",
+      "4"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 8,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:20:00.000Z",
+   "post": "2026-12-19T17:20:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-1",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",2]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "5",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:28:00.000Z",
+   "post": "2026-12-19T17:28:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",1]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "3",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:33:00.000Z",
+   "post": "2026-12-19T17:33:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",3]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "3",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:43:00.000Z",
+   "post": "2026-12-19T17:43:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-3",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",2]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "2",
+      "4"
+     ],
+     "scratches": [
+      "7"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:50:00.000Z",
+   "post": "2026-12-19T17:50:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-2",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",3]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "2",
+      "3"
+     ],
+     "scratches": [
+      "4"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T17:56:00.000Z",
+   "post": "2026-12-19T17:56:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",2]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "6",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:03:00.000Z",
+   "post": "2026-12-19T18:03:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",4]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "10",
+      "8",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 52,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:11:00.000Z",
+   "post": "2026-12-19T18:11:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-4",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",3]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "5",
+      "3"
+     ],
+     "scratches": [
+      "1",
+      "4",
+      "6",
+      "8"
+     ],
+     "starters": 4,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:19:00.000Z",
+   "post": "2026-12-19T18:19:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-3",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",4]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "2",
+      "4"
+     ],
+     "scratches": [
+      "3"
+     ],
+     "starters": 5,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:26:00.000Z",
+   "post": "2026-12-19T18:26:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",1]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "1",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:13.163Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:30:00.000Z",
+   "post": "2026-12-19T18:30:00.000Z",
+   "checked": "2026-12-20T03:50:13.163Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",3]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "2",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:33:00.000Z",
+   "post": "2026-12-19T18:33:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",5]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "9",
+      "7"
+     ],
+     "scratches": [
+      "11",
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "starters": 11,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:39:00.000Z",
+   "post": "2026-12-19T18:39:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-5",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",1]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "4",
+      "6"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:45:00.000Z",
+   "post": "2026-12-19T18:45:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",4]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "4",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:51:00.000Z",
+   "post": "2026-12-19T18:51:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-4",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",5]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "7",
+      "4"
+     ],
+     "scratches": [
+      "2",
+      "3"
+     ],
+     "starters": 5,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:55:00.000Z",
+   "post": "2026-12-19T18:55:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",2]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "1",
+      "5"
+     ],
+     "scratches": [
+      "4"
+     ],
+     "starters": 40,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T18:57:00.000Z",
+   "post": "2026-12-19T18:57:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",4]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "7",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:03:00.000Z",
+   "post": "2026-12-19T19:03:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",6]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "5",
+      "3"
+     ],
+     "scratches": [
+      "4",
+      "13"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:08:00.000Z",
+   "post": "2026-12-19T19:08:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-6",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",2]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "5"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 4,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:14:00.000Z",
+   "post": "2026-12-19T19:14:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-2",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",5]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "2"
+     ],
+     "scratches": [
+      "8",
+      "9",
+      "10"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:20:00.000Z",
+   "post": "2026-12-19T19:20:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",6]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "10",
+      "9",
+      "3"
+     ],
+     "scratches": [
+      "13",
+      "14"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:25:00.000Z",
+   "post": "2026-12-19T19:25:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",3]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "2",
+      "1"
+     ],
+     "scratches": [
+      "3"
+     ],
+     "starters": 40,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:27:00.000Z",
+   "post": "2026-12-19T19:27:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",5]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "7",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 20,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:33:00.000Z",
+   "post": "2026-12-19T19:33:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",7]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "4",
+      "7"
+     ],
+     "scratches": [
+      "13"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:39:00.000Z",
+   "post": "2026-12-19T19:39:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-7",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",6]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "1",
+      "5"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:49:00.000Z",
+   "post": "2026-12-19T19:49:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-6",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",3]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "5",
+      "6"
+     ],
+     "scratches": [
+      "3",
+      "4"
+     ],
+     "starters": 4,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:49:00.000Z",
+   "post": "2026-12-19T19:49:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",7]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "3",
+      "4"
+     ],
+     "scratches": [
+      "1",
+      "5",
+      "10"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:55:00.000Z",
+   "post": "2026-12-19T19:55:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",4]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "5",
+      "7"
+     ],
+     "scratches": [
+      "1",
+      "3"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T19:57:00.000Z",
+   "post": "2026-12-19T19:57:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",1]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "4",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:08.191Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:00:00.000Z",
+   "post": "2026-12-19T20:00:00.000Z",
+   "checked": "2026-12-20T03:50:08.191Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",6]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "1",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:04:00.000Z",
+   "post": "2026-12-19T20:04:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",8]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "3",
+      "5"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 8,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:10:00.000Z",
+   "post": "2026-12-19T20:10:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-8",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",7]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "6",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:19:00.000Z",
+   "post": "2026-12-19T20:19:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-7",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",4]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "8",
+      "7"
+     ],
+     "scratches": [
+      "3",
+      "5"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:20:00.000Z",
+   "post": "2026-12-19T20:20:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",8]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "3",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:25:00.000Z",
+   "post": "2026-12-19T20:25:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",2]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "3",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:08.192Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:26:00.000Z",
+   "post": "2026-12-19T20:26:00.000Z",
+   "checked": "2026-12-20T03:50:08.192Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",5]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "2",
+      "10"
+     ],
+     "scratches": [
+      "13",
+      "14"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:28:00.000Z",
+   "post": "2026-12-19T20:28:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",7]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "6",
+      "9"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:35:00.000Z",
+   "post": "2026-12-19T20:35:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",9]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "6",
+      "4"
+     ],
+     "scratches": [
+      "12",
+      "14",
+      "15"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:41:00.000Z",
+   "post": "2026-12-19T20:41:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-9",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",8]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "4",
+      "10"
+     ],
+     "scratches": [
+      "1",
+      "7",
+      "8",
+      "9"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:49:00.000Z",
+   "post": "2026-12-19T20:49:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-8",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",5]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "4",
+      "9"
+     ],
+     "scratches": [
+      "10"
+     ],
+     "starters": 11,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:51:00.000Z",
+   "post": "2026-12-19T20:51:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-5",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",3]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "5",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:08.192Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:54:00.000Z",
+   "post": "2026-12-19T20:54:00.000Z",
+   "checked": "2026-12-20T03:50:08.192Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"laurel-park\",9]",
+   "date": "2026-12-19",
+   "track": "Laurel Park",
+   "trackId": "laurel-park",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "4",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:11.660Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:55:00.000Z",
+   "post": "2026-12-19T20:55:00.000Z",
+   "checked": "2026-12-20T03:50:11.660Z",
+   "url": "https://turfarchive.com/tracks/laurel-park/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",6]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "9",
+      "7"
+     ],
+     "scratches": [
+      "13"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T20:58:00.000Z",
+   "post": "2026-12-19T20:58:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",8]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "13",
+      "2",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:05:00.000Z",
+   "post": "2026-12-19T21:05:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"belmont-park\",10]",
+   "date": "2026-12-19",
+   "track": "Belmont Park",
+   "trackId": "belmont-park",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "9",
+      "12"
+     ],
+     "scratches": [
+      "3",
+      "14",
+      "15",
+      "16"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:11.140Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:11:00.000Z",
+   "post": "2026-12-19T21:11:00.000Z",
+   "checked": "2026-12-20T03:50:11.140Z",
+   "url": "https://turfarchive.com/tracks/belmont-park/2026-12-19/#race-10",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",6]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:17:00.000Z",
+   "post": "2026-12-19T21:17:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",9]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "6",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:19:00.000Z",
+   "post": "2026-12-19T21:19:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-9",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",4]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "3",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:08.192Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:22:00.000Z",
+   "post": "2026-12-19T21:22:00.000Z",
+   "checked": "2026-12-20T03:50:08.192Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-4",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",7]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "8",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:28:00.000Z",
+   "post": "2026-12-19T21:28:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"tampa-bay-downs\",9]",
+   "date": "2026-12-19",
+   "track": "Tampa Bay Downs",
+   "trackId": "tampa-bay-downs",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "5",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:12.657Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:40:00.000Z",
+   "post": "2026-12-19T21:40:00.000Z",
+   "checked": "2026-12-20T03:50:12.657Z",
+   "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",7]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "9",
+      "3"
+     ],
+     "scratches": [
+      "4",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "starters": 10,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:45:00.000Z",
+   "post": "2026-12-19T21:45:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-7",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",5]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "5",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:08.192Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:50:00.000Z",
+   "post": "2026-12-19T21:50:00.000Z",
+   "checked": "2026-12-20T03:50:08.192Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",10]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "7",
+      "6"
+     ],
+     "scratches": [
+      "9"
+     ],
+     "starters": 8,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:51:00.000Z",
+   "post": "2026-12-19T21:51:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-10",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",8]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "7",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T21:58:00.000Z",
+   "post": "2026-12-19T21:58:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",8]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "1",
+      "5"
+     ],
+     "scratches": [
+      "11"
+     ],
+     "starters": 11,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:15:00.000Z",
+   "post": "2026-12-19T22:15:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",6]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "8",
+      "3"
+     ],
+     "scratches": [
+      "1"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:08.192Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:18:00.000Z",
+   "post": "2026-12-19T22:18:00.000Z",
+   "checked": "2026-12-20T03:50:08.192Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-6",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"gulfstream-park\",11]",
+   "date": "2026-12-19",
+   "track": "Gulfstream Park",
+   "trackId": "gulfstream-park",
+   "source": "Turf Archive",
+   "number": 11,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "8",
+      "7"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 8,
+     "at": "2026-12-20T03:50:12.155Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:20:00.000Z",
+   "post": "2026-12-19T22:20:00.000Z",
+   "checked": "2026-12-20T03:50:12.155Z",
+   "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-19/#race-11",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",9]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "5",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:27:00.000Z",
+   "post": "2026-12-19T22:27:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",1]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "6",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:40:00.000Z",
+   "post": "2026-12-19T22:40:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",9]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "9",
+      "12"
+     ],
+     "scratches": [
+      "10",
+      "14",
+      "15",
+      "16"
+     ],
+     "starters": 12,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:45:00.000Z",
+   "post": "2026-12-19T22:45:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-9",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",7]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "7",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:08.192Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:46:00.000Z",
+   "post": "2026-12-19T22:46:00.000Z",
+   "checked": "2026-12-20T03:50:08.192Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",1]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "9",
+      "8"
+     ],
+     "scratches": [
+      "2",
+      "5"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:55:00.000Z",
+   "post": "2026-12-19T22:55:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-1",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"oaklawn-park\",10]",
+   "date": "2026-12-19",
+   "track": "Oaklawn Park",
+   "trackId": "oaklawn-park",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "8",
+      "4"
+     ],
+     "scratches": [
+      "1",
+      "3",
+      "7",
+      "9"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:13.164Z"
+    }
+   ],
+   "firstPost": "2026-12-19T22:57:00.000Z",
+   "post": "2026-12-19T22:57:00.000Z",
+   "checked": "2026-12-20T03:50:13.164Z",
+   "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-19/#race-10",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",1]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "11",
+      "10",
+      "6"
+     ],
+     "scratches": [
+      "3",
+      "4"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:00:00.000Z",
+   "post": "2026-12-19T23:00:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",1]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "4",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:05:00.000Z",
+   "post": "2026-12-19T23:05:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",2]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "9",
+      "10"
+     ],
+     "scratches": [],
+     "starters": 60,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:09:00.000Z",
+   "post": "2026-12-19T23:09:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turf-paradise\",8]",
+   "date": "2026-12-19",
+   "track": "Turf Paradise",
+   "trackId": "turf-paradise",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-19T23:14:00.000Z",
+   "post": "2026-12-19T23:14:00.000Z",
+   "checked": "2026-12-20T03:50:08.193Z",
+   "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-8",
+   "surface": "turf",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",10]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "5",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 12,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:15:00.000Z",
+   "post": "2026-12-19T23:15:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-10",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",2]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "7",
+      "1"
+     ],
+     "scratches": [
+      "8",
+      "12",
+      "14"
+     ],
+     "starters": 11,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:25:00.000Z",
+   "post": "2026-12-19T23:25:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-2",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",2]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "6",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:28:00.000Z",
+   "post": "2026-12-19T23:28:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",2]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "10",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:30:00.000Z",
+   "post": "2026-12-19T23:30:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",3]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "10",
+      "5"
+     ],
+     "scratches": [
+      "11",
+      "12"
+     ],
+     "starters": 10,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:39:00.000Z",
+   "post": "2026-12-19T23:39:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",11]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 11,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "4",
+      "6"
+     ],
+     "scratches": [
+      "3"
+     ],
+     "starters": 5,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:45:00.000Z",
+   "post": "2026-12-19T23:45:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-11",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",3]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:55:00.000Z",
+   "post": "2026-12-19T23:55:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",3]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "6",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 26,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:55:00.000Z",
+   "post": "2026-12-19T23:55:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-3",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",3]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "2"
+     ],
+     "scratches": [
+      "1"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:57:00.000Z",
+   "post": "2026-12-19T23:57:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",1]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "8",
+      "1"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:00:00.000Z",
+   "post": "2026-12-20T00:00:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",4]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "7",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 40,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:08:00.000Z",
+   "post": "2026-12-20T00:08:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"fair-grounds\",12]",
+   "date": "2026-12-19",
+   "track": "Fair Grounds",
+   "trackId": "fair-grounds",
+   "source": "Turf Archive",
+   "number": 12,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "7",
+      "9"
+     ],
+     "scratches": [
+      "1",
+      "5",
+      "6"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:13.635Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:15:00.000Z",
+   "post": "2026-12-20T00:15:00.000Z",
+   "checked": "2026-12-20T03:50:13.635Z",
+   "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-19/#race-12",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",4]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "6",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:20:00.000Z",
+   "post": "2026-12-20T00:20:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",4]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "6",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:24:00.000Z",
+   "post": "2026-12-20T00:24:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-4",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",4]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "1",
+      "4"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 5,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:26:00.000Z",
+   "post": "2026-12-20T00:26:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",1]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "2",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T03:50:08.702Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:30:00.000Z",
+   "post": "2026-12-20T00:30:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",5]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "10",
+      "6",
+      "9"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:33:00.000Z",
+   "post": "2026-12-20T00:33:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",2]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "1",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:34:00.000Z",
+   "post": "2026-12-20T00:34:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",5]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "3",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:45:00.000Z",
+   "post": "2026-12-20T00:45:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",5]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "12",
+      "5"
+     ],
+     "scratches": [
+      "7",
+      "9",
+      "11",
+      "14"
+     ],
+     "starters": 10,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:54:00.000Z",
+   "post": "2026-12-20T00:54:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-5",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",5]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "8",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:55:00.000Z",
+   "post": "2026-12-20T00:55:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",2]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "5",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:08.702Z"
+    }
+   ],
+   "firstPost": "2026-12-20T00:58:00.000Z",
+   "post": "2026-12-20T00:58:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",6]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "4",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:02:00.000Z",
+   "post": "2026-12-20T01:02:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",3]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "3",
+      "11"
+     ],
+     "scratches": [
+      "4",
+      "6"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:05:00.000Z",
+   "post": "2026-12-20T01:05:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",6]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "8",
+      "9"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:10:00.000Z",
+   "post": "2026-12-20T01:10:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",6]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "7",
+      "3"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:24:00.000Z",
+   "post": "2026-12-20T01:24:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",6]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "1",
+      "3"
+     ],
+     "scratches": [
+      "4"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:24:00.000Z",
+   "post": "2026-12-20T01:24:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-6",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",3]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T03:50:08.702Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:26:00.000Z",
+   "post": "2026-12-20T01:26:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",7]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "2",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:35:00.000Z",
+   "post": "2026-12-20T01:35:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",7]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "6",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:36:00.000Z",
+   "post": "2026-12-20T01:36:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",4]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "9",
+      "1"
+     ],
+     "scratches": [
+      "4",
+      "8"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:38:00.000Z",
+   "post": "2026-12-20T01:38:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",1]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 1,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "3",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T03:50:10.179Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:45:00.000Z",
+   "post": "2026-12-20T01:45:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-1",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",7]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "3",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:53:00.000Z",
+   "post": "2026-12-20T01:53:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",4]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "5",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:08.702Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:54:00.000Z",
+   "post": "2026-12-20T01:54:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-4",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",7]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "12"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 11,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:54:00.000Z",
+   "post": "2026-12-20T01:54:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-7",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",8]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "3",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:04:00.000Z",
+   "post": "2026-12-20T02:04:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",8]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:05:00.000Z",
+   "post": "2026-12-20T02:05:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",5]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "1",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:10:00.000Z",
+   "post": "2026-12-20T02:10:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",2]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 2,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "3",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T03:50:10.179Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:13:00.000Z",
+   "post": "2026-12-20T02:13:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",5]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "1",
+      "6"
+     ],
+     "scratches": [],
+     "at": "2026-12-20T03:50:08.702Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:22:00.000Z",
+   "post": "2026-12-20T02:22:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",8]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "5",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:22:00.000Z",
+   "post": "2026-12-20T02:22:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",8]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "7",
+      "2"
+     ],
+     "scratches": [
+      "3"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:24:00.000Z",
+   "post": "2026-12-20T02:24:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-8",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",9]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "9",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:30:00.000Z",
+   "post": "2026-12-20T02:30:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",9]",
+   "date": "2026-12-19",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "9",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:14.101Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:33:00.000Z",
+   "post": "2026-12-20T02:33:00.000Z",
+   "checked": "2026-12-20T03:50:14.101Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",6]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "8",
+      "10"
+     ],
+     "scratches": [
+      "2",
+      "11",
+      "12",
+      "13"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:40:00.000Z",
+   "post": "2026-12-20T02:40:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",3]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "1",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:10.179Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:41:00.000Z",
+   "post": "2026-12-20T02:41:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",6]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T02:50:00.000Z",
+   "post": "2026-12-20T02:50:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",9]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:51:00.000Z",
+   "post": "2026-12-20T02:51:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",9]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "1",
+      "2"
+     ],
+     "scratches": [
+      "3",
+      "4",
+      "8"
+     ],
+     "starters": 8,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:54:00.000Z",
+   "post": "2026-12-20T02:54:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-9",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",10]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "2",
+      "10"
+     ],
+     "scratches": [],
+     "starters": 3,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:00:00.000Z",
+   "post": "2026-12-20T03:00:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-10",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",4]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "6",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 3,
+     "at": "2026-12-20T03:50:10.179Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:09:00.000Z",
+   "post": "2026-12-20T03:09:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-4",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",7]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "4",
+      "11"
+     ],
+     "scratches": [
+      "1",
+      "5",
+      "8",
+      "9"
+     ],
+     "starters": 3,
+     "at": "2026-12-20T03:50:10.671Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:11:00.000Z",
+   "post": "2026-12-20T03:11:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",7]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:18:00.000Z",
+   "post": "2026-12-20T03:18:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",10]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:22:00.000Z",
+   "post": "2026-12-20T03:22:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-10",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",10]",
+   "date": "2026-12-19",
+   "track": "Turfway Park",
+   "trackId": "turfway-park",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "12",
+      "1",
+      "8"
+     ],
+     "scratches": [
+      "4",
+      "14"
+     ],
+     "starters": 3,
+     "at": "2026-12-20T03:50:14.597Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:24:00.000Z",
+   "post": "2026-12-20T03:24:00.000Z",
+   "checked": "2026-12-20T03:50:14.597Z",
+   "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-10",
+   "surface": "synthetic",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",11]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 11,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:25:00.000Z",
+   "post": "2026-12-20T03:25:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-11",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",5]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 5,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:37:00.000Z",
+   "post": "2026-12-20T03:37:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-5",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",8]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:40:00.000Z",
+   "post": "2026-12-20T03:40:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-8",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",8]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:46:00.000Z",
+   "post": "2026-12-20T03:46:00.000Z",
+   "checked": "2026-12-20T03:50:08.702Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-8",
+   "surface": "turf",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",12]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 12,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T03:50:00.000Z",
+   "post": "2026-12-20T03:50:00.000Z",
+   "checked": "2026-12-20T03:50:09.677Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-12",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",11]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 11,
+   "versions": [
+    {
+     "at": "2026-12-20T03:50:09.187Z",
+     "post": "2026-12-20T03:53:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-20T03:50:09.187Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "2",
+      "4",
+      "5"
+     ],
+     "names": [
+      "Heroic Move",
+      "Victory for Vets",
+      "Dimatic"
+     ],
+     "field": [
+      [
+       "2",
+       "Heroic Move",
+       "2/1"
+      ],
+      [
+       "3",
+       "C W Prize",
+       "8/1"
+      ],
+      [
+       "4",
+       "Victory for Vets",
+       "3/1"
+      ],
+      [
+       "5",
+       "Dimatic",
+       "4/1"
+      ],
+      [
+       "6",
+       "Cucamonga",
+       "5/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": "2",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.3141361,
+       0.5791953,
+       0.7880638
+      ],
+      [
+       0.2356021,
+       0.4696887,
+       0.6909327
+      ],
+      [
+       0.1884817,
+       0.3900683,
+       0.6051613
+      ]
+     ]
+    }
+   ],
+   "results": [],
+   "firstPost": "2026-12-20T03:53:00.000Z",
+   "post": "2026-12-20T03:53:00.000Z",
+   "checked": "2026-12-20T03:50:09.187Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-11",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "state": "Forecast",
+   "blocked": false
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",9]",
+   "date": "2026-12-19",
+   "track": "Charles Town",
+   "trackId": "charles-town",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [],
+   "firstPost": "2026-12-20T04:02:00.000Z",
+   "post": "2026-12-20T04:02:00.000Z",
+   "checked": "2026-12-20T03:50:10.671Z",
+   "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-9",
+   "surface": "dirt",
+   "reason": "Incomplete field or unconfirmed scratch check",
+   "score": null,
+   "state": "Pass",
+   "blocked": true
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",6]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [
+    {
+     "at": "2026-12-20T03:50:10.179Z",
+     "post": "2026-12-20T04:05:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-20T03:50:10.179Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "5",
+      "1",
+      "2"
+     ],
+     "names": [
+      "Powerful Wise Lady",
+      "Jo Lee",
+      "Notre Dame"
+     ],
+     "field": [
+      [
+       "1",
+       "Jo Lee",
+       "2/1"
+      ],
+      [
+       "2",
+       "Notre Dame",
+       "9/2"
+      ],
+      [
+       "3",
+       "Caribbean",
+       "8/1"
+      ],
+      [
+       "4",
+       "Fedra",
+       "8/1"
+      ],
+      [
+       "5",
+       "Powerful Wise Lady",
+       "1/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": null,
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ]
+    }
+   ],
+   "results": [],
+   "firstPost": "2026-12-20T04:05:00.000Z",
+   "post": "2026-12-20T04:05:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "state": "Forecast",
+   "blocked": false
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",12]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 12,
+   "versions": [
+    {
+     "at": "2026-12-20T03:50:09.190Z",
+     "post": "2026-12-20T04:26:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-20T03:50:09.190Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "9",
+      "1",
+      "6"
+     ],
+     "names": [
+      "Fate of War",
+      "Social Deception",
+      "Sip It"
+     ],
+     "field": [
+      [
+       "1",
+       "Social Deception",
+       "4/1"
+      ],
+      [
+       "2",
+       "Okie Dokie M",
+       "20/1"
+      ],
+      [
+       "3",
+       "Epsilon",
+       "8/1"
+      ],
+      [
+       "4",
+       "Rifled",
+       "15/1"
+      ],
+      [
+       "5",
+       "Flebotomist",
+       "8/1"
+      ],
+      [
+       "6",
+       "Sip It",
+       "5/1"
+      ],
+      [
+       "7",
+       "Shai A",
+       "10/1"
+      ],
+      [
+       "8",
+       "Double Arrow",
+       "6/1"
+      ],
+      [
+       "9",
+       "Fate of War",
+       "3/1"
+      ],
+      [
+       "10",
+       "House of Embers",
+       "10/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": "9",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1962811,
+       0.3726338,
+       0.5281575
+      ],
+      [
+       0.1570249,
+       0.3072053,
+       0.4487587
+      ],
+      [
+       0.1308541,
+       0.2606785,
+       0.3883954
+      ]
+     ]
+    }
+   ],
+   "results": [],
+   "firstPost": "2026-12-20T04:26:00.000Z",
+   "post": "2026-12-20T04:26:00.000Z",
+   "checked": "2026-12-20T03:50:09.190Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-12",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "state": "Forecast",
+   "blocked": false
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",7]",
+   "date": "2026-12-19",
+   "track": "Los Alamitos Quarter Horse",
+   "trackId": "los-alamitos",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [
+    {
+     "at": "2026-12-20T03:50:10.179Z",
+     "post": "2026-12-20T04:33:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-20T03:50:10.179Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "8",
+      "2",
+      "1"
+     ],
+     "names": [
+      "Mucho Sol",
+      "Revenant Jess",
+      "Cancel Culture"
+     ],
+     "field": [
+      [
+       "1",
+       "Cancel Culture",
+       "5/1"
+      ],
+      [
+       "2",
+       "Revenant Jess",
+       "4/1"
+      ],
+      [
+       "3",
+       "Uptown Bigg Daddy",
+       "10/1"
+      ],
+      [
+       "4",
+       "Golden Warfighter",
+       "6/1"
+      ],
+      [
+       "5",
+       "Lawman 123",
+       "8/1"
+      ],
+      [
+       "6",
+       "Eldominante",
+       "6/1"
+      ],
+      [
+       "7",
+       "Cowboy Legacy 123",
+       "6/1"
+      ],
+      [
+       "8",
+       "Mucho Sol",
+       "3/1"
+      ],
+      [
+       "9",
+       "Ap First Takeoff",
+       "20/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": null,
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ]
+    }
+   ],
+   "results": [],
+   "firstPost": "2026-12-20T04:33:00.000Z",
+   "post": "2026-12-20T04:33:00.000Z",
+   "checked": "2026-12-20T03:50:10.179Z",
+   "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "",
+   "score": null,
+   "state": "Forecast",
+   "blocked": false
+  }
+ ]
+}
