@@ -9,27 +9,27 @@ const tile='<div class="ex-tile"><div class="ex-top"><span class="ex-name">Trife
 const info={finish:['1','2','3'],trackId:'gulfstream-park'}
 const prices=()=>readPrices(tile,rows,info)
 const fake=(order='123')=>({id:'demo',state:'Scored',versions:[{at:'2026-12-19T10:00Z',picks:[...order]}],results:[{finish:info.finish,prices:prices()}]})
-test('first pays all three plus exact ordered trifecta, normalized from 50 cents',()=>{
+test('only WPS affects P&L even on an exact finish',()=>{
  const t=ticket(fake())
- assert.equal(t.stake,700);assert.equal(t.gross,26190);assert.equal(t.net,25490)
- assert.equal(t.legs.tri.back,24690)
+ assert.equal(t.stake,600);assert.equal(t.gross,1500);assert.equal(t.net,900)
+ assert.equal(t.legs.tri,undefined)
  assert.equal(ticket(fake('132')).gross,1500)
- assert.equal(ticket(fake('132')).legs.tri.status,'miss')
+ assert.equal(ticket(fake('132')).net,900)
 })
-test('place and show count cumulatively, fourth loses all four legs',()=>{
- assert.equal(ticket(fake('213')).net,-80)
- assert.equal(ticket(fake('312')).net,-480)
- assert.equal(ticket(fake('423')).net,-700)
+test('place and show count cumulatively, fourth loses all three legs',()=>{
+ assert.equal(ticket(fake('213')).net,20)
+ assert.equal(ticket(fake('312')).net,-380)
+ assert.equal(ticket(fake('423')).net,-600)
 })
 test('missing payoffs, disputed order, pools and cancellation cannot become automatic losses',()=>{
  const r=fake();r.results[0].prices.tri=null
- assert.equal(ticket(r).pending,100);assert.equal(ticket(r).stake,600)
+ assert.equal(ticket(r).pending,0);assert.equal(ticket(r).stake,600)
  r.results[0].prices.show={off:true}
  assert.equal(ticket(r).off,200)
  r.results[0].prices.tri={refund:true}
- assert.equal(ticket(r).refund,100)
- r.state='Review';assert.equal(ticket(r).pending,700)
- r.state='Cancelled';assert.equal(ticket(r).refund,700);assert.equal(ticket(r).roi,null)
+ assert.equal(ticket(r).refund,0)
+ r.state='Review';assert.equal(ticket(r).pending,600)
+ r.state='Cancelled';assert.equal(ticket(r).refund,600);assert.equal(ticket(r).roi,null)
  r.state='Pass';assert.equal(ticket(r),null)
 })
 test('trifecta dividend needs an identifiable base and matching order',()=>{
@@ -41,18 +41,18 @@ test('trifecta dividend needs an identifiable base and matching order',()=>{
 test('one race per ID, aggregate ROI and pending isolated',()=>{
  const win=fake('132'),loss={...fake('412'),id:'other'}
  const p=paper([win,win,loss])
- assert.equal(p.races,2);assert.equal(p.combined.net,100);assert.equal(p.combined.roi,100/14)
- assert.equal(p.wps.gross,1500);assert.equal(p.trifecta.gross,0)
- assert.equal(paper([{...fake(),state:'Pending'}]).combined.verdict,'Pending')
+ assert.equal(p.races,2);assert.equal(p.wps.net,300);assert.equal(p.wps.roi,25)
+ assert.equal(p.wps.gross,1500);assert.equal(p.trifecta,undefined)
+ assert.equal(paper([{...fake(),state:'Pending'}]).wps.verdict,'Pending')
 })
 test('price corrections update the same ticket and preserve prior records',()=>{
  const r=fake();Object.assign(r,{id:JSON.stringify(['feed','2026-12-19','test',1]),date:'2026-12-19',track:'Demo',trackId:'test',source:'feed',number:1,post:'2026-12-19T15:00Z',firstPost:'2026-12-19T15:00Z'})
  r.versions[0].field=info.finish.map(n=>[n,'Demo '+n]);r.results=[]
  const final={...r,status:'final',finish:info.finish,prices:prices()}
  const a=apply(r,final,Date.parse('2026-12-19T15:10Z'))
- final.prices.tri.paid[0]=5000
+ final.prices.win.paid[0]=5000
  const b=apply(a,final,Date.parse('2026-12-19T15:20Z'))
- assert.equal(b.results.length,2);assert.equal(ticket(b).legs.tri.back,10000)
+ assert.equal(b.results.length,2);assert.equal(ticket(b).legs.win.back,5000)
 })
 test('midnight index falls back to explicit dated link',async()=>{
  const db=journal(':memory:'),urls=[]
