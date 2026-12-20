@@ -35,6 +35,7 @@ export function parseCard(html,trackId,date){
   const rows=[...part.matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi)].map(m=>m[0]).filter(x=>/<td\b/i.test(x)&&x.includes('col-pgm'))
   const text=clean(part),header=clean(part.split('</summary>')[0])
   const marked=[...scratchText.matchAll(/\bR\s*(\d+)\s*#\s*(\d+[A-Z]?)/gi)].filter(m=>+m[1]===+num).map(m=>m[2])
+  const reserves=rows.filter(row=>/\b(?:ae|mto)\b/i.test(clean(row.split('class="h-sub"')[0]))||/\b(?:ae|mto)\b/i.test(row.split('>')[0]))
   const final=rows.filter(x=>x.includes('col-fin'))
   if(/cancelled|canceled|no contest/i.test(header))r.status='cancelled'
   else if(/dead[- ]?heat|inquiry|unofficial|objection|disqualifi|\bDQ\b/i.test(text)){r.status='review';r.reason='Stewards or special finish'}
@@ -46,11 +47,14 @@ export function parseCard(html,trackId,date){
   }else if(!['upcoming','open','scheduled'].includes(attr('st'))||/\bOff\b(?! the turf)/.test(header)){
    r.status='pending'
   }else{
-   r.runners=rows.map(row=>({program:program(row),name:getName(row),
+   r.reserves=reserves.map(program).filter(Boolean)
+   r.runners=rows.filter(x=>!reserves.includes(x)).map(row=>({program:program(row),name:getName(row),
     odds:clean(row.match(/<td[^>]*class="[^"]*col-ml[^"]*"[^>]*>([\s\S]*?)<\/td>/i)?.[1]).replace(/\s/g,''),
-    scratched:marked.includes(program(row))||/\b(?:scr|scratched|scratch)\b/i.test(row.split('>')[0])||/\bSCR\b/i.test(clean(row))}))
-   r.complete=r.runners.filter(h=>!h.scratched).length===Number(attr('n'))&&r.runners.every(h=>h.program&&h.name)
-   r.scratchesChecked=/no scratches reported/i.test(scratchText)||/R\s*\d+\s*#\s*\d+/i.test(scratchText)
+    scratched:marked.includes(program(row))||/\b(?:scr|scratched|scratch)\b/i.test(row.split('>')[0])||/\bSCR\b/i.test(clean(row))})).filter(h=>!h.scratched||h.program)
+   const listed=r.runners.filter(h=>!h.scratched).length
+   r.complete=listed===Number(attr('n'))&&r.runners.every(h=>h.program&&h.name)
+   r.scratchesChecked=/no scratches reported/i.test(scratchText)||/R\s*\d+\s+(?:#\s*\d+|[a-z])/i.test(scratchText)
+   if(r.reserves.length)r.note='Also eligible or main-track only · '+r.reserves.join(', ')
    if(!r.complete||!r.scratchesChecked)r.reason='Listed '+attr('n')+', read '+r.runners.length+', active '+r.runners.filter(h=>!h.scratched).length+', missing names '+r.runners.filter(h=>!h.name).length+', scratches '+(r.scratchesChecked?'checked':'unconfirmed')
    r.discipline=/\b(?:QH|quarter horse|jumps|steeplechase|hurdle)\b|\b\d{3,4}\s*(?:y|yds|yards)\b/i.test(header)||/los-alamitos/.test(trackId)?'other':'flat_thoroughbred'
   }

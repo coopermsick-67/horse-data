@@ -21,7 +21,7 @@ function page(date,races,s){
  for(const r of races){
   const v=r.versions.at(-1),s=r.score
   const picks=v?v.picks.map((p,i)=>'#'+p+' '+safe(v.names[i])).join(' · ')+(v.tie?' *':''):'—'
-  const grade=s?(s.win?'Win':s.place?'Second':s.show?'Third':'Miss')+' · '+s.hits+'/3'+(s.exact?' exact':''):r.state+' '+safe(r.reason)
+  const grade=s?(s.win?'Win':s.place?'Second':s.show?'Third':'Miss')+' · '+s.hits+'/3'+(s.exact?' exact':''):r.state+' '+safe(r.reason||r.note)
   output.push('|'+[time(r.post),safe(r.track),r.number,picks,v?.wps?'#'+v.wps:'—',r.results.at(-1)?.finish.join('–')||'—',grade,v?time(v.at):'—'].join('|')+'|')
  }
  return output.join('\n')+'\n'
@@ -34,9 +34,15 @@ for(const d of db.dates()){
 const all=[...new Set([...days,...db.dates()])].sort().reverse()
 const rates=(n,d)=>d?n+'/'+d+' ('+(n/d*100).toFixed(1)+'%)':'—'
 const line=(title,s)=>'|'+[title,s.total,s.forecast,s.scored,...['win','place','show','covered','pair','box','exact'].map(k=>rates(s[k],s.scored))].join('|')+'|'
-const totals={},lines=[]
+const totals={},lines=[],byTrack=new Map()
 for(const d of all){
- const s=JSON.parse(readFileSync(path(d,'json'),'utf8')).stats
+ const {stats:s,races}=JSON.parse(readFileSync(path(d,'json'),'utf8'))
+ for(const r of races){
+  const k=r.track
+  if(!byTrack.has(k))byTrack.set(k,{})
+  const group=byTrack.get(k)
+  for(const [k,v] of Object.entries(summary([r])))group[k]=(group[k]||0)+v
+ }
  for(const [k,v] of Object.entries(s))totals[k]=(totals[k]||0)+v
  lines.push(line('['+d+'](days/'+d+'.md)',s))
  if(d>=today)console.log(d,JSON.stringify(s))
@@ -44,6 +50,6 @@ for(const d of all){
 const nav=[today,ymd(1),ymd(-1)].filter(d=>all.includes(d)).map(d=>'['+d+'](days/'+d+'.md)').join(' · ')
 writeFileSync(join(folder,'README.md'),['# MAC Equine · Daily journal',nav,'Last check '+report.finished+' UTC · '+report.loaded+'/'+report.tracks+' track cards · '+report.seen+' races read.',report.coverage,...report.issues.map(safe),
  'The first pick counts for win, top two and top three. Covered means any selection won. Pair and exact require the predicted order. Box counts the same three in any order. Only scored races enter rates.','',
- '|Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...(all.length?[line('All dates',totals)]:[]),...lines,''].join('\n'))
+ '|Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...(all.length?[line('All dates',totals)]:[]),...lines,'','## All dates by track','','|Track|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...[...byTrack.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([track,s])=>line(safe(track),s)),''].join('\n'))
 db.close()
 if(!report.seen)process.exitCode=2

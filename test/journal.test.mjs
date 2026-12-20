@@ -87,3 +87,9 @@ test('authorized feed support for other meetings',async()=>{
  assert.equal(db.rows(race.date)[0].versions.length,1)
  db.close()
 })
+test('explicit reserves are excluded only when active count reconciles',()=>{
+ const ae=card(false).replace('Horse 5','Horse 5 <span>ae</span>')
+ assert.equal(parseCard(ae,'test-park',race.date).races[0].complete,false)
+ const rec=parseCard(ae.replace('data-n="5"','data-n="4"'),'test-park',race.date).races[0]
+ assert.equal(rec.complete,true);assert.equal(rec.runners.length,4);assert.deepEqual(rec.reserves,['5'])
+})

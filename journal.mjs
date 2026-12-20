@@ -46,11 +46,12 @@ export function apply(old,r,t){
  const p=a.versions.at(-1)
  if(a.closed&&r.status==='open')return a
  if(a.results.length&&r.status==='pending')return a
- Object.assign(a,{post:r.post,checked:at,url:r.url,surface:r.surface||a.surface,reason:r.reason||'',score:null})
+ Object.assign(a,{post:r.post,checked:at,url:r.url,surface:r.surface||a.surface,note:r.note||a.note,reason:r.reason||'',score:null})
  if(r.status!=='open'||t>=Math.min(post,stamp(a.firstPost))-60000)a.closed=true
  if(r.status==='cancelled'){a.state='Cancelled';return a}
  if(r.status==='review'){a.state='Review';return a}
  if(r.status==='final'){
+  if(a.state==='Cancelled'){a.correction=true}
   if(!numbers(r.finish)||r.finish.length!==3||r.disputed){a.state='Review';a.reason='Unclear podium or inquiry';return a}
   const result={finish:r.finish,off:r.off,scratches:r.scratches||[],starters:r.starters,at}
   const prev=a.results.at(-1)
