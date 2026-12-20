@@ -34,3 +34,11 @@ Return the same race identity for a completed race with `status` set to `final`,
 ```
 
 The default cloud workflow always uses its public source. This adapter has no access to your TwinSpires account.
+
+### Optional final dividends
+
+Supply the following prices object on final records to enable the paper ledger. Amounts and bases are integer cents. WPS arrays follow finish order, starting with first place. A trifecta requires an explicit matching order. For a confirmed closed pool use {"off":true} instead of the corresponding price. A confirmed refund uses {"refund":true}. Missing data is pending.
+
+```json
+{"prices":{"win":{"base":200,"paid":[800]},"place":{"base":200,"paid":[400,340]},"show":{"base":200,"paid":[300,280,220]},"tri":{"base":50,"order":["2","1","4"],"paid":[12345]}}}
+```

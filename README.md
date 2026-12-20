@@ -39,15 +39,15 @@ node server.mjs
 
 | Component | Timing | Data |
 | --- | --- | --- |
-| GitHub Actions | Every hour at minute 13 UTC, also minute 43 from 16 through 03 UTC | Private journal branch with one Markdown and one JSON file per meeting date |
+| GitHub Actions | Every hour at minute 13 UTC, also minute 43 from 16 through 04 UTC and 11–12 UTC | Private journal branch with one Markdown and one JSON file per meeting date |
 | Local service | Immediately, then 10 minutes after each refresh completes | SQLite in your Windows profile |
 | Local screen | Every 30 seconds while open | Reads the local database only |
 
-The additional cloud checks run roughly noon to midnight Eastern during daylight time, an hour earlier in winter. Runners can start late. Cloud updates also run when the ingestion code changes. To start one yourself choose **Actions → Daily race journal → Run workflow** on main. To pause cloud collection use the workflow menu and **Disable workflow**. GitHub charges Actions minutes against your account's shared quota. There are 36 scheduled starts per day, or 1,116 over 31 days. Each refresh job has a two-minute timeout. Check usage and set a hard spending budget if appropriate. No paid subscription is required by the code.
+Extra checks cover the hours before the morning and late-night reports. Runners can start late. Cloud updates also run when the ingestion code changes. To start one yourself choose **Actions → Daily race journal → Run workflow** on main. To pause cloud collection use the workflow menu and **Disable workflow**. GitHub charges Actions minutes against your account's shared quota. There are 39 scheduled starts per day, or 1,209 over 31 days. Each refresh job has a two-minute timeout. Check usage and set a hard spending budget if appropriate. No paid subscription is required by the code.
 
 The source is the public [Turf Archive entries index](https://turfarchive.com/entries/) and dated track cards. The source labels its same-day data as Daily Racing Form. It can lag, change markup or omit entire tracks. Coverage counts show the cards discovered and loaded. The service does not have a TwinSpires account-specific feed. International, harness and other meetings or restricted pools may be missing. Compare against the [TwinSpires program](https://www.twinspires.com/) for actual availability. There is no guarantee of live tote prices. Check data permissions before using or sharing records.
 
-The runner checks today's Eastern card, looks ahead after 8 p.m. ET and revisits outstanding races from yesterday until noon ET. Morning-line data is an advance snapshot. Open races get a new version for changes to entrants, prices, conditions or picks. A race locks on a closed status or one minute before the earlier of the initial and current post. A stale or missing board, unverifiable field, coupled interests, short field or ambiguous finish may cause a pass or review. Alternate entries count only when the published active field reconciles. Special finishes and conflicts require review. Old dates outside this window do not update automatically.
+The runner checks today's Eastern card, looks ahead after 8 p.m. ET and revisits outstanding races from yesterday until noon ET. Morning-line data is an advance snapshot. Open races get a new version for changes to entrants, prices, conditions or picks. A race locks on a closed status or one minute before the earlier of the initial and current post. A stale or missing board, unverifiable field, coupled interests, short field or ambiguous finish may cause a pass or review. Alternate entries count only when the published active field reconciles. Special finishes and conflicts require review. Unresolved paper items are retried at 7 a.m., 11 a.m., 5 p.m. and 11 p.m. Eastern during the following seven days.
 
 ## How grading works
 
@@ -63,3 +63,12 @@ The local adapter accepts a consolidated HTTPS JSON feed using [this contract](F
 ## Source
 
 The local runner, frontend, task installer, cloud job, database and tests are included here. The scoring engine files originate from MAC Equine Intelligence Pro 2.1.0 revision `f0db672`. The private plugin and earlier ChatGPT Site remain separate deployments.
+
+## Paper returns
+
+Each ranked race uses the first horse in the last eligible, saved pre-race ranking for a $2 win, $2 place and $2 show simulation. The same saved order also gets one $1 straight trifecta. This includes price-only orders with no separate WPS leader. Exclude unranked races. There is no bankroll, deposit, bet submission or stop based on cumulative returns. The paper plan is $7 per full race.
+
+- A horse in first can collect three legs, second can collect two and third can collect show. The exact trifecta must match the full order. A published 50-cent dividend scales by two to the $1 simulation.
+- The public adapter uses the standard US $2 WPS reporting convention for recognized US tracks where a specific unit is absent. That assumption and provider data require confirmation against official charts before counting verified validation returns. Trifectas require an explicit base and matching order. Missing prices, unidentified tracks with unknown WPS bases, disputes, changed fields or ambiguous scratches can leave a race pending.
+- Totals use integer cents. Settled net equals gross returns including winning stakes minus settled cost. ROI divides net by settled cost. Unavailable legs, pending amounts and refunds are shown separately. The day stays provisional when incomplete. A late correction replaces the settled contribution from the same race and keeps the prior result in its history.
+- Results appear in the journal branch under the race date and in the local dashboard after reinstalling. The scheduled reports start on December 20, 2026. Earlier examples are outside the prospective sample. Single-source results may differ from the independently reconciled report.

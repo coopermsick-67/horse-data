@@ -3,6 +3,7 @@ import {readFileSync,existsSync,mkdirSync} from 'node:fs'
 import {join} from 'node:path'
 import {homedir} from 'node:os'
 import {journal,summary,day,iso} from './journal.mjs'
+import {ticket,paper} from './paper.mjs'
 import {refresh} from './feed.mjs'
 import {fileURLToPath} from 'node:url'
 const home=process.env.MAC_JOURNAL_HOME||join(process.env.LOCALAPPDATA||homedir(),'MACEquine','data')
@@ -39,8 +40,8 @@ else{
     const today=day(Date.now()),date=url.searchParams.get('day')||today
     if(!/^\d{4}-\d\d-\d\d$/.test(date))return send(400,{})
     const rows=db.rows(date)
-    return send(200,{date,today,running,next,dates:db.dates(),report:db.last(),stats:summary(rows),totals:db.totals(),
-     races:rows.map(({versions,...r})=>({...r,versions:versions.map(({field,...v})=>v)}))})
+    return send(200,{date,today,running,next,dates:db.dates(),report:db.last(),paper:paper(rows),stats:summary(rows),totals:db.totals(),
+     races:rows.map(({versions,...r})=>({...r,ticket:ticket({...r,versions}),versions:versions.map(({field,...v})=>v)}))})
    }
    const file=assets.get(url.pathname)
    if(file)return send(200,...file)

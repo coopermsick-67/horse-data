@@ -53,9 +53,9 @@ export function apply(old,r,t){
  if(r.status==='final'){
   if(a.state==='Cancelled'){a.correction=true}
   if(!numbers(r.finish)||r.finish.length!==3||r.disputed){a.state='Review';a.reason='Unclear podium or inquiry';return a}
-  const result={finish:r.finish,off:r.off,scratches:r.scratches||[],starters:r.starters,at}
+  const result={finish:r.finish,off:r.off,scratches:r.scratches||[],starters:r.starters,prices:r.prices,at}
   const prev=a.results.at(-1)
-  if(!prev||JSON.stringify({...prev,at})!==JSON.stringify(result))a.results.push(result)
+  if(!prev||JSON.stringify({...prev,at})!==JSON.stringify(result))a.results.push(structuredClone(result))
   const hold=msg=>{a.state='Review';a.reason=msg;return a}
   if(!p){a.state='Missed';a.reason='No pre-race forecast';return a}
   if(prev&&!match(prev.finish,r.finish)||a.correction){a.correction=true;return hold('Conflicting published finishes')}

@@ -8,7 +8,7 @@ const root=dirname(dirname(fileURLToPath(import.meta.url)))
 const app=join(process.env.LOCALAPPDATA,'MACEquine','app')
 const mode=process.argv[2]
 if(!['install','remove','check'].includes(mode))throw Error('Expected install, remove or check')
-const files=['server.mjs','journal.mjs','feed.mjs','Open-Journal.cmd','Remove-Windows.cmd','windows/manage.mjs',...['web','engine'].flatMap(dir=>readdirSync(join(root,dir)).filter(x=>/\.(mjs|css|html|js)$/.test(x)).map(x=>join(dir,x)))]
+const files=['server.mjs','journal.mjs','feed.mjs','paper.mjs','Open-Journal.cmd','Remove-Windows.cmd','windows/manage.mjs',...['web','engine'].flatMap(dir=>readdirSync(join(root,dir)).filter(x=>/\.(mjs|css|html|js)$/.test(x)).map(x=>join(dir,x)))]
 const ps=String.raw`
 $ErrorActionPreference='Stop'
 $dir=$env:MAC_APP

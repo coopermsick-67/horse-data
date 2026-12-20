@@ -1,3 +1,4 @@
+import {readPrices,ticket} from './paper.mjs'
 import {visible} from './engine/sources.mjs'
 import {day,iso} from './journal.mjs'
 import {check} from './engine/math.mjs'
@@ -42,6 +43,7 @@ export function parseCard(html,trackId,date){
   else if(final.length||/\bFinal\b/.test(header)){
    if(/\bFinal\b/.test(header)&&final.length===3&&final.every((x,i)=>clean(x).startsWith(['1st','2nd','3rd'][i]))){
     r.status='final';r.finish=final.map(program);r.finishNames=final.map(getName);r.scratches=marked
+    r.prices=readPrices(part,final,r)
     r.starters=+(text.match(/(\d+) starters?\b/i)?.[1]||attr('n'))||undefined
    }else{r.status='review';r.reason='No single final top three'}
   }else if(!['upcoming','open','scheduled'].includes(attr('st'))||/\bOff\b(?! the turf)/.test(header)){
@@ -94,13 +96,23 @@ export async function refresh(db,{read=get,clock=Date.now,config={},pause=ms=>ne
   const hour=Number(toET.format(start).slice(0,2))
   for(const d of [today,...(hour>=20?[tomorrow]:[])]){
    try{
-    const ids=discover(await read(base+'/entries/'+(d===today?'':d+'/')),d)
+    let ids
+    if(d===today){
+     const index=await read(base+'/entries/')
+     try{ids=discover(index,d)}catch{ids=discover(await read(base+'/entries/'+d+'/'),d)}
+    }else ids=discover(await read(base+'/entries/'+d+'/'),d)
     ids.forEach(id=>add(d,id))
    }catch(e){issue(d,e)}
   }
-  for(const d of [today,yesterday]){
+  // Revisit overnight charts and unresolved tickets without changing the race day.
+  const retry=hour===7||hour===11||hour===17||hour===23
+  const older=retry?db.dates().filter(d=>d<yesterday&&d>=day(Date.parse(today+'T12:00Z')-7*86400000)):[]
+  for(const d of [today,yesterday,...older]){
    for(const race of db.rows(d)){
-    if(race.source==='Turf Archive'&&(d===today||(race.state==='Pending'||race.state==='Forecast'||race.state==='Pass'||race.state==='Review'||(race.state==='Missed'&&!race.results.length))&&hour<12))add(d,race.trackId)
+    if(race.source!=='Turf Archive')continue
+    const unpaid=ticket(race)?.pending>0
+    const last=d===yesterday
+    if(d===today || (last&&hour<12&&(unpaid||!race.results.length)) || (retry&&unpaid))add(d,race.trackId)
    }
   }
   report.tracks=plans.size
