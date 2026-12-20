@@ -28,30 +28,6 @@
    "net": 1420,
    "roi": 64.54545454545455,
    "verdict": "Pending"
-  },
-  "trifecta": {
-   "stake": 400,
-   "gross": 0,
-   "refund": 0,
-   "pending": 100,
-   "off": 0,
-   "hit": 0,
-   "settled": 4,
-   "net": -400,
-   "roi": -100,
-   "verdict": "Pending"
-  },
-  "combined": {
-   "stake": 2600,
-   "gross": 3620,
-   "refund": 0,
-   "pending": 900,
-   "off": 0,
-   "hit": 11,
-   "settled": 15,
-   "net": 1020,
-   "roi": 39.23076923076923,
-   "verdict": "Pending"
   }
  },
  "races": [
