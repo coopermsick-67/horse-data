@@ -32,23 +32,38 @@ export function readPrices(part,rows,r){
  }else if(!tiles.length&&/\bno trifecta (?:pool|wagering|betting)\b/i.test(visible(part)))out.tri={off:true}
  return out
 }
-const keys=columns
-function leg(r,v,k){
- const n=200
- const outcome=(status,back=0)=>({status,stake:n,back})
- const result=r.results.at(-1),q=result?.prices?.[k]
- if(k==='show'&&v.pool==='unavailable')return outcome('off')
- if(r.state==='Cancelled')return outcome('refund',n)
- if(r.state==='Review'||r.blocked)return outcome('pending')
- if(r.state!=='Scored'||!result)return outcome('pending')
- if(q?.off===true)return outcome('off')
- if(q?.refund===true)return outcome('refund',n)
- const pos=result.finish.indexOf(v.picks[0]),rank=columns.indexOf(k)
- const hit=pos>=0&&pos<=rank
- if(!q||!Number.isSafeInteger(q.base)||q.base<=0||!Array.isArray(q.paid)||q.paid.length!==rank+1||!q.paid.every(x=>Number.isSafeInteger(x)&&x>0))return outcome('pending')
- if(!hit)return outcome('miss')
- const gross=q.paid[pos]*n/q.base
- return Number.isSafeInteger(gross)?outcome('hit',gross):outcome('pending')
+export const labels={win:'Win $6',wp:'Win/place $3 each',wps:'WPS $2 each',box:'Box 6 × $1',combined:'WPS + box $12'}
+const keys=Object.keys(labels)
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b)
+const valid=a=>Array.isArray(a)&&a.length===3&&new Set(a).size===3&&a.every(x=>/^\d+[A-Z]?$/.test(x))
+export function withChart(r,c){
+ if(!c||!valid(c.finish)||!same(c.picks,r.versions.at(-1)?.picks)||r.state==='Cancelled')return r
+ const prior=r.results.at(-1)
+ const conflict=prior&&(!same(c.finish,prior.finish)||Object.keys(c.prices).some(k=>{
+  const p=prior.prices?.[k],q=c.prices[k]
+  return p&&(p.off||p.refund||p.paid?.some((v,i)=>v*q.base!==q.paid[i]*p.base))
+ }))
+ if(conflict||r.correction||r.blocked||r.state==='Review'&&!['Field changed after forecast','Starter count changed'].includes(r.reason))
+  return {...r,state:'Review',reason:'Check paper evidence'}
+ return {...r,state:'Scored',results:[c],chart:c.source}
+}
+function leg(r,v,k,n){
+ const done=(status,back=0)=>({status,stake:n,back})
+ const x=r.results.at(-1),q=x?.prices?.[k],box=k==='tri'
+ if(k==='show'&&v.pool==='unavailable')return done('off')
+ if(r.state==='Cancelled')return done('refund')
+ const fieldReview=r.state==='Review'&&['Field changed after forecast','Starter count changed'].includes(r.reason)
+ if(r.blocked||r.correction||!valid(x?.finish)||!(r.state==='Scored'||fieldReview))return done('pending')
+ if(q?.off)return done('off')
+ const scratched=(box?v.picks:[v.picks[0]]).some(p=>x.scratches?.includes(p))
+ if(x.finish.some(p=>x.scratches?.includes(p)))return done('pending')
+ if(q?.refund||scratched)return done('refund')
+ if(fieldReview)return done('pending')
+ const rank=box?0:columns.indexOf(k),pos=box?0:x.finish.indexOf(v.picks[0])
+ if(!q||!Number.isSafeInteger(q.base)||q.base<=0||!Array.isArray(q.paid)||q.paid.length!==rank+1||!q.paid.every(x=>Number.isSafeInteger(x)&&x>0)||box&&!same(q.order,x.finish))return done('pending')
+ if(box?!v.picks.every(p=>x.finish.includes(p)):pos<0||pos>rank)return done('miss')
+ const gross=q.paid[pos]*(box?100:n)/q.base
+ return Number.isSafeInteger(gross)?done('hit',gross):done('pending')
 }
 function total(legs){
  const x={stake:0,gross:0,refund:0,pending:0,off:0,hit:0,settled:0}
@@ -65,24 +80,43 @@ function total(legs){
 }
 export function ticket(r){
  const v=r.versions.at(-1)
- if(!v||v.picks?.length!==3||new Set(v.picks).size!==3||r.state==='Missed'||r.state==='Pass')return null
- const legs=Object.fromEntries(keys.map(k=>[k,leg(r,v,k)]))
- return {at:v.at,first:v.picks[0],order:v.picks,designated:v.wps===v.picks[0],legs,...total(Object.values(legs))}
+ if(!valid(v?.picks)||['Missed','Pass'].includes(r.state))return null
+ const play=(n,count)=>columns.slice(0,count).map(k=>leg(r,v,k,n))
+ const wps=play(200,3),box=[leg(r,v,'tri',600)]
+ const parts={win:play(600,1),wp:play(300,2),wps,box,combined:[...wps,...box]}
+ return {at:v.at,first:v.picks[0],order:v.picks,designated:v.wps===v.picks[0],legs:Object.fromEntries(columns.map((k,i)=>[k,wps[i]])),...total(wps),parts}
+}
+function aggregate(parts){
+ const a=total(parts.flat())
+ let balance=0,peak=0,drawdown=0,streak=0,longest=0,profitable=0,hits=0,count=0,partial=0,full=0
+ for(const legs of parts){
+  const t=total(legs)
+  if(!t.stake)continue
+  if(t.pending){partial++;continue}
+  count++;if(!t.off&&!t.refund)full++
+  if(t.gross>0)hits++
+  if(t.net>0)profitable++
+  balance+=t.net;peak=Math.max(peak,balance);drawdown=Math.max(drawdown,peak-balance)
+  streak=t.net<0?streak+1:0;longest=Math.max(longest,streak)
+ }
+ return {...a,count,full,partial,hits,profitable,drawdown,longest,nextReview:[500,1000,2500].find(n=>n>full)??null}
 }
 export function paper(races){
- const tickets=[...new Map(races.map(r=>[r.id,r])).values()].map(ticket).filter(Boolean)
- const sum=keys=>total(tickets.flatMap(t=>keys.map(k=>t.legs[k])))
- return {races:tickets.length,baseline:tickets.filter(t=>!t.designated).length,unresolved:tickets.filter(t=>t.pending>0).length,
-  wps:sum(columns)}
+ const unique=[...new Map(races.map(r=>[r.id,r])).values()].sort((a,b)=>Date.parse(a.post)-Date.parse(b.post)||a.id.localeCompare(b.id))
+ const ts=unique.map(ticket).filter(Boolean)
+ const matched=ts.filter(t=>{const x=total(t.parts.combined);return x.stake===1200&&!x.pending})
+ const sum=list=>Object.fromEntries(keys.map(k=>[k,aggregate(list.map(t=>t.parts[k]))]))
+ return {races:ts.length,baseline:ts.filter(t=>!t.designated).length,unresolved:ts.filter(t=>total(t.parts.combined).pending).length,skipped:unique.length-ts.length,...sum(ts),matched:sum(matched)}
+}
+export function netCells(r){
+ const t=ticket(r)
+ return keys.map(k=>{if(!t)return '—';const x=total(t.parts[k]);return x.pending?'Pending':x.stake?money(x.net)+(x.refund?'*':''):x.refund?'Refund':'—'})
 }
 export function paperLines(races){
- const p=paper(races),x=p.wps
- const detail=(label,t)=>'|'+[label,t.hit,money(t.stake),money(t.gross),money(t.refund),money(t.net),t.roi==null?'—':t.roi.toFixed(2)+'%',money(t.pending),money(t.off)].join('|')+'|'
- return ['## Paper results · '+x.verdict,'',p.races+' ranked races · '+p.baseline+' without a separate WPS leader · '+(races.length-p.races)+' skipped · '+p.unresolved+' unresolved.',
- 'First pick at $2 each to win, place and show. Each race counts once. WPS hits count paid legs.','',
- '|Paper test|Hits|Settled stake|Gross back|Refunds|Settled net|ROI|Pending stake|Unavailable|','|---|---|---|---|---|---|---|---|---|',
- detail('Win / place / show',p.wps),'',
- 'Figures use published payouts and the standard $2 US WPS convention where applicable. Single-source paper results are provisional. Refunds and open items are outside settled ROI.','',
- '### By track','','|Track|Hits|Settled stake|Gross back|Refunds|Settled net|ROI|Pending stake|Unavailable|','|---|---|---|---|---|---|---|---|---|',
- ...[...new Set(races.map(r=>r.track))].sort().map(track=>detail(track.replace(/[|<>\r\n]/g,' '),paper(races.filter(r=>r.track===track)).wps)),'']
+ const p=paper(races)
+ const table=['|Strategy|Settled races|Paid|Profitable|Stake|Gross|Refund|Net|ROI|Pending|Off|Max drawdown|Longest loss streak|','|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+ const rows=(b,label='')=>keys.map(k=>{const x=b[k];return '|'+[label+labels[k],x.count,x.hits,x.profitable,money(x.stake),money(x.gross),money(x.refund),money(x.net),x.roi==null?'—':x.roi.toFixed(2)+'%',money(x.pending),money(x.off),money(x.drawdown),x.longest].join('|')+'|'})
+ return ['## Five paper strategies · '+(p.unresolved?'Provisional':'Settled'),'',
+ p.races+' rankings · '+p.baseline+' without a separate WPS leader · '+p.skipped+' skipped · '+p.unresolved+' unresolved.',
+ 'Separate scenarios using the same first pick and top three. Do not add rows. Box pays once in any order. Gross includes winning stakes. ROI excludes refunds, pending and unavailable amounts. Partial tickets contribute settled legs only to money totals. Counts and streaks use closed active tickets in post order. Single-source figures remain provisional.','',...table,...rows(p),'','### Matched full tickets · '+p.matched.combined.count,'',...table,...rows(p.matched),'','### By track','',...table,...[...new Set(races.map(r=>r.track))].sort().flatMap(track=>rows(paper(races.filter(r=>r.track===track)),track.replace(/[|<>\r\n]/g,' ')+' · ')),'']
 }

@@ -110,7 +110,7 @@ export async function refresh(db,{read=get,clock=Date.now,config={},pause=ms=>ne
   for(const d of [today,yesterday,...older]){
    for(const race of db.rows(d)){
     if(race.source!=='Turf Archive')continue
-    const unpaid=ticket(race)?.pending>0
+    const unpaid=(ticket(race)?.parts.combined.some(l=>l.status==='pending')??false)
     const last=d===yesterday
     if(d===today || (last&&hour<12&&(unpaid||!race.results.length)) || (retry&&unpaid))add(d,race.trackId)
    }
@@ -129,3 +129,4 @@ export async function refresh(db,{read=get,clock=Date.now,config={},pause=ms=>ne
  report.finished=iso(clock());db.log(report)
  return report
 }
+

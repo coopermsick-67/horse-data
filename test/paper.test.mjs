@@ -9,7 +9,7 @@ const tile='<div class="ex-tile"><div class="ex-top"><span class="ex-name">Trife
 const info={finish:['1','2','3'],trackId:'gulfstream-park'}
 const prices=()=>readPrices(tile,rows,info)
 const fake=(order='123')=>({id:'demo',state:'Scored',versions:[{at:'2026-12-19T10:00Z',picks:[...order]}],results:[{finish:info.finish,prices:prices()}]})
-test('only WPS affects P&L even on an exact finish',()=>{
+test('WPS identity is preserved alongside separate strategies',()=>{
  const t=ticket(fake())
  assert.equal(t.stake,600);assert.equal(t.gross,1500);assert.equal(t.net,900)
  assert.equal(t.legs.tri,undefined)
@@ -61,4 +61,18 @@ test('midnight index falls back to explicit dated link',async()=>{
  }})
  assert.equal(out.tracks,1);assert.ok(urls[1].endsWith('/entries/2026-12-20/'))
  db.close()
+})
+test('five strategies use the right units and box pays once in any order',()=>{
+ for(const x of ['123','132','213','231','312','321'])assert.equal(paper([fake(x)]).box.gross,24690)
+ const a=paper([fake('132')])
+ assert.deepEqual([a.win.gross,a.wp.gross,a.wps.gross,a.box.gross,a.combined.gross],[2400,1800,1500,24690,26190])
+ assert.equal(a.combined.stake,1200)
+ const r=fake('413');r.results[0].scratches=['4']
+ assert.equal(paper([r]).combined.refund,1200)
+ r.versions[0].picks=['1','4','3']
+ const b=paper([r])
+ assert.equal(b.box.refund,600);assert.equal(b.combined.net,900);assert.equal(b.matched.win.count,0)
+ r.results[0].scratches=[];r.results[0].prices.tri=null
+ const c=paper([r])
+ assert.equal(c.combined.pending,600);assert.equal(c.combined.partial,1);assert.equal(c.wps.net,900)
 })
