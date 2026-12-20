@@ -1,0 +1,4 @@
+{
+  "name":"mac-equine-journal","private":true,"type":"module","version":"2.1.1",
+  "engines":{"node":">=24"},"scripts":{"start":"node server.mjs","test":"node --test","refresh":"node server.mjs --once"}
+}

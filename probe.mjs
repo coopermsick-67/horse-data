@@ -1,20 +1,16 @@
-// Optional provider compatibility diagnostic. No accounts, private data or prediction writes.
+// Public source compatibility diagnostic. No accounts or writes.
 const base="https://turfarchive.com"
-const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date())
+const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(Date.now()+86400000)
 async function read(path) {
  const r=await fetch(base+path,{signal:AbortSignal.timeout(14000),redirect:'error'})
  console.log(path,r.status)
  if(!r.ok)throw Error('Source unavailable')
  return r.text()
 }
-const index=await read('/entries/')
-const paths=[...new Set([...index.matchAll(/href=["'](?:https:\/\/turfarchive\.com)?(\/tracks\/[\w-]+\/\d{4}-\d\d-\d\d\/)/gi)].map(m=>m[1]))]
-console.log('ET date',date,'First track',paths[0],'Available cards',paths.length)
-for (const path of [paths.find(x=>x.includes(date)),paths.filter(x=>x.includes(date)).at(-1)].filter(Boolean)) {
- const html=await read(path)
- const rows=Array.from(html.matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi),m=>m[0])
- console.log('tables',rows.length,'header',html.match(/.{0,60}\bR1\b.{0,125}/)?.[0])
- for (const row of [rows.find(t=>t.includes('1st')),rows.find(t=>/lb/.test(t)&&/\/1\b/.test(t))]) {
-   if (row) console.log('Row layout',row.replace(/\s+/g,' ').replace(/href="[^"]*"/g,'').slice(0,1100))
- }
-}
+const html=(await read('/tracks/gulfstream-park/'+date+'/')).replace(/\s+/g,' ')
+const i=html.indexOf('class="col-pgm pgm"')
+console.log('HEADER',html.slice(i-1750,i).replace(/<svg.*?<\/svg>/g,''))
+console.log('LINE',html.slice(i,html.indexOf('</tr>',i)).slice(-590))
+console.log('SCR',html.match(/<tr [^>]*scr[^>]*>.{0,290}/i)?.[0])
+const j=html.indexOf('<h1')
+console.log("HEADING",html.slice(j,j+340))

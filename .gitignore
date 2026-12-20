@@ -1,0 +1,6 @@
+.data/
+*.sqlite*
+*.log
+.env*
+settings.json
+node_modules/
