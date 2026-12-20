@@ -32,9 +32,9 @@ export function readPrices(part,rows,r){
  }else if(!tiles.length&&/\bno trifecta (?:pool|wagering|betting)\b/i.test(visible(part)))out.tri={off:true}
  return out
 }
-const keys=['win','place','show','tri']
+const keys=columns
 function leg(r,v,k){
- const n=k==='tri'?100:200
+ const n=200
  const outcome=(status,back=0)=>({status,stake:n,back})
  const result=r.results.at(-1),q=result?.prices?.[k]
  if(k==='show'&&v.pool==='unavailable')return outcome('off')
@@ -43,12 +43,11 @@ function leg(r,v,k){
  if(r.state!=='Scored'||!result)return outcome('pending')
  if(q?.off===true)return outcome('off')
  if(q?.refund===true)return outcome('refund',n)
- const tri=k==='tri',pos=result.finish.indexOf(v.picks[0]),rank=columns.indexOf(k)
- const hit=tri?v.picks.every((p,i)=>p===result.finish[i]):pos>=0&&pos<=rank
- if(!q||!Number.isSafeInteger(q.base)||q.base<=0||!Array.isArray(q.paid)||q.paid.length!==(tri?1:rank+1)||!q.paid.every(x=>Number.isSafeInteger(x)&&x>0))return outcome('pending')
- if(tri&&q.order?.join('-')!==result.finish.join('-'))return outcome('pending')
+ const pos=result.finish.indexOf(v.picks[0]),rank=columns.indexOf(k)
+ const hit=pos>=0&&pos<=rank
+ if(!q||!Number.isSafeInteger(q.base)||q.base<=0||!Array.isArray(q.paid)||q.paid.length!==rank+1||!q.paid.every(x=>Number.isSafeInteger(x)&&x>0))return outcome('pending')
  if(!hit)return outcome('miss')
- const gross=q.paid[tri?0:pos]*n/q.base
+ const gross=q.paid[pos]*n/q.base
  return Number.isSafeInteger(gross)?outcome('hit',gross):outcome('pending')
 }
 function total(legs){
@@ -74,16 +73,16 @@ export function paper(races){
  const tickets=[...new Map(races.map(r=>[r.id,r])).values()].map(ticket).filter(Boolean)
  const sum=keys=>total(tickets.flatMap(t=>keys.map(k=>t.legs[k])))
  return {races:tickets.length,baseline:tickets.filter(t=>!t.designated).length,unresolved:tickets.filter(t=>t.pending>0).length,
-  wps:sum(columns),trifecta:sum(['tri']),combined:sum(keys)}
+  wps:sum(columns)}
 }
 export function paperLines(races){
- const p=paper(races),x=p.combined
+ const p=paper(races),x=p.wps
  const detail=(label,t)=>'|'+[label,t.hit,money(t.stake),money(t.gross),money(t.refund),money(t.net),t.roi==null?'—':t.roi.toFixed(2)+'%',money(t.pending),money(t.off)].join('|')+'|'
  return ['## Paper results · '+x.verdict,'',p.races+' ranked races · '+p.baseline+' without a separate WPS leader · '+(races.length-p.races)+' skipped · '+p.unresolved+' unresolved.',
- 'First pick at $2 each to win, place and show. One $1 straight trifecta on the saved order. Each race counts once. WPS hits count paid legs.','',
+ 'First pick at $2 each to win, place and show. Each race counts once. WPS hits count paid legs.','',
  '|Paper test|Hits|Settled stake|Gross back|Refunds|Settled net|ROI|Pending stake|Unavailable|','|---|---|---|---|---|---|---|---|---|',
- detail('Win / place / show',p.wps),detail('Straight trifecta',p.trifecta),detail('Combined',x),'',
- 'Figures use published payouts and the standard $2 US WPS convention where applicable. Trifectas scale from the listed base. Single-source paper results are provisional. Refunds and open items are outside settled ROI.','',
+ detail('Win / place / show',p.wps),'',
+ 'Figures use published payouts and the standard $2 US WPS convention where applicable. Single-source paper results are provisional. Refunds and open items are outside settled ROI.','',
  '### By track','','|Track|Hits|Settled stake|Gross back|Refunds|Settled net|ROI|Pending stake|Unavailable|','|---|---|---|---|---|---|---|---|---|',
- ...[...new Set(races.map(r=>r.track))].sort().map(track=>detail(track.replace(/[|<>\r\n]/g,' '),paper(races.filter(r=>r.track===track)).combined)),'']
+ ...[...new Set(races.map(r=>r.track))].sort().map(track=>detail(track.replace(/[|<>\r\n]/g,' '),paper(races.filter(r=>r.track===track)).wps)),'']
 }
