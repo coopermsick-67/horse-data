@@ -3,15 +3,15 @@
  "stats": {
   "total": 137,
   "forecast": 5,
-  "scored": 0,
-  "win": 0,
-  "place": 0,
-  "show": 0,
+  "scored": 2,
+  "win": 2,
+  "place": 2,
+  "show": 2,
   "pair": 0,
   "exact": 0,
-  "box": 0,
-  "covered": 0,
-  "hits": 0
+  "box": 1,
+  "covered": 2,
+  "hits": 4
  },
  "races": [
   {
@@ -1071,7 +1071,7 @@
    ],
    "firstPost": "2026-12-19T20:00:00.000Z",
    "post": "2026-12-19T20:00:00.000Z",
-   "checked": "2026-12-20T03:55:25.597Z",
+   "checked": "2026-12-20T05:18:16.224Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1256,7 +1256,7 @@
    ],
    "firstPost": "2026-12-19T20:26:00.000Z",
    "post": "2026-12-19T20:26:00.000Z",
-   "checked": "2026-12-20T03:55:25.599Z",
+   "checked": "2026-12-20T05:18:16.225Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1450,7 +1450,7 @@
    ],
    "firstPost": "2026-12-19T20:54:00.000Z",
    "post": "2026-12-19T20:54:00.000Z",
-   "checked": "2026-12-20T03:55:25.599Z",
+   "checked": "2026-12-20T05:18:16.225Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1667,7 +1667,7 @@
    ],
    "firstPost": "2026-12-19T21:22:00.000Z",
    "post": "2026-12-19T21:22:00.000Z",
-   "checked": "2026-12-20T03:55:25.599Z",
+   "checked": "2026-12-20T05:18:16.225Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-4",
    "surface": "turf",
    "reason": "No pre-race forecast",
@@ -1794,7 +1794,7 @@
    ],
    "firstPost": "2026-12-19T21:50:00.000Z",
    "post": "2026-12-19T21:50:00.000Z",
-   "checked": "2026-12-20T03:55:25.599Z",
+   "checked": "2026-12-20T05:18:16.225Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1920,7 +1920,7 @@
    ],
    "firstPost": "2026-12-19T22:18:00.000Z",
    "post": "2026-12-19T22:18:00.000Z",
-   "checked": "2026-12-20T03:55:25.600Z",
+   "checked": "2026-12-20T05:18:16.225Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-6",
    "surface": "turf",
    "reason": "No pre-race forecast",
@@ -2077,7 +2077,7 @@
    ],
    "firstPost": "2026-12-19T22:46:00.000Z",
    "post": "2026-12-19T22:46:00.000Z",
-   "checked": "2026-12-20T03:55:25.600Z",
+   "checked": "2026-12-20T05:18:16.225Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2174,11 +2174,21 @@
      ],
      "starters": 9,
      "at": "2026-12-20T03:50:09.187Z"
+    },
+    {
+     "finish": [
+      "11",
+      "10",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T05:18:17.170Z"
     }
    ],
    "firstPost": "2026-12-19T23:00:00.000Z",
    "post": "2026-12-19T23:00:00.000Z",
-   "checked": "2026-12-20T03:55:26.589Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2204,11 +2214,23 @@
      "scratches": [],
      "starters": 7,
      "at": "2026-12-20T03:50:09.677Z"
+    },
+    {
+     "finish": [
+      "1",
+      "4",
+      "3"
+     ],
+     "scratches": [
+      "7"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T05:18:17.646Z"
     }
    ],
    "firstPost": "2026-12-19T23:05:00.000Z",
    "post": "2026-12-19T23:05:00.000Z",
-   "checked": "2026-12-20T03:55:27.369Z",
+   "checked": "2026-12-20T05:18:17.646Z",
    "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2350,8 +2372,8 @@
     }
    ],
    "firstPost": "2026-12-19T23:28:00.000Z",
-   "post": "2026-12-19T23:28:00.000Z",
-   "checked": "2026-12-20T03:55:26.589Z",
+   "post": "2026-12-19T23:29:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2377,11 +2399,23 @@
      "scratches": [],
      "starters": 9,
      "at": "2026-12-20T03:50:09.677Z"
+    },
+    {
+     "finish": [
+      "5",
+      "10",
+      "8"
+     ],
+     "scratches": [
+      "4"
+     ],
+     "starters": 9,
+     "at": "2026-12-20T05:18:17.646Z"
     }
    ],
    "firstPost": "2026-12-19T23:30:00.000Z",
-   "post": "2026-12-19T23:30:00.000Z",
-   "checked": "2026-12-20T03:55:27.369Z",
+   "post": "2026-12-19T23:29:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
    "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2455,36 +2489,6 @@
    "state": "Missed"
   },
   {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",3]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 3,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "7",
-      "4",
-      "1"
-     ],
-     "scratches": [],
-     "starters": 8,
-     "at": "2026-12-20T03:50:09.677Z"
-    }
-   ],
-   "firstPost": "2026-12-19T23:55:00.000Z",
-   "post": "2026-12-19T23:55:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-3",
-   "surface": "dirt",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"turfway-park\",3]",
    "date": "2026-12-19",
    "track": "Turfway Park",
@@ -2515,6 +2519,36 @@
    "state": "Missed"
   },
   {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",3]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 3,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-19T23:55:00.000Z",
+   "post": "2026-12-19T23:57:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",3]",
    "date": "2026-12-19",
    "track": "Remington Park",
@@ -2534,11 +2568,21 @@
      ],
      "starters": 6,
      "at": "2026-12-20T03:50:09.187Z"
+    },
+    {
+     "finish": [
+      "7",
+      "4",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T05:18:17.170Z"
     }
    ],
    "firstPost": "2026-12-19T23:57:00.000Z",
-   "post": "2026-12-19T23:57:00.000Z",
-   "checked": "2026-12-20T03:55:26.589Z",
+   "post": "2026-12-19T23:58:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2570,7 +2614,7 @@
    ],
    "firstPost": "2026-12-20T00:00:00.000Z",
    "post": "2026-12-20T00:00:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.111Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2663,8 +2707,8 @@
     }
    ],
    "firstPost": "2026-12-20T00:20:00.000Z",
-   "post": "2026-12-20T00:20:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
+   "post": "2026-12-20T00:22:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
    "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2722,11 +2766,21 @@
      ],
      "starters": 5,
      "at": "2026-12-20T03:50:09.187Z"
+    },
+    {
+     "finish": [
+      "6",
+      "1",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T05:18:17.170Z"
     }
    ],
    "firstPost": "2026-12-20T00:26:00.000Z",
-   "post": "2026-12-20T00:26:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
+   "post": "2026-12-20T00:27:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2756,7 +2810,7 @@
    ],
    "firstPost": "2026-12-20T00:30:00.000Z",
    "post": "2026-12-20T00:30:00.000Z",
-   "checked": "2026-12-20T03:55:26.096Z",
+   "checked": "2026-12-20T05:18:16.702Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2816,7 +2870,7 @@
    ],
    "firstPost": "2026-12-20T00:34:00.000Z",
    "post": "2026-12-20T00:34:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.111Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2845,8 +2899,8 @@
     }
    ],
    "firstPost": "2026-12-20T00:45:00.000Z",
-   "post": "2026-12-20T00:45:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
+   "post": "2026-12-20T00:48:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
    "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2910,8 +2964,8 @@
     }
    ],
    "firstPost": "2026-12-20T00:55:00.000Z",
-   "post": "2026-12-20T00:55:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
+   "post": "2026-12-20T00:56:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2941,7 +2995,7 @@
    ],
    "firstPost": "2026-12-20T00:58:00.000Z",
    "post": "2026-12-20T00:58:00.000Z",
-   "checked": "2026-12-20T03:55:26.096Z",
+   "checked": "2026-12-20T05:18:16.702Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3004,7 +3058,7 @@
    ],
    "firstPost": "2026-12-20T01:05:00.000Z",
    "post": "2026-12-20T01:05:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.111Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3033,41 +3087,9 @@
     }
    ],
    "firstPost": "2026-12-20T01:10:00.000Z",
-   "post": "2026-12-20T01:10:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
+   "post": "2026-12-20T01:17:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
    "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-6",
-   "surface": "dirt",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",6]",
-   "date": "2026-12-19",
-   "track": "Remington Park",
-   "trackId": "remington-park",
-   "source": "Turf Archive",
-   "number": 6,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "4",
-      "7",
-      "3"
-     ],
-     "scratches": [
-      "6"
-     ],
-     "starters": 7,
-     "at": "2026-12-20T03:50:09.187Z"
-    }
-   ],
-   "firstPost": "2026-12-20T01:24:00.000Z",
-   "post": "2026-12-20T01:24:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
-   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-6",
    "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
@@ -3107,6 +3129,48 @@
    "state": "Missed"
   },
   {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",6]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 6,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "7",
+      "3"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T03:50:09.187Z"
+    },
+    {
+     "finish": [
+      "4",
+      "7",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T05:18:17.170Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:24:00.000Z",
+   "post": "2026-12-20T01:25:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-6",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",3]",
    "date": "2026-12-19",
    "track": "Sam Houston",
@@ -3128,38 +3192,8 @@
    ],
    "firstPost": "2026-12-20T01:26:00.000Z",
    "post": "2026-12-20T01:26:00.000Z",
-   "checked": "2026-12-20T03:55:26.096Z",
+   "checked": "2026-12-20T05:18:16.702Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-3",
-   "surface": "dirt",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",7]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 7,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "4",
-      "2",
-      "6"
-     ],
-     "scratches": [],
-     "starters": 6,
-     "at": "2026-12-20T03:50:09.677Z"
-    }
-   ],
-   "firstPost": "2026-12-20T01:35:00.000Z",
-   "post": "2026-12-20T01:35:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
@@ -3221,7 +3255,7 @@
    ],
    "firstPost": "2026-12-20T01:38:00.000Z",
    "post": "2026-12-20T01:38:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.111Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3251,7 +3285,7 @@
    ],
    "firstPost": "2026-12-20T01:45:00.000Z",
    "post": "2026-12-20T01:45:00.000Z",
-   "checked": "2026-12-20T03:55:27.846Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3260,60 +3294,42 @@
    "state": "Missed"
   },
   {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",7]",
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",7]",
    "date": "2026-12-19",
-   "track": "Remington Park",
-   "trackId": "remington-park",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
    "source": "Turf Archive",
    "number": 7,
    "versions": [],
    "results": [
     {
      "finish": [
-      "1",
-      "3",
-      "7"
-     ],
-     "scratches": [],
-     "starters": 9,
-     "at": "2026-12-20T03:50:09.187Z"
-    }
-   ],
-   "firstPost": "2026-12-20T01:53:00.000Z",
-   "post": "2026-12-20T01:53:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
-   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-7",
-   "surface": "dirt",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",4]",
-   "date": "2026-12-19",
-   "track": "Sam Houston",
-   "trackId": "sam-houston",
-   "source": "Turf Archive",
-   "number": 4,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "1",
-      "5",
+      "4",
+      "2",
       "6"
      ],
      "scratches": [],
-     "starters": 7,
-     "at": "2026-12-20T03:50:08.702Z"
+     "starters": 6,
+     "at": "2026-12-20T03:50:09.677Z"
+    },
+    {
+     "finish": [
+      "4",
+      "2",
+      "6"
+     ],
+     "scratches": [
+      "1"
+     ],
+     "starters": 6,
+     "at": "2026-12-20T05:18:17.646Z"
     }
    ],
-   "firstPost": "2026-12-20T01:54:00.000Z",
-   "post": "2026-12-20T01:54:00.000Z",
-   "checked": "2026-12-20T03:55:26.096Z",
-   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-4",
-   "surface": "turf",
+   "firstPost": "2026-12-20T01:35:00.000Z",
+   "post": "2026-12-20T01:47:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-7",
+   "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
@@ -3352,6 +3368,66 @@
    "state": "Missed"
   },
   {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"sam-houston\",4]",
+   "date": "2026-12-19",
+   "track": "Sam Houston",
+   "trackId": "sam-houston",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "5",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "at": "2026-12-20T03:50:08.702Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:54:00.000Z",
+   "post": "2026-12-20T01:54:00.000Z",
+   "checked": "2026-12-20T05:18:16.703Z",
+   "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-4",
+   "surface": "turf",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",7]",
+   "date": "2026-12-19",
+   "track": "Remington Park",
+   "trackId": "remington-park",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "3",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T03:50:09.187Z"
+    }
+   ],
+   "firstPost": "2026-12-20T01:53:00.000Z",
+   "post": "2026-12-20T01:54:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
+   "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"delta-downs\",8]",
    "date": "2026-12-19",
    "track": "Delta Downs",
@@ -3382,36 +3458,6 @@
    "state": "Missed"
   },
   {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",8]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 8,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "7",
-      "4",
-      "3"
-     ],
-     "scratches": [],
-     "starters": 10,
-     "at": "2026-12-20T03:50:09.677Z"
-    }
-   ],
-   "firstPost": "2026-12-20T02:05:00.000Z",
-   "post": "2026-12-20T02:05:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-8",
-   "surface": "dirt",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",5]",
    "date": "2026-12-19",
    "track": "Charles Town",
@@ -3433,7 +3479,7 @@
    ],
    "firstPost": "2026-12-20T02:10:00.000Z",
    "post": "2026-12-20T02:10:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.112Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3463,8 +3509,38 @@
    ],
    "firstPost": "2026-12-20T02:13:00.000Z",
    "post": "2026-12-20T02:13:00.000Z",
-   "checked": "2026-12-20T03:55:27.847Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-2",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",8]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 8,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "4",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:05:00.000Z",
+   "post": "2026-12-20T02:17:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-8",
    "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
@@ -3492,7 +3568,7 @@
    ],
    "firstPost": "2026-12-20T02:22:00.000Z",
    "post": "2026-12-20T02:22:00.000Z",
-   "checked": "2026-12-20T03:55:26.096Z",
+   "checked": "2026-12-20T05:18:16.703Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3521,8 +3597,8 @@
     }
    ],
    "firstPost": "2026-12-20T02:22:00.000Z",
-   "post": "2026-12-20T02:22:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
+   "post": "2026-12-20T02:23:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-8",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3557,36 +3633,6 @@
    "checked": "2026-12-20T03:55:32.125Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-19/#race-8",
    "surface": "synthetic",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",9]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 9,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "5",
-      "9",
-      "6"
-     ],
-     "scratches": [],
-     "starters": 10,
-     "at": "2026-12-20T03:50:09.677Z"
-    }
-   ],
-   "firstPost": "2026-12-20T02:30:00.000Z",
-   "post": "2026-12-20T02:30:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-9",
-   "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
@@ -3649,7 +3695,7 @@
    ],
    "firstPost": "2026-12-20T02:40:00.000Z",
    "post": "2026-12-20T02:40:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.112Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-6",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3679,8 +3725,38 @@
    ],
    "firstPost": "2026-12-20T02:41:00.000Z",
    "post": "2026-12-20T02:41:00.000Z",
-   "checked": "2026-12-20T03:55:27.847Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-3",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",9]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 9,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "9",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T03:50:09.677Z"
+    }
+   ],
+   "firstPost": "2026-12-20T02:30:00.000Z",
+   "post": "2026-12-20T02:45:00.000Z",
+   "checked": "2026-12-20T05:18:17.646Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-9",
    "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
@@ -3695,13 +3771,24 @@
    "source": "Turf Archive",
    "number": 6,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "5",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T05:18:16.703Z"
+    }
+   ],
    "firstPost": "2026-12-20T02:50:00.000Z",
    "post": "2026-12-20T02:50:00.000Z",
-   "checked": "2026-12-20T03:50:08.702Z",
+   "checked": "2026-12-20T05:18:16.703Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-6",
    "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -3727,8 +3814,8 @@
     }
    ],
    "firstPost": "2026-12-20T02:51:00.000Z",
-   "post": "2026-12-20T02:51:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
+   "post": "2026-12-20T02:52:00.000Z",
+   "checked": "2026-12-20T05:18:17.170Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-9",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3771,36 +3858,6 @@
    "state": "Missed"
   },
   {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",10]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 10,
-   "versions": [],
-   "results": [
-    {
-     "finish": [
-      "8",
-      "2",
-      "10"
-     ],
-     "scratches": [],
-     "starters": 3,
-     "at": "2026-12-20T03:50:09.677Z"
-    }
-   ],
-   "firstPost": "2026-12-20T03:00:00.000Z",
-   "post": "2026-12-20T03:00:00.000Z",
-   "checked": "2026-12-20T03:55:27.370Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-10",
-   "surface": "dirt",
-   "reason": "No pre-race forecast",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",4]",
    "date": "2026-12-19",
    "track": "Los Alamitos Quarter Horse",
@@ -3818,11 +3875,21 @@
      "scratches": [],
      "starters": 3,
      "at": "2026-12-20T03:50:10.179Z"
+    },
+    {
+     "finish": [
+      "5",
+      "6",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T05:18:15.758Z"
     }
    ],
    "firstPost": "2026-12-20T03:09:00.000Z",
    "post": "2026-12-20T03:09:00.000Z",
-   "checked": "2026-12-20T03:55:27.847Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3853,12 +3920,67 @@
      ],
      "starters": 3,
      "at": "2026-12-20T03:50:10.671Z"
+    },
+    {
+     "finish": [
+      "6",
+      "4",
+      "11"
+     ],
+     "scratches": [
+      "1",
+      "5",
+      "8",
+      "9"
+     ],
+     "starters": 7,
+     "at": "2026-12-20T05:18:18.112Z"
     }
    ],
    "firstPost": "2026-12-20T03:11:00.000Z",
    "post": "2026-12-20T03:11:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.112Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-7",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",10]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 10,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "2",
+      "10"
+     ],
+     "scratches": [],
+     "starters": 3,
+     "at": "2026-12-20T03:50:09.677Z"
+    },
+    {
+     "finish": [
+      "8",
+      "2",
+      "10"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T05:18:17.647Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:00:00.000Z",
+   "post": "2026-12-20T03:13:00.000Z",
+   "checked": "2026-12-20T05:18:17.647Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-10",
    "surface": "dirt",
    "reason": "No pre-race forecast",
    "score": null,
@@ -3873,13 +3995,24 @@
    "source": "Turf Archive",
    "number": 7,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "2",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T05:18:16.703Z"
+    }
+   ],
    "firstPost": "2026-12-20T03:18:00.000Z",
    "post": "2026-12-20T03:18:00.000Z",
-   "checked": "2026-12-20T03:50:08.702Z",
+   "checked": "2026-12-20T05:18:16.703Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-7",
    "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -3892,13 +4025,24 @@
    "source": "Turf Archive",
    "number": 10,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "3",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "at": "2026-12-20T05:18:17.171Z"
+    }
+   ],
    "firstPost": "2026-12-20T03:22:00.000Z",
-   "post": "2026-12-20T03:22:00.000Z",
-   "checked": "2026-12-20T03:50:09.187Z",
+   "post": "2026-12-20T03:23:00.000Z",
+   "checked": "2026-12-20T05:18:17.171Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-10",
    "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -3937,25 +4081,6 @@
    "state": "Missed"
   },
   {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",11]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 11,
-   "versions": [],
-   "results": [],
-   "firstPost": "2026-12-20T03:25:00.000Z",
-   "post": "2026-12-20T03:25:00.000Z",
-   "checked": "2026-12-20T03:50:09.677Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-11",
-   "surface": "dirt",
-   "reason": "",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",5]",
    "date": "2026-12-19",
    "track": "Los Alamitos Quarter Horse",
@@ -3963,13 +4088,24 @@
    "source": "Turf Archive",
    "number": 5,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "at": "2026-12-20T05:18:15.758Z"
+    }
+   ],
    "firstPost": "2026-12-20T03:37:00.000Z",
    "post": "2026-12-20T03:37:00.000Z",
-   "checked": "2026-12-20T03:50:10.179Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-5",
    "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -3982,13 +4118,54 @@
    "source": "Turf Archive",
    "number": 8,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "2",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "at": "2026-12-20T05:18:18.112Z"
+    }
+   ],
    "firstPost": "2026-12-20T03:40:00.000Z",
    "post": "2026-12-20T03:40:00.000Z",
-   "checked": "2026-12-20T03:50:10.671Z",
+   "checked": "2026-12-20T05:18:18.112Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-8",
    "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",11]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 11,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "10",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "at": "2026-12-20T05:18:17.647Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:25:00.000Z",
+   "post": "2026-12-20T03:44:00.000Z",
+   "checked": "2026-12-20T05:18:17.647Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-11",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -4001,32 +4178,24 @@
    "source": "Turf Archive",
    "number": 8,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "3",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 3,
+     "at": "2026-12-20T05:18:16.703Z"
+    }
+   ],
    "firstPost": "2026-12-20T03:46:00.000Z",
    "post": "2026-12-20T03:46:00.000Z",
-   "checked": "2026-12-20T03:50:08.702Z",
+   "checked": "2026-12-20T05:18:16.703Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-19/#race-8",
    "surface": "turf",
-   "reason": "",
-   "score": null,
-   "closed": true,
-   "state": "Missed"
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",12]",
-   "date": "2026-12-19",
-   "track": "Evangeline Downs",
-   "trackId": "evangeline-downs",
-   "source": "Turf Archive",
-   "number": 12,
-   "versions": [],
-   "results": [],
-   "firstPost": "2026-12-20T03:50:00.000Z",
-   "post": "2026-12-20T03:50:00.000Z",
-   "checked": "2026-12-20T03:50:09.677Z",
-   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-12",
-   "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -4106,15 +4275,40 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "6",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T05:18:17.171Z"
+    }
+   ],
    "firstPost": "2026-12-20T03:53:00.000Z",
-   "post": "2026-12-20T03:53:00.000Z",
-   "checked": "2026-12-20T03:52:05.018Z",
+   "post": "2026-12-20T03:54:00.000Z",
+   "checked": "2026-12-20T05:18:17.171Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-11",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Pending",
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": true,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
    "blocked": false,
    "closed": true
   },
@@ -4193,16 +4387,38 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "2",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "at": "2026-12-20T05:18:15.758Z"
+    }
+   ],
    "firstPost": "2026-12-20T04:05:00.000Z",
    "post": "2026-12-20T04:05:00.000Z",
-   "checked": "2026-12-20T03:55:27.847Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-6",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 3,
+    "pair": false,
+    "box": true,
+    "exact": false,
+    "wps": null
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"charles-town\",9]",
@@ -4299,17 +4515,65 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "9",
+      "2"
+     ],
+     "scratches": [
+      "8",
+      "12"
+     ],
+     "starters": 3,
+     "at": "2026-12-20T05:18:18.112Z"
+    }
+   ],
    "firstPost": "2026-12-20T04:02:00.000Z",
    "post": "2026-12-20T04:09:00.000Z",
-   "checked": "2026-12-20T03:55:28.327Z",
+   "checked": "2026-12-20T05:18:18.112Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-9",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
+   "state": "Review",
    "blocked": false,
-   "note": "Also eligible or main-track only · 11"
+   "note": "Also eligible or main-track only · 11",
+   "closed": true
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-19\",\"evangeline-downs\",12]",
+   "date": "2026-12-19",
+   "track": "Evangeline Downs",
+   "trackId": "evangeline-downs",
+   "source": "Turf Archive",
+   "number": 12,
+   "versions": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "7",
+      "2"
+     ],
+     "scratches": [
+      "3",
+      "9"
+     ],
+     "starters": 8,
+     "at": "2026-12-20T05:18:17.647Z"
+    }
+   ],
+   "firstPost": "2026-12-20T03:50:00.000Z",
+   "post": "2026-12-20T04:16:00.000Z",
+   "checked": "2026-12-20T05:18:17.647Z",
+   "url": "https://turfarchive.com/tracks/evangeline-downs/2026-12-19/#race-12",
+   "surface": "dirt",
+   "reason": "No pre-race forecast",
+   "score": null,
+   "closed": true,
+   "state": "Missed"
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"remington-park\",12]",
@@ -4414,13 +4678,14 @@
    "results": [],
    "firstPost": "2026-12-20T04:26:00.000Z",
    "post": "2026-12-20T04:26:00.000Z",
-   "checked": "2026-12-20T03:55:26.590Z",
+   "checked": "2026-12-20T05:18:17.171Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-12",
    "surface": "dirt",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-19\",\"los-alamitos\",7]",
@@ -4520,13 +4785,14 @@
    "results": [],
    "firstPost": "2026-12-20T04:33:00.000Z",
    "post": "2026-12-20T04:33:00.000Z",
-   "checked": "2026-12-20T03:55:27.848Z",
+   "checked": "2026-12-20T05:18:15.758Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   }
  ]
 }

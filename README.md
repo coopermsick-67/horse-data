@@ -1,15 +1,16 @@
 # MAC Equine · Daily journal
-[2026-12-19](days/2026-12-19.md) · [2026-12-20](days/2026-12-20.md)
-Last check 2026-12-20T03:55:35.996Z UTC · 22/22 track cards · 208 races read.
+[2026-12-20](days/2026-12-20.md) · [2026-12-19](days/2026-12-19.md)
+Last check 2026-12-20T05:18:18.112Z UTC · 14/14 track cards · 128 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
+2026-12-20   No dated track links found in daily index
 The first pick counts for win, top two and top three. Covered means any selection won. Pair and exact require the predicted order. Box counts the same three in any order. Only scored races enter rates.
 
 |Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|
 |---|---|---|---|---|---|---|---|---|---|---|
-|All dates|208|75|0|—|—|—|—|—|—|—|
+|All dates|208|75|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|0/2 (0.0%)|1/2 (50.0%)|0/2 (0.0%)|
 |[2026-12-20](days/2026-12-20.md)|71|70|0|—|—|—|—|—|—|—|
-|[2026-12-19](days/2026-12-19.md)|137|5|0|—|—|—|—|—|—|—|
+|[2026-12-19](days/2026-12-19.md)|137|5|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|0/2 (0.0%)|1/2 (50.0%)|0/2 (0.0%)|
 
 ## All dates by track
 
@@ -22,10 +23,10 @@ The first pick counts for win, top two and top three. Covered means any selectio
 |Fair Grounds|20|8|0|—|—|—|—|—|—|—|
 |Gulfstream Park|21|10|0|—|—|—|—|—|—|—|
 |Laurel Park|17|8|0|—|—|—|—|—|—|—|
-|Los Alamitos Quarter Horse|16|10|0|—|—|—|—|—|—|—|
+|Los Alamitos Quarter Horse|16|10|1|1/1 (100.0%)|1/1 (100.0%)|1/1 (100.0%)|1/1 (100.0%)|0/1 (0.0%)|1/1 (100.0%)|0/1 (0.0%)|
 |Mahoning Valley|8|8|0|—|—|—|—|—|—|—|
 |Oaklawn Park|20|9|0|—|—|—|—|—|—|—|
-|Remington Park|12|2|0|—|—|—|—|—|—|—|
+|Remington Park|12|2|1|1/1 (100.0%)|1/1 (100.0%)|1/1 (100.0%)|1/1 (100.0%)|0/1 (0.0%)|0/1 (0.0%)|0/1 (0.0%)|
 |Sam Houston|8|0|0|—|—|—|—|—|—|—|
 |Tampa Bay Downs|9|0|0|—|—|—|—|—|—|—|
 |Turf Paradise|8|0|0|—|—|—|—|—|—|—|
