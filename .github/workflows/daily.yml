@@ -1,0 +1,45 @@
+name: Daily race journal
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 * * * *'
+    - cron: '43 0-3,16-23 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily.yml','feed.mjs','journal.mjs','cloud.mjs']
+concurrency:
+  group: journal-writer
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Load private ledger and publish the next revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "MAC journal"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin journal >/dev/null; then
+            git fetch --depth=1 origin refs/heads/journal
+            git worktree add --detach "$RUNNER_TEMP/ledger" FETCH_HEAD
+          else
+            git worktree add --orphan -b journal "$RUNNER_TEMP/ledger"
+          fi
+          rc=0
+          node cloud.mjs "$RUNNER_TEMP/ledger" || rc=$?
+          if [[ "$rc" != 0 && "$rc" != 2 ]]; then exit "$rc"; fi
+          cd "$RUNNER_TEMP/ledger"
+          git add -- README.md days
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh race journal $(date -u +%FT%TZ)"
+            git push origin HEAD:refs/heads/journal
+          fi
+          exit "$rc"

@@ -11,3 +11,6 @@ for(const date of db.dates()){
 }
 db.close()
 if(!report.seen)throw Error('No cards')
+const date=day(Date.now()+86400000)
+const html=await (await fetch('https://turfarchive.com/tracks/gulfstream-park/'+date+'/')).text()
+console.log('Diagnostic',html.match(/<dt>Scratched<\/dt>.{0,150}/)?.[0])

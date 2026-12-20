@@ -87,6 +87,10 @@ export function journal(file){
  const parse=x=>x?JSON.parse(x.body):null
  return {
   close:()=>db.close(),
+  restore(rows){
+   const put=db.prepare('INSERT INTO races VALUES(?,?,?)')
+   for(const r of rows){check(r.id===key(r),'Snapshot identity mismatch');put.run(r.id,r.date,JSON.stringify(r))}
+  },
   save(r,t){
    db.exec('BEGIN IMMEDIATE')
    try{
