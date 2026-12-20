@@ -3,54 +3,54 @@
  "stats": {
   "total": 137,
   "forecast": 5,
-  "scored": 2,
-  "win": 2,
-  "place": 2,
-  "show": 2,
-  "pair": 0,
+  "scored": 4,
+  "win": 4,
+  "place": 4,
+  "show": 4,
+  "pair": 1,
   "exact": 0,
   "box": 1,
-  "covered": 2,
-  "hits": 4
+  "covered": 4,
+  "hits": 8
  },
  "paper": {
   "races": 5,
   "baseline": 2,
-  "unresolved": 4,
+  "unresolved": 2,
   "wps": {
-   "stake": 1000,
-   "gross": 1360,
+   "stake": 2200,
+   "gross": 3620,
    "refund": 0,
-   "pending": 2000,
+   "pending": 800,
    "off": 0,
-   "hit": 5,
-   "settled": 5,
-   "net": 360,
-   "roi": 36,
+   "hit": 11,
+   "settled": 11,
+   "net": 1420,
+   "roi": 64.54545454545455,
    "verdict": "Pending"
   },
   "trifecta": {
-   "stake": 200,
+   "stake": 400,
    "gross": 0,
    "refund": 0,
-   "pending": 300,
+   "pending": 100,
    "off": 0,
    "hit": 0,
-   "settled": 2,
-   "net": -200,
+   "settled": 4,
+   "net": -400,
    "roi": -100,
    "verdict": "Pending"
   },
   "combined": {
-   "stake": 1200,
-   "gross": 1360,
+   "stake": 2600,
+   "gross": 3620,
    "refund": 0,
-   "pending": 2300,
+   "pending": 900,
    "off": 0,
-   "hit": 5,
-   "settled": 7,
-   "net": 160,
-   "roi": 13.333333333333334,
+   "hit": 11,
+   "settled": 15,
+   "net": 1020,
+   "roi": 39.23076923076923,
    "verdict": "Pending"
   }
  },
@@ -63,13 +63,61 @@
    "source": "Turf Archive",
    "number": 8,
    "versions": [],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "1",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        560
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        260,
+        800
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        280,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        8270
+       ],
+       "order": [
+        "7",
+        "1",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-20T10:05:58.172Z"
+    }
+   ],
    "firstPost": "2026-12-19T05:01:00.000Z",
    "post": "2026-12-19T05:01:00.000Z",
-   "checked": "2026-12-20T03:50:10.180Z",
+   "checked": "2026-12-20T10:05:58.172Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-8",
    "surface": "dirt",
-   "reason": "",
+   "reason": "No pre-race forecast",
    "score": null,
    "closed": true,
    "state": "Missed"
@@ -1159,7 +1207,7 @@
    ],
    "firstPost": "2026-12-19T20:00:00.000Z",
    "post": "2026-12-19T20:00:00.000Z",
-   "checked": "2026-12-20T05:21:31.824Z",
+   "checked": "2026-12-20T10:05:58.758Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1391,7 +1439,7 @@
    ],
    "firstPost": "2026-12-19T20:26:00.000Z",
    "post": "2026-12-19T20:26:00.000Z",
-   "checked": "2026-12-20T05:21:31.824Z",
+   "checked": "2026-12-20T10:05:58.759Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1632,7 +1680,7 @@
    ],
    "firstPost": "2026-12-19T20:54:00.000Z",
    "post": "2026-12-19T20:54:00.000Z",
-   "checked": "2026-12-20T05:21:31.824Z",
+   "checked": "2026-12-20T10:05:58.759Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -1896,7 +1944,7 @@
    ],
    "firstPost": "2026-12-19T21:22:00.000Z",
    "post": "2026-12-19T21:22:00.000Z",
-   "checked": "2026-12-20T05:21:31.824Z",
+   "checked": "2026-12-20T10:05:58.759Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-4",
    "surface": "turf",
    "reason": "No pre-race forecast",
@@ -2070,7 +2118,7 @@
    ],
    "firstPost": "2026-12-19T21:50:00.000Z",
    "post": "2026-12-19T21:50:00.000Z",
-   "checked": "2026-12-20T05:21:31.824Z",
+   "checked": "2026-12-20T10:05:58.759Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2245,7 +2293,7 @@
    ],
    "firstPost": "2026-12-19T22:18:00.000Z",
    "post": "2026-12-19T22:18:00.000Z",
-   "checked": "2026-12-20T05:21:31.824Z",
+   "checked": "2026-12-20T10:05:58.759Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-6",
    "surface": "turf",
    "reason": "No pre-race forecast",
@@ -2449,7 +2497,7 @@
    ],
    "firstPost": "2026-12-19T22:46:00.000Z",
    "post": "2026-12-19T22:46:00.000Z",
-   "checked": "2026-12-20T05:21:31.825Z",
+   "checked": "2026-12-20T10:05:58.759Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2607,7 +2655,7 @@
    ],
    "firstPost": "2026-12-19T23:00:00.000Z",
    "post": "2026-12-19T23:00:00.000Z",
-   "checked": "2026-12-20T05:21:32.446Z",
+   "checked": "2026-12-20T10:05:59.901Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -2881,7 +2929,7 @@
    ],
    "firstPost": "2026-12-19T23:28:00.000Z",
    "post": "2026-12-19T23:29:00.000Z",
-   "checked": "2026-12-20T05:21:32.446Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3095,7 +3143,7 @@
    ],
    "firstPost": "2026-12-19T23:57:00.000Z",
    "post": "2026-12-19T23:58:00.000Z",
-   "checked": "2026-12-20T05:21:32.446Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3176,7 +3224,7 @@
    ],
    "firstPost": "2026-12-20T00:00:00.000Z",
    "post": "2026-12-20T00:00:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3389,7 +3437,7 @@
    ],
    "firstPost": "2026-12-20T00:26:00.000Z",
    "post": "2026-12-20T00:27:00.000Z",
-   "checked": "2026-12-20T05:21:32.446Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3526,7 +3574,7 @@
    ],
    "firstPost": "2026-12-20T00:34:00.000Z",
    "post": "2026-12-20T00:34:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3668,7 +3716,7 @@
    ],
    "firstPost": "2026-12-20T00:55:00.000Z",
    "post": "2026-12-20T00:56:00.000Z",
-   "checked": "2026-12-20T05:21:32.446Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3811,7 +3859,7 @@
    ],
    "firstPost": "2026-12-20T01:05:00.000Z",
    "post": "2026-12-20T01:05:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -3962,7 +4010,7 @@
    ],
    "firstPost": "2026-12-20T01:24:00.000Z",
    "post": "2026-12-20T01:25:00.000Z",
-   "checked": "2026-12-20T05:21:32.447Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-6",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4105,7 +4153,7 @@
    ],
    "firstPost": "2026-12-20T01:38:00.000Z",
    "post": "2026-12-20T01:38:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4182,7 +4230,7 @@
    ],
    "firstPost": "2026-12-20T01:45:00.000Z",
    "post": "2026-12-20T01:45:00.000Z",
-   "checked": "2026-12-20T05:21:31.222Z",
+   "checked": "2026-12-20T10:05:58.171Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-1",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4363,7 +4411,7 @@
    ],
    "firstPost": "2026-12-20T01:53:00.000Z",
    "post": "2026-12-20T01:54:00.000Z",
-   "checked": "2026-12-20T05:21:32.447Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4470,7 +4518,7 @@
    ],
    "firstPost": "2026-12-20T02:10:00.000Z",
    "post": "2026-12-20T02:10:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4547,7 +4595,7 @@
    ],
    "firstPost": "2026-12-20T02:13:00.000Z",
    "post": "2026-12-20T02:13:00.000Z",
-   "checked": "2026-12-20T05:21:31.222Z",
+   "checked": "2026-12-20T10:05:58.171Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-2",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4683,7 +4731,7 @@
    ],
    "firstPost": "2026-12-20T02:22:00.000Z",
    "post": "2026-12-20T02:23:00.000Z",
-   "checked": "2026-12-20T05:21:32.447Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-8",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4832,7 +4880,7 @@
    ],
    "firstPost": "2026-12-20T02:40:00.000Z",
    "post": "2026-12-20T02:40:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-6",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -4909,7 +4957,7 @@
    ],
    "firstPost": "2026-12-20T02:41:00.000Z",
    "post": "2026-12-20T02:41:00.000Z",
-   "checked": "2026-12-20T05:21:31.223Z",
+   "checked": "2026-12-20T10:05:58.171Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-3",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5046,7 +5094,7 @@
    ],
    "firstPost": "2026-12-20T02:51:00.000Z",
    "post": "2026-12-20T02:52:00.000Z",
-   "checked": "2026-12-20T05:21:32.447Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-9",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5167,7 +5215,7 @@
    ],
    "firstPost": "2026-12-20T03:09:00.000Z",
    "post": "2026-12-20T03:09:00.000Z",
-   "checked": "2026-12-20T05:21:31.223Z",
+   "checked": "2026-12-20T10:05:58.171Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-4",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5269,7 +5317,7 @@
    ],
    "firstPost": "2026-12-20T03:11:00.000Z",
    "post": "2026-12-20T03:11:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5416,7 +5464,7 @@
    ],
    "firstPost": "2026-12-20T03:22:00.000Z",
    "post": "2026-12-20T03:23:00.000Z",
-   "checked": "2026-12-20T05:21:32.447Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-10",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5526,7 +5574,7 @@
    ],
    "firstPost": "2026-12-20T03:37:00.000Z",
    "post": "2026-12-20T03:37:00.000Z",
-   "checked": "2026-12-20T05:21:31.223Z",
+   "checked": "2026-12-20T10:05:58.171Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5603,7 +5651,7 @@
    ],
    "firstPost": "2026-12-20T03:40:00.000Z",
    "post": "2026-12-20T03:40:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.326Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-8",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -5807,7 +5855,7 @@
    ],
    "firstPost": "2026-12-20T03:53:00.000Z",
    "post": "2026-12-20T03:54:00.000Z",
-   "checked": "2026-12-20T05:21:32.447Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-11",
    "surface": "dirt",
    "reason": "",
@@ -5958,7 +6006,7 @@
    ],
    "firstPost": "2026-12-20T04:05:00.000Z",
    "post": "2026-12-20T04:05:00.000Z",
-   "checked": "2026-12-20T05:21:31.223Z",
+   "checked": "2026-12-20T10:05:58.171Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -6139,7 +6187,7 @@
    ],
    "firstPost": "2026-12-20T04:02:00.000Z",
    "post": "2026-12-20T04:09:00.000Z",
-   "checked": "2026-12-20T05:21:32.995Z",
+   "checked": "2026-12-20T10:05:59.327Z",
    "url": "https://turfarchive.com/tracks/charles-town/2026-12-19/#race-9",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -6282,15 +6330,77 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "1",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        640
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        320,
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        240,
+        480
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        4925
+       ],
+       "order": [
+        "9",
+        "1",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-20T10:05:59.902Z"
+    }
+   ],
    "firstPost": "2026-12-20T04:26:00.000Z",
    "post": "2026-12-20T04:26:00.000Z",
-   "checked": "2026-12-20T05:18:17.171Z",
+   "checked": "2026-12-20T10:05:59.902Z",
    "url": "https://turfarchive.com/tracks/remington-park/2026-12-19/#race-12",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Pending",
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": true,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": true,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
    "blocked": false,
    "closed": true
   },
@@ -6389,15 +6499,73 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "4",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        360,
+        620
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        400,
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        7610
+       ],
+       "order": [
+        "8",
+        "4",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-20T10:05:58.172Z"
+    }
+   ],
    "firstPost": "2026-12-20T04:33:00.000Z",
    "post": "2026-12-20T04:33:00.000Z",
-   "checked": "2026-12-20T05:18:15.758Z",
+   "checked": "2026-12-20T10:05:58.172Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-19/#race-7",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Pending",
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": null
+   },
+   "state": "Scored",
    "blocked": false,
    "closed": true
   }
