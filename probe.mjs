@@ -1,16 +1,13 @@
-// Public source compatibility diagnostic. No accounts or writes.
-const base="https://turfarchive.com"
-const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(Date.now()+86400000)
-async function read(path) {
- const r=await fetch(base+path,{signal:AbortSignal.timeout(14000),redirect:'error'})
- console.log(path,r.status)
- if(!r.ok)throw Error('Source unavailable')
- return r.text()
+import {journal,day} from './journal.mjs'
+import {refresh} from './feed.mjs'
+const db=journal(':memory:')
+const report=await refresh(db)
+console.log('REPORT',JSON.stringify(report))
+for(const date of db.dates()){
+ const races=db.rows(date)
+ const counts={}
+ for(const r of races){const k=r.state+' '+r.reason;counts[k]=(counts[k]||0)+1}
+ console.log('STATES',date,JSON.stringify(counts))
 }
-const html=(await read('/tracks/gulfstream-park/'+date+'/')).replace(/\s+/g,' ')
-const i=html.indexOf('class="col-pgm pgm"')
-console.log('HEADER',html.slice(i-1750,i).replace(/<svg.*?<\/svg>/g,''))
-console.log('LINE',html.slice(i,html.indexOf('</tr>',i)).slice(-590))
-console.log('SCR',html.match(/<tr [^>]*scr[^>]*>.{0,290}/i)?.[0])
-const j=html.indexOf('<h1')
-console.log("HEADING",html.slice(j,j+340))
+db.close()
+if(!report.seen)throw Error('No cards')
