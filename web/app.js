@@ -3,6 +3,7 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const time=t=>t?new Date(t).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}):'—'
 const pct=(a,b)=>b?(100*a/b).toFixed(1)+'%':'—'
 const picks=v=>v?v.picks.map((n,i)=>'<span class="runner"><b>'+esc(n)+'</b>'+esc(v.names[i])+'</span>').join(''):'—'
+const saved=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})+' '+time(t)
 let data,followToday=true
 function display(){
  if(!data)return
@@ -13,7 +14,7 @@ function display(){
  const count=k=>scored.filter(r=>r.score[k]).length
  $('numbers').innerHTML=[['Races',races.length],['Forecasts',races.filter(r=>r.versions.length).length],['Scored',n],...['win','place','show','covered','exact'].map((k,i)=>[['Win','Top 2','Top 3','Winner on list','Exact order'][i],pct(count(k),n),n?count(k)+' / '+n:''])].map(([a,b,c])=>'<div>'+a+'<strong>'+b+'</strong><small>'+(c||'')+'</small></div>').join('')
  $('coverage').textContent=(report?.coverage||'Waiting for feed')+' • '+(report?.loaded||0)+' / '+(report?.tracks||0)+' cards in latest update. Win, top 2 and top 3 grade the first pick.'
- $('health').textContent=(data.running?'Updating…  ':'')+'Last check '+time(report?.finished)+'   ·   Next '+time(data.next)
+ $('health').textContent=(data.running?'Updating…  ':'')+'Last check '+(report?.finished?saved(report.finished):'—')+'   ·   Next '+time(data.next)
  const issues=[...(report?.issues||[])]
  if(report&&Date.now()-Date.parse(report.finished)>20*60000)issues.unshift('Last check is stale.')
  $('warning').textContent=issues.join('   /   ')
@@ -24,10 +25,10 @@ function display(){
  $('list').innerHTML=ordered.map(r=>{
   const v=r.versions.at(-1),s=r.score,finish=r.results.at(-1)?.finish,mtp=Math.ceil((Date.parse(r.post)-now)/60000)
   const badge=s?(s.win?'Win':s.place?'2nd':s.show?'3rd':'Miss'):state(r)
-  const info=v?[v.kind.replace('_',' '),v.model,'Saved '+time(v.at),v.tie?'Tied ranking':'',v.wps?'WPS #'+v.wps+' · show pool '+v.pool:'No unique WPS pick'].filter(Boolean).join(' · '):'No forecast'
+  const info=v?[v.kind.replace('_',' '),v.model,'Saved '+saved(v.at),v.tie?'Tied ranking':'',v.wps?'WPS #'+v.wps+' · show pool '+v.pool:'No unique WPS pick'].filter(Boolean).join(' · '):'No forecast'
   const link=r.source==='Turf Archive'?'<a href="'+esc(r.url)+'" target="_blank" rel="noreferrer">Source card ↗</a>':''
   const stale=state(r)==='Forecast'&&now-Date.parse(r.checked)>20*60000
-  return '<details data-id="'+esc(r.id)+'" '+(open.includes(r.id)?'open':'')+'><summary><div><strong>'+esc(r.track)+' · R'+r.number+'</strong><small>'+time(r.post)+' ET '+(mtp>0&&state(r)==='Forecast'?' · '+mtp+' min':'')+' · '+esc(r.surface)+'</small></div><div><div class="picks">'+picks(v)+'</div><small>'+esc(v?.wps?'WPS #'+v.wps:'')+(v?.tie?' · tie':'')+(stale?' · stale':'')+(r.blocked?' · prior picks on hold':'')+'</small></div><div class="finish">'+(finish?esc(finish.join(' – ')):'—')+'<small>'+(s?s.hits+'/3 matched'+(s.exact?' · exact':''):'Finish')+'</small></div><span class="tag '+(s?s.win?'win':'done':'')+'">'+esc(badge)+'</span></summary><article>'+esc(info)+'<p>'+esc(r.reason||r.note)+' '+link+'</p>'+r.versions.map((x,i)=>'<p>v'+(i+1)+' · '+time(x.at)+' ET · '+esc(x.picks.join(' – '))+' · '+esc(x.surface)+' · '+esc(x.prob.map(a=>a[0]==null?'':pct(a[0],1)).join(' / '))+' win estimates</p>').join('')+'</article></details>'
+  return '<details data-id="'+esc(r.id)+'" '+(open.includes(r.id)?'open':'')+'><summary><div><strong>'+esc(r.track)+' · R'+r.number+'</strong><small>'+time(r.post)+' ET '+(mtp>0&&state(r)==='Forecast'?' · '+mtp+' min':'')+' · '+esc(r.surface)+'</small></div><div><div class="picks">'+picks(v)+'</div><small>'+esc(v?.wps?'WPS #'+v.wps:'')+(v?.tie?' · tie':'')+(stale?' · stale':'')+(r.blocked?' · prior picks on hold':'')+'</small></div><div class="finish">'+(finish?esc(finish.join(' – ')):'—')+'<small>'+(s?s.hits+'/3 matched'+(s.exact?' · exact':''):'Finish')+'</small></div><span class="tag '+(s?s.win?'win':'done':'')+'">'+esc(badge)+'</span></summary><article>'+esc(info)+'<p>'+esc(r.reason||r.note)+' '+link+'</p>'+r.versions.map((x,i)=>'<p>v'+(i+1)+' · '+saved(x.at)+' ET · '+esc(x.picks.join(' – '))+' · '+esc(x.surface)+' · '+esc(x.prob.map(a=>a[0]==null?'':pct(a[0],1)).join(' / '))+' win estimates</p>').join('')+'</article></details>'
  }).join('')||'<article>No races in this view. Check the date, filters and feed status above.</article>'
  $('archive').innerHTML='<table><thead><tr><th>Track</th><th>Scored</th><th>Win</th><th>Top 3</th><th>Exact</th></tr></thead><tbody>'+data.totals.map(x=>'<tr><td>'+esc(x.track)+'</td><td>'+x.scored+' / '+x.total+'</td><td>'+pct(x.wins,x.scored)+'</td><td>'+pct(x.shows,x.scored)+'</td><td>'+pct(x.exact,x.scored)+'</td></tr>').join('')+'</tbody></table>'
 }

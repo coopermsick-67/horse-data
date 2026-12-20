@@ -16,13 +16,13 @@ console.log('Current run',JSON.stringify(report))
 const time=t=>new Date(t).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})
 const safe=x=>String(x??'').replace(/[^\p{L}\p{N} .,'()#’/–-]/gu,' ').slice(0,145)
 function page(date,races,s){
- const output=['# '+date+' · Race journal','[All dates](../README.md) · Times Eastern · Published race cards, no account availability check.','Last refreshed '+time(report.finished)+' ET · '+s.forecast+' forecast · '+s.scored+' scored · '+s.win+' wins · '+s.show+' top-three finishes · '+s.exact+' exact orders.',
+ const output=['# '+date+' · Race journal','[All dates](../README.md) · Times Eastern · Published race cards, no account availability check.','Last refreshed '+day(report.finished)+' '+time(report.finished)+' ET · '+s.forecast+' forecast · '+s.scored+' scored · '+s.win+' wins · '+s.show+' top-three finishes · '+s.exact+' exact orders.',
  'Top three use the saved pre-race board. WPS is a finish ranking. An asterisk flags a tie. Held picks appear for audit only.','','|Post ET|Track|Race|Top three|WPS|Actual|Grade|Saved ET|','|---|---|---|---|---|---|---|---|']
  for(const r of races){
   const v=r.versions.at(-1),s=r.score
   const picks=v?v.picks.map((p,i)=>'#'+p+' '+safe(v.names[i])).join(' · ')+(v.tie?' *':''):'—'
   const grade=s?(s.win?'Win':s.place?'Second':s.show?'Third':'Miss')+' · '+s.hits+'/3'+(s.exact?' exact':''):r.state+' '+safe(r.reason||r.note)
-  output.push('|'+[time(r.post),safe(r.track),r.number,picks,v?.wps?'#'+v.wps:'—',r.results.at(-1)?.finish.join('–')||'—',grade,v?time(v.at):'—'].join('|')+'|')
+  output.push('|'+[time(r.post),safe(r.track),r.number,picks,v?.wps?'#'+v.wps:'—',r.results.at(-1)?.finish.join('–')||'—',grade,v?(day(v.at)===date?'':day(v.at).slice(5)+' ')+time(v.at):'—'].join('|')+'|')
  }
  return output.join('\n')+'\n'
 }
@@ -48,7 +48,7 @@ for(const d of all){
  if(d>=today)console.log(d,JSON.stringify(s))
 }
 const nav=[today,ymd(1),ymd(-1)].filter(d=>all.includes(d)).map(d=>'['+d+'](days/'+d+'.md)').join(' · ')
-writeFileSync(join(folder,'README.md'),['# MAC Equine · Daily journal',nav,'Last check '+report.finished+' UTC · '+report.loaded+'/'+report.tracks+' track cards · '+report.seen+' races read.',report.coverage,...report.issues.map(safe),
+writeFileSync(join(folder,'README.md'),['# MAC Equine · Daily journal',nav,'Last check '+report.finished+' UTC · '+report.loaded+'/'+report.tracks+' track cards · '+report.seen+' races read.',report.coverage,'[Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)',...report.issues.map(safe),
  'The first pick counts for win, top two and top three. Covered means any selection won. Pair and exact require the predicted order. Box counts the same three in any order. Only scored races enter rates.','',
  '|Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...(all.length?[line('All dates',totals)]:[]),...lines,'','## All dates by track','','|Track|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...[...byTrack.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([track,s])=>line(safe(track),s)),''].join('\n'))
 db.close()

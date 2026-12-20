@@ -100,7 +100,7 @@ export async function refresh(db,{read=get,clock=Date.now,config={},pause=ms=>ne
   }
   for(const d of [today,yesterday]){
    for(const race of db.rows(d)){
-    if(race.source==='Turf Archive'&&(d===today||['Pending','Review','Pass','Forecast'].includes(race.state)&&hour<12))add(d,race.trackId)
+    if(race.source==='Turf Archive'&&(d===today||(race.state==='Pending'||race.state==='Forecast'||race.state==='Pass'||race.state==='Review'||(race.state==='Missed'&&!race.results.length))&&hour<12))add(d,race.trackId)
    }
   }
   report.tracks=plans.size
