@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-21](days/2026-12-21.md) · [2026-12-20](days/2026-12-20.md)
-Forecast feed checked 2026-12-21T05:15:15.911Z UTC · 11/11 track cards · 97 races read.
+Forecast feed checked 2026-12-21T05:25:41.061Z UTC · 11/11 track cards · 97 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -45,6 +45,23 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 |AC|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
+
+#### Model C research checks
+
+26 of 26 boards have frozen checks. 12 of 26 eligible first picks differ from prices alone. 10 have equal leading prices.
+These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
+
+|Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
+|---|---|---|---|---|---|---|---|
+|Win $6|0|—|—|—|—|—|—|
+|Win/place $3 each|0|—|—|—|—|—|—|
+|WPS $2 each|0|—|—|—|—|—|—|
+|Box 6 × $1|0|—|—|—|—|—|—|
+|WPS + box $12|0|—|—|—|—|—|—|
+|Win when C differs|0|—|—|—|—|—|—|
+
+A first-pick Brier score on 0 unchanged scored races · A — · normalized market —. Lower is better. These are binary scores for the same horse.
+
 
 #### First pick by pre-race price · win only
 
