@@ -1,6 +1,6 @@
 import {ticket,labels,aggregate,money,total} from './paper.mjs'
 import {version} from './longshots.mjs'
-const arms=['A','B','C'],keys=Object.keys(labels)
+const arms=['A','C'],keys=Object.keys(labels)
 const safe=s=>String(s??'').replace(/[^\p{L}\p{N} .,'()#’/–-]/gu,' ').slice(0,110)
 const time=s=>new Date(s).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})
 const equivalent=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i])
@@ -26,11 +26,11 @@ export function records(races){
  const rows=[]
  for(const r of races){
   const v=r.versions.at(-1),abc=v?.abc
-  if(abc?.version!==version||!equivalent(abc.A,v.picks)||!v.at||
+  if(![version,'ABC-1.0'].includes(abc?.version)||!equivalent(abc.A,v.picks)||!v.at||
     !(Date.parse(v.at)<Date.parse(v.post))||r.state==='Missed'||r.state==='Pass')continue
   const field=new Map(v.field.map(([id,name,price])=>[id,'#'+id+' '+safe(name)+' ('+safe(price)+')']))
   const row={id:r.id,date:r.date,post:r.post,track:r.track,number:r.number,kind:v.kind,at:v.at,
-    discipline:abc.discipline,reasonB:abc.reasonB,reasonC:abc.reasonC,changed:abc.A[0]!==abc.B[0]}
+    discipline:abc.discipline,reasonC:abc.reasonC}
   for(const arm of arms){
    const ids=abc[arm],t=variant(r,v,ids)
    const parts=t?.parts||{}
@@ -52,9 +52,8 @@ export function records(races){
 const full=(row,a,k)=>row[a].parts[k]?.every(l=>['hit','miss'].includes(l.status))
 export function compareBooks(rows){
  const books={}
- for(const group of ['all','AB','AC','ABC','switches']){
-  const members=group==='all'||group==='ABC'?arms:group==='switches'?['A','B']:[...group]
-  const pool=group==='switches'?rows.filter(r=>r.changed):rows
+ for(const group of ['all','AC']){
+  const members=arms,pool=rows
   const match=(r,test)=>group==='all'||members.every(test)
   const scored=pool.filter(r=>match(r,a=>r[a].win!=null))
   const table={}
@@ -92,18 +91,18 @@ function summaryLines(rows,groups){
  return lines
 }
 export function comparisonLines(rows,detail=true){
- const lines=['','## Three-model paper trial · '+version,'',
-  'A original · B selective hybrid · C longshots only. Prices are pre-race quotes. Form signals are experimental. No qualifying horse means no action. Short C lists skip both box strategies.',
-  '',rows.length+' snapshots · '+rows.filter(r=>r.changed).length+' B switches · '+rows.filter(r=>!r.C.ids.length).length+' C passes · '+rows.filter(r=>r.C.ids.length===3).length+' C boxes available.',
-  '','All uses each model’s closed tickets. ABC includes only full tickets on identical races for each strategy. Accuracy requires a confirmed start. Open tickets are omitted from net. Partial refunds count only in all.','','']
+ const lines=['','## A and C paper trial · '+version,'',
+  'A original · C longshots only. Prices are pre-race quotes. Form signals are experimental. No qualifying horse means no action. Short C lists skip both box strategies.',
+  '',rows.length+' snapshots · '+rows.filter(r=>!r.C.ids.length).length+' C passes · '+rows.filter(r=>r.C.ids.length===3).length+' C boxes available.',
+  '','All uses each model’s closed tickets. AC includes only full tickets on identical races for each strategy. Accuracy requires a confirmed start. Open tickets are omitted from net. Partial refunds count only in all.','','']
  if(detail){
-  lines.push('|Post ET|Race|Board|A original|B hybrid|C longshots|Evidence for C leader|','|---|---|---|---|---|---|---|')
+  lines.push('|Post ET|Race|Board|A original|C longshots|Evidence for C leader|','|---|---|---|---|---|---|')
   for(const r of rows)lines.push('|'+[time(r.post),safe(r.track)+' R'+r.number,safe(r.kind)+' '+(r.at?new Date(r.at).toLocaleDateString('en-US',{timeZone:'America/New_York',month:'numeric',day:'numeric'})+' ':'')+time(r.at),...arms.map(a=>r[a].names.join(' / ')||'Pass'),r.C.quality||'—'].join('|')+'|')
   lines.push('')
  }
  for(const discipline of [...new Set(rows.map(r=>r.discipline))]){
   const sub=rows.filter(r=>r.discipline===discipline)
-  lines.push('','### '+safe(discipline),'',...summaryLines(sub,['all','ABC']),'',
+  lines.push('','### '+safe(discipline),'',...summaryLines(sub,['all','AC']),'',
    '#### First pick by pre-race price · win only','',
    '|Model|Odds to 1|Selected|Wins / graded|Risk|Gross|Net|ROI|','|---|---|---|---|---|---|---|---|')
   for(const a of arms)for(const band of ['under 5','5–<6','6–<10','10–<20','20–<30','30–<50','50+']){

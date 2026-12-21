@@ -30,16 +30,16 @@ test('strict floor, 6 preference, bands, no padding or quota',()=>{
  assert.deepEqual(model(field([2,3,4,5,6])).C,['5','4'])
  assert.deepEqual([4,5,6,10,20,30,50,99].map(band),['under 5','5–<6','6–<10','10–<20','20–<30','30–<50','50+','50+'])
 })
-test('hybrid needs corroboration, extreme runner can lead only C here',()=>{
+test('C can choose a high price while A keeps its original order',()=>{
  const x=model(field())
- assert.deepEqual(x.B,x.A);assert.equal(x.C[0],'8')
+ assert.equal("B" in x,false);assert.equal(x.C[0],'8')
  const f=field();f[7].odds='10/1'
- assert.deepEqual(model(f).B,['8','1','2'])
+ assert.equal(model(f).C[0],'8')
  f[7].evidence.staff=[]
- assert.deepEqual(model(f).B,x.A)
+ assert.deepEqual(model(f).A,x.A)
  assert.equal(model(f,'other').rows[7].quality,'price only')
  for(const h of f)delete h.evidence
- assert.deepEqual(model(f).B,x.A);assert.equal(model(f).C[0],'4')
+ assert.deepEqual(model(f).A,x.A);assert.equal(model(f).C[0],'4')
 })
 test('same frozen A, opt-in date, no post-race changes',()=>{
  const a=card(),p=start(a)
@@ -52,16 +52,16 @@ test('same frozen A, opt-in date, no post-race changes',()=>{
 })
 test('all five paper strategies settle, largest-ticket sensitivity removes its stake too',()=>{
  const rows=records([finish(card())]),b=compareBooks(rows)
- assert.deepEqual(['win','wp','wps','box','combined'].map(k=>b.ABC.C[k].gross),[27000,15900,11200,80000,91200])
- assert.equal(b.ABC.A.win.net,-600)
- assert.equal(b.ABC.C.combined.withoutLargest,0)
- assert.equal(b.switches.A.win.count,0)
+ assert.deepEqual(['win','wp','wps','box','combined'].map(k=>b.AC.C[k].gross),[27000,15900,11200,80000,91200])
+ assert.equal(b.AC.A.win.net,-600)
+ assert.equal(b.AC.C.combined.withoutLargest,0)
+ assert.deepEqual(Object.keys(b),['all','AC'])
  assert.ok(comparisonLines(rows).some(s=>s.includes('WPS + box')))
 })
 test('short C keeps straight pools only, unmatched races stay out of paired ROI',()=>{
  const b=compareBooks(records([finish(card(field([2,3,4,5])),{finish:['1','2','3']})]))
  assert.equal(b.all.C.win.count,1);assert.equal(b.all.C.box.eligible,0)
- assert.equal(b.ABC.A.combined.count,0);assert.equal(b.AB.A.win.count,1)
+ assert.equal(b.AC.A.combined.count,0);assert.equal(b.AC.A.win.count,1)
 })
 test('pending, cancelled, scratch and chart handling preserve unmatched exposures',()=>{
  const a=card(),r=finish(a),p=start(a)
@@ -69,9 +69,22 @@ test('pending, cancelled, scratch and chart handling preserve unmatched exposure
  assert.equal(book(p).all.C.win.pending,600)
  assert.equal(book({...p,state:'Cancelled'}).all.C.combined.refund,1200)
  const s=finish(a,{finish:['1','2','3'],scratches:['8']})
- assert.equal(book(s).all.C.win.refund,600);assert.equal(book(s).ABC.A.win.count,0)
+ assert.equal(book(s).all.C.win.refund,600);assert.equal(book(s).AC.A.win.count,0)
  const chart={...r.results[0],picks:p.versions[0].picks,source:'test',finish:['1','2','3']}
  assert.equal(book(withChart(p,chart)).all.C.win.pending,600)
  assert.equal(book(withChart(p,{...chart,confirmedStarters:['8']})).all.C.win.net,-600)
  assert.equal(book(withChart(p,{...chart,confirmedStarters:['8']})).all.C.box.pending,600)
+})
+
+test('read old snapshots without publishing retired rankings or changing history',()=>{
+ const race=finish(card()),v=race.versions[0]
+ v.abc.version='ABC-1.0'
+ v.abc.B=['8','1','2']
+ const before=structuredClone(race),rows=records([race]),book=compareBooks(rows)
+ assert.equal(rows.length,1)
+ assert.deepEqual(Object.keys(book.all),['A','C'])
+ assert.equal(book.AC.C.win.count,1)
+ assert.equal('B' in rows[0],false)
+ assert.doesNotMatch(comparisonLines(rows).join(' '),/hybrid|switches|ABC|B selective/)
+ assert.deepEqual(race,before)
 })

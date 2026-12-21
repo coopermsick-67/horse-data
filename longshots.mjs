@@ -1,7 +1,7 @@
 // Prospective research only. No outcome fields enter these functions.
 import {gross, implied, norm, softmax, mean} from './engine/math.mjs'
 import {visible} from './engine/sources.mjs'
-export const version='ABC-1.0'
+export const version='AC-1.0'
 const bounded=(x,n)=>Math.min(n,Math.max(-n,x))
 const round=x=>+x.toFixed(6)
 const median=a=>{const b=[...a].sort((x,y)=>x-y);return mean(b.slice((b.length-1)>>1,(b.length>>1)+1))}
@@ -50,7 +50,6 @@ export function compare(v,active,discipline){
   const peak=rated?bounded((Math.max(...x.speed)-center)/spread,2):0
   x.signals={speed:round(strength),jockey:round(support[0]),trainer:round(support[1]),range}
   x.quality=rated?'form':support.some(Boolean)?'connections only':'price only'
-  x.corroborated=rated&&strength>=.45&&Math.max(...support)>=.4
   return .64*strength+.16*peak-.12*Math.min(range/spread,2)+.15*support[0]+.2*support[1]
  })
  const independent=softmax(signals)
@@ -69,14 +68,9 @@ export function compare(v,active,discipline){
  })
  const rank=(a,b)=>b.score-a.score||b.proxy-a.proxy||a.id.localeCompare(b.id,'en',{numeric:true})
  const eligible=rows.filter(x=>x.odds>=5).sort(rank)
- const lead=rows.find(x=>x.id===v.picks[0])
- const switchTo=eligible.find(x=>x.id!==lead.id&&x.corroborated&&x.formShare>x.breakEven&&
-   x.index>Math.max(1.10,lead.index+.10)&&x.proxy>=.35*lead.proxy)
- const B=switchTo?[switchTo.id,...v.picks.filter(p=>p!==switchTo.id)].slice(0,3):[...v.picks]
  const priority=eligible.filter(x=>x.odds>=6)
  const C=[...priority,...eligible.filter(x=>x.odds<6)].slice(0,3).map(x=>x.id)
- return {version,discipline:discipline||'other',A:[...v.picks],B,C,
-   reasonB:switchTo?'corroborated switch':ok?'retain baseline':'insufficient form',
+ return {version,discipline:discipline||'other',A:[...v.picks],C,
    reasonC:!C.length?'no qualifying runner':priority.length?'6+ preferred':'5+ fallback',
    formCoverage:usable.length,rows}
 }
