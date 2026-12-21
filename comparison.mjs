@@ -1,3 +1,4 @@
+import {calibration,validControls,labLines} from './research.mjs'
 import {ticket,labels,aggregate,money,total} from './paper.mjs'
 import {version} from './longshots.mjs'
 const arms=['A','C'],keys=Object.keys(labels)
@@ -45,6 +46,14 @@ export function records(races){
    }
    row[arm]=d
   }
+  if(validControls(v)){
+   row.topTie=v.research.topTie
+   for(const id of ['price','tie','reverse']){
+    const ids=v.research[id]
+    row[id]={ids,parts:variant(r,v,ids)?.parts||{}}
+   }
+  }
+  if(r.state==='Scored'&&r.score&&row.A.win!=null&&!r.chart)row.originalCalibration=calibration(v)
   rows.push(row)
  }
  return rows.sort((a,b)=>Date.parse(a.post)-Date.parse(b.post)||a.id.localeCompare(b.id))
@@ -102,7 +111,7 @@ export function comparisonLines(rows,detail=true){
  }
  for(const discipline of [...new Set(rows.map(r=>r.discipline))]){
   const sub=rows.filter(r=>r.discipline===discipline)
-  lines.push('','### '+safe(discipline),'',...summaryLines(sub,['all','AC']),'',
+  lines.push('','### '+safe(discipline),'',...summaryLines(sub,['all','AC']),...labLines(sub),'',
    '#### First pick by pre-race price · win only','',
    '|Model|Odds to 1|Selected|Wins / graded|Risk|Gross|Net|ROI|','|---|---|---|---|---|---|---|---|')
   for(const a of arms)for(const band of ['under 5','5–<6','6–<10','10–<20','20–<30','30–<50','50+']){

@@ -1,3 +1,4 @@
+import {controls} from './research.mjs'
 import {compare} from './longshots.mjs'
 import {DatabaseSync} from 'node:sqlite'
 import {forecast} from './engine/forecast.mjs'
@@ -32,6 +33,7 @@ function predict(r,t){
   try{snapshot.abc=compare(snapshot,active,r.discipline)}
   catch{snapshot.experimentError='Invalid experimental inputs'}
  }
+ if(snapshot.abc){try{snapshot.research=controls(snapshot)}catch{snapshot.researchError=true}}
  return snapshot
 }
 export function score(p,result){
@@ -77,7 +79,7 @@ export function apply(old,r,t){
  if(a.closed){a.state=p?'Pending':'Missed';return a}
  try{
   const v=predict(r,t)
-  const sig=x=>JSON.stringify([x.field,x.post,x.surface,x.kind,x.picks,x.wps,x.pool,x.abc,x.experimentError])
+  const sig=x=>JSON.stringify([x.field,x.post,x.surface,x.kind,x.picks,x.wps,x.pool,x.abc,x.experimentError,x.research,x.researchError])
   if(!p||sig(v)!==sig(p))a.versions.push(v)
   a.state='Forecast';a.blocked=false;a.reason=''
  }catch(e){a.state='Pass';a.reason=e.message;a.blocked=true}

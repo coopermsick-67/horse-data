@@ -88,3 +88,55 @@ test('read old snapshots without publishing retired rankings or changing history
  assert.doesNotMatch(comparisonLines(rows).join(' '),/hybrid|switches|ABC|B selective/)
  assert.deepEqual(race,before)
 })
+import {controls,validControls,diagnostics,checkpoint} from '../research.mjs'
+test('freeze equal-price checks without changing the live lists',()=>{
+ const r=start(card(field([2,3,4,6,6,8,10,6]))),v=r.versions[0]
+ assert.equal(validControls(v),true)
+ assert.equal(v.research.price[0],'4')
+ assert.equal(v.research.reverse[0],'8')
+ assert.equal(v.research.tie[0],'8')
+ assert.equal(v.research.topTie,true)
+ const old=structuredClone(v)
+ assert.deepEqual(controls({...v,finish:['1','2','3']}),old.research)
+ assert.deepEqual(v,old)
+ v.research.price[0]='1'
+ assert.equal(validControls(v),false)
+ assert.equal(diagnostics(records([r])).frozen,0)
+})
+test('already locked versions are never silently re-created after results',()=>{
+ const r=finish(card())
+ delete r.versions[0].research
+ assert.equal(diagnostics(records([r])).frozen,0)
+ assert.equal(records([r])[0].C.win,true)
+})
+test('matched checks reject pending, refund and duplicate risk',()=>{
+ const a=card(),s=finish(a),p=start(a),x=finish(a,{scratches:['4']})
+ const d=diagnostics(records([s]))
+ assert.equal(d.comp.win.C.n,1)
+ assert.equal(d.comp.win.C.net,26400)
+ assert.equal(d.comp.win.C.exLargest,0)
+ assert.equal(d.comp.win.price.net,-600)
+ assert.equal(d.calibration.n,1)
+ assert.equal(diagnostics(records([p])).comp.win.C.n,0)
+ assert.equal(diagnostics(records([x])).comp.win.C.n,0)
+ const rows=records([p]),feed={loaded:1,tracks:1,issues:[]}
+ assert.match(checkpoint('2026-12-21T06:13Z',[...rows,...rows],[],feed),/^\|01:13:00\|1\/1\|2\|2\|1\|/)
+ assert.equal(checkpoint('2026-12-21T13:00Z',rows,[],feed),null)
+})
+test('short longshot list cannot create a research box',()=>{
+ const d=diagnostics(records([finish(card(field([2,3,4,5])),{finish:['1','2','3']})]))
+ assert.equal(d.comp.win.price.n,1)
+ assert.equal(d.comp.box.price.n,0)
+ assert.equal(d.comp.box.C.roi,null)
+})
+import {stress} from '../research.mjs'
+test('stress replays from saved evidence without modifying the original board',()=>{
+ const r=start(card()),previous=structuredClone(r)
+ const out=stress([r])
+ assert.equal(out.tested,1)
+ assert.equal(out.reversed,0)
+ assert.equal(out.unreproduced,0)
+ assert.deepEqual(r,previous)
+ r.versions[0].abc.C=['5']
+ assert.equal(stress([r]).unreproduced,1)
+})
