@@ -1,0 +1,77 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {evidence,compare,band} from '../longshots.mjs'
+import {records,compareBooks,comparisonLines} from '../comparison.mjs'
+import {apply} from '../journal.mjs'
+import {withChart} from '../paper.mjs'
+const flat='flat_thoroughbred'
+function field(odds=[2,3,4,6,8,12,15,50]){
+ return odds.map((o,i)=>({program:String(i+1),name:'Runner '+(i+1),odds:String(o),
+ evidence:{speed:i===7?[92,90]:[60,60],staff:[[500,i===7?32:10,55],[600,12,50]]}}))
+}
+const model=(entries,discipline=flat)=>compare({field:entries.map(h=>[h.program,h.name,h.odds]),picks:['1','2','3']},entries,discipline)
+function card(runners=field()){
+ return {source:'demo',track:'Test',trackId:'test',date:'2026-12-21',number:1,post:'2026-12-21T19:00Z',discipline:flat,surface:'dirt',kind:'morning_line',status:'open',scratchesChecked:true,complete:true,runners}
+}
+const start=r=>apply(null,r,Date.parse('2026-12-21T13:00Z'))
+function finish(r,extra={}){
+ const finish=['8','7','6']
+ const prices={win:{base:200,paid:[9000]},place:{base:200,paid:[1600,500]},show:{base:200,paid:[600,400,300]},tri:{base:50,paid:[40000],order:finish}}
+ return apply(start(r),{...r,status:'final',finish,prices,...extra},Date.parse('2026-12-21T19:30Z'))
+}
+test('form parser accepts labeled figures and distinct staff samples only',()=>{
+ const html='<td>Beyer 72 65 63</td><td>Jockey 1,034 · 16% · 47% ITM</td><td>Trainer 50 · 9% · 30% ITM</td>'
+ assert.deepEqual(evidence(html),{speed:[72,65,63],staff:[[1034,16,47],[50,9,30]]})
+ assert.deepEqual(evidence('<td>3 12 22</td>'),{speed:[],staff:[]})
+})
+test('strict floor, 6 preference, bands, no padding or quota',()=>{
+ assert.deepEqual(model(field([2,3,4.99])).C,[])
+ assert.deepEqual(model(field([2,3,4,5])).C,['4'])
+ assert.deepEqual(model(field([2,3,4,5,6])).C,['5','4'])
+ assert.deepEqual([4,5,6,10,20,30,50,99].map(band),['under 5','5–<6','6–<10','10–<20','20–<30','30–<50','50+','50+'])
+})
+test('hybrid needs corroboration, extreme runner can lead only C here',()=>{
+ const x=model(field())
+ assert.deepEqual(x.B,x.A);assert.equal(x.C[0],'8')
+ const f=field();f[7].odds='10/1'
+ assert.deepEqual(model(f).B,['8','1','2'])
+ f[7].evidence.staff=[]
+ assert.deepEqual(model(f).B,x.A)
+ assert.equal(model(f,'other').rows[7].quality,'price only')
+ for(const h of f)delete h.evidence
+ assert.deepEqual(model(f).B,x.A);assert.equal(model(f).C[0],'4')
+})
+test('same frozen A, opt-in date, no post-race changes',()=>{
+ const a=card(),p=start(a)
+ const older=apply(null,{...a,date:'2026-12-20',post:'2026-12-20T19:00Z'},Date.parse('2026-12-20T13:00Z'))
+ assert.equal(older.versions[0].abc,undefined)
+ assert.deepEqual(p.versions[0].abc.A,older.versions[0].picks)
+ assert.deepEqual(finish(a).versions,p.versions)
+ assert.equal(records([finish(a)])[0].C.win,true)
+ assert.equal(apply(null,a,Date.parse(a.post)).versions.length,0)
+})
+test('all five paper strategies settle, largest-ticket sensitivity removes its stake too',()=>{
+ const rows=records([finish(card())]),b=compareBooks(rows)
+ assert.deepEqual(['win','wp','wps','box','combined'].map(k=>b.ABC.C[k].gross),[27000,15900,11200,80000,91200])
+ assert.equal(b.ABC.A.win.net,-600)
+ assert.equal(b.ABC.C.combined.withoutLargest,0)
+ assert.equal(b.switches.A.win.count,0)
+ assert.ok(comparisonLines(rows).some(s=>s.includes('WPS + box')))
+})
+test('short C keeps straight pools only, unmatched races stay out of paired ROI',()=>{
+ const b=compareBooks(records([finish(card(field([2,3,4,5])),{finish:['1','2','3']})]))
+ assert.equal(b.all.C.win.count,1);assert.equal(b.all.C.box.eligible,0)
+ assert.equal(b.ABC.A.combined.count,0);assert.equal(b.AB.A.win.count,1)
+})
+test('pending, cancelled, scratch and chart handling preserve unmatched exposures',()=>{
+ const a=card(),r=finish(a),p=start(a)
+ const book=r=>compareBooks(records([r]))
+ assert.equal(book(p).all.C.win.pending,600)
+ assert.equal(book({...p,state:'Cancelled'}).all.C.combined.refund,1200)
+ const s=finish(a,{finish:['1','2','3'],scratches:['8']})
+ assert.equal(book(s).all.C.win.refund,600);assert.equal(book(s).ABC.A.win.count,0)
+ const chart={...r.results[0],picks:p.versions[0].picks,source:'test',finish:['1','2','3']}
+ assert.equal(book(withChart(p,chart)).all.C.win.pending,600)
+ assert.equal(book(withChart(p,{...chart,confirmedStarters:['8']})).all.C.win.net,-600)
+ assert.equal(book(withChart(p,{...chart,confirmedStarters:['8']})).all.C.box.pending,600)
+})

@@ -1,3 +1,4 @@
+import {compare} from './longshots.mjs'
 import {DatabaseSync} from 'node:sqlite'
 import {forecast} from './engine/forecast.mjs'
 import {check,stamp} from './engine/math.mjs'
@@ -23,10 +24,15 @@ function predict(r,t){
  check(out.orders?.length||out.wps?.topThree?.length,out.reasons.join(' ')||'No supported ranking')
  const rows=out.wps.topThree.length?out.wps.topThree:out.orders[0].order.map(p=>out.fieldAnalysis.find(h=>h.program===p))
  const picks=rows.map(h=>h.program)
- return {at:cutoff,post:r.post,kind:r.kind,source:r.source,observed,model:out.wps.model||out.model,
+ const snapshot={at:cutoff,post:r.post,kind:r.kind,source:r.source,observed,model:out.wps.model||out.model,
   picks,names:rows.map(h=>h.name),field:active.map(h=>[h.program,h.name,h.odds]),surface:r.surface,
   wps:out.wps.pick?.program||null,tie:out.wps.status==='tie'||out.tiedBest,
   pool:out.wps.diagnostics.showPool,prob:rows.map(h=>[h.win,h.place,h.show])}
+ if(r.date>='2026-12-21'){
+  try{snapshot.abc=compare(snapshot,active,r.discipline)}
+  catch{snapshot.experimentError='Invalid experimental inputs'}
+ }
+ return snapshot
 }
 export function score(p,result){
  const actual=result.finish
@@ -71,7 +77,7 @@ export function apply(old,r,t){
  if(a.closed){a.state=p?'Pending':'Missed';return a}
  try{
   const v=predict(r,t)
-  const sig=x=>JSON.stringify([x.field,x.post,x.surface,x.kind,x.picks,x.wps,x.pool])
+  const sig=x=>JSON.stringify([x.field,x.post,x.surface,x.kind,x.picks,x.wps,x.pool,x.abc,x.experimentError])
   if(!p||sig(v)!==sig(p))a.versions.push(v)
   a.state='Forecast';a.blocked=false;a.reason=''
  }catch(e){a.state='Pass';a.reason=e.message;a.blocked=true}
@@ -109,3 +115,4 @@ export function journal(file){
   last(){return parse(db.prepare('SELECT body FROM runs ORDER BY id DESC LIMIT 1').get())}
  }
 }
+

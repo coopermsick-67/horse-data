@@ -45,7 +45,7 @@ export function withChart(r,c){
  }))
  if(conflict||r.correction||r.blocked||r.state==='Review'&&!['Field changed after forecast','Starter count changed'].includes(r.reason))
   return {...r,state:'Review',reason:'Check paper evidence'}
- return {...r,state:'Scored',results:[c],chart:c.source}
+ return {...r,state:'Scored',results:[c],chart:c.source,confirmedField:r.state==='Scored'?r.versions.at(-1).field?.map(h=>h[0]):[]}
 }
 function leg(r,v,k,n){
  const done=(status,back=0)=>({status,stake:n,back})
@@ -65,7 +65,7 @@ function leg(r,v,k,n){
  const gross=q.paid[pos]*(box?100:n)/q.base
  return Number.isSafeInteger(gross)?done('hit',gross):done('pending')
 }
-function total(legs){
+export function total(legs){
  const x={stake:0,gross:0,refund:0,pending:0,off:0,hit:0,settled:0}
  for(const l of legs){
   if(l.status==='off')x.off+=l.stake
@@ -78,15 +78,17 @@ function total(legs){
  x.verdict=x.pending?'Pending':!x.stake?'No action':x.net>0?'Profit':x.net<0?'Loss':'Break-even'
  return x
 }
-export function ticket(r){
+export function ticket(r,short=false){
  const v=r.versions.at(-1)
- if(!valid(v?.picks)||['Missed','Pass'].includes(r.state))return null
+ const singles=short===true&&[1,2].includes(v?.picks?.length)&&v.picks.every(p=>/^\d+[A-Z]?$/.test(p))
+ if(!(singles||valid(v?.picks))||['Missed','Pass'].includes(r.state))return null
  const play=(n,count)=>columns.slice(0,count).map(k=>leg(r,v,k,n))
  const wps=play(200,3),box=[leg(r,v,'tri',600)]
  const parts={win:play(600,1),wp:play(300,2),wps,box,combined:[...wps,...box]}
+ if(singles){delete parts.box;delete parts.combined}
  return {at:v.at,first:v.picks[0],order:v.picks,designated:v.wps===v.picks[0],legs:Object.fromEntries(columns.map((k,i)=>[k,wps[i]])),...total(wps),parts}
 }
-function aggregate(parts){
+export function aggregate(parts){
  const a=total(parts.flat())
  let balance=0,peak=0,drawdown=0,streak=0,longest=0,profitable=0,hits=0,count=0,partial=0,full=0
  for(const legs of parts){

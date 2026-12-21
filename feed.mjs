@@ -1,3 +1,4 @@
+import {evidence} from './longshots.mjs'
 import {readPrices,ticket} from './paper.mjs'
 import {visible} from './engine/sources.mjs'
 import {day,iso} from './journal.mjs'
@@ -50,7 +51,7 @@ export function parseCard(html,trackId,date){
    r.status='pending'
   }else{
    r.reserves=reserves.map(program).filter(Boolean)
-   r.runners=rows.filter(x=>!reserves.includes(x)).map(row=>({program:program(row),name:getName(row),
+   r.runners=rows.filter(x=>!reserves.includes(x)).map(row=>({program:program(row),name:getName(row),evidence:evidence(row),
     odds:clean(row.match(/<td[^>]*class="[^"]*col-ml[^"]*"[^>]*>([\s\S]*?)<\/td>/i)?.[1]).replace(/\s/g,''),
     scratched:marked.includes(program(row))||/\b(?:scr|scratched|scratch)\b/i.test(row.split('>')[0])||/\bSCR\b/i.test(clean(row))})).filter(h=>!h.scratched||h.program)
    const listed=r.runners.filter(h=>!h.scratched).length

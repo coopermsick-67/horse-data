@@ -1,3 +1,4 @@
+import {records,compareBooks,comparisonLines} from './comparison.mjs'
 // The ledger branch holds data only. Never execute code from that branch.
 import {existsSync,mkdirSync,readFileSync,writeFileSync,readdirSync} from 'node:fs'
 import {join} from 'node:path'
@@ -26,7 +27,8 @@ function page(date,races,s){
  const graded=audited(date,races)
  const output=['# '+date+' · Race journal','[All dates](../README.md) · Times Eastern · Published race cards, no account availability check.','Forecast feed checked '+day(report.finished)+' '+time(report.finished)+' ET · '+s.forecast+' forecast · '+s.scored+' scored · '+s.win+' wins · '+s.show+' top-three finishes · '+s.exact+' exact orders.',
  ...paperLines(graded),
- 'Paper supplements and source charts do not change the model grade. * indicates a partially refunded ticket. '+[...new Set(graded.map(r=>r.chart).filter(Boolean))].map(u=>'[Chart '+u.split('/').pop().split('1')[0]+']('+u+')').join(' · '),'',,'## Entries and finishes','',
+ ...(date>="2026-12-21"?comparisonLines(records(graded)):[]),
+ 'Paper supplements and source charts do not change the model grade. * indicates a partially refunded ticket. '+[...new Set(graded.map(r=>r.chart).filter(Boolean))].map(u=>'[Chart '+u.split('/').pop().split('1')[0]+']('+u+')').join(' · '),'','## Entries and finishes','',
  'Top three use the saved pre-race board. WPS is a finish ranking. An asterisk flags a tie. Held picks appear for audit only.','','|Post ET|Track|Race|Top three|WPS|Actual|Grade|Saved ET|Win net|WP net|WPS net|Box net|Combined net|','|---|---|---|---|---|---|---|---|---|---|---|---|---|']
  for(const [i,r] of races.entries()){
   const v=r.versions.at(-1),s=r.score
@@ -39,8 +41,9 @@ function page(date,races,s){
 }
 for(const d of db.dates()){
  if(d<'2026-12-20')continue; const races=db.rows(d),stats=summary(races)
+ const trial=d>='2026-12-21'?compareBooks(records(audited(d,races))):undefined
  if(d<ymd(-1)&&!races.some(r=>r.checked>=report.started))continue
- writeFileSync(path(d,'json'),JSON.stringify({date:d,stats,paper:paper(audited(d,races)),races},null,1)+'\n')
+ writeFileSync(path(d,'json'),JSON.stringify({date:d,stats,trial,paper:paper(audited(d,races)),races},null,1)+'\n')
  writeFileSync(path(d,'md'),page(d,races,stats))
 }
 const all=[...new Set([...days,...db.dates()])].sort().reverse()
@@ -67,8 +70,12 @@ for(const d of all){
  lines.push(line('['+d+'](days/'+d+'.md)',s))
  if(d>=today)console.log(d,JSON.stringify(s))
 }
+const trial=records(cumulative.filter(r=>r.date>='2026-12-21'))
+const weekly=trial.filter(r=>r.date<='2026-12-27')
 const nav=[today,ymd(1),ymd(-1)].filter(d=>all.includes(d)).map(d=>'['+d+'](days/'+d+'.md)').join(' · ')
 writeFileSync(join(folder,'README.md'),['# MAC Equine · Daily journal',nav,'Forecast feed checked '+report.finished+' UTC · '+report.loaded+'/'+report.tracks+' track cards · '+report.seen+' races read.',report.coverage,'[Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)',...report.issues.map(safe),
+ ...(trial.length?comparisonLines(trial,false):[]),
+ ...(weekly.length&&trial.length!==weekly.length?['','## Dec 21–27 cohort',...comparisonLines(weekly,false)]:[]),
  '','## Paper results by day','','|Day|Strategy|Closed|Open stake|Settled stake|Gross|Net|ROI|Status|','|---|---|---|---|---|---|---|---|---|',...paperTable,'','## Cumulative since December 20, 2026','',...paperLines(cumulative),'','## Accuracy','',
  'The first pick counts for win, top two and top three. Covered means any selection won. Pair and exact require the predicted order. Box counts the same three in any order. Only scored races enter rates.','',
  '|Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...(all.length?[line('All dates',totals)]:[]),...lines,'','## All dates by track','','|Track|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|','|---|---|---|---|---|---|---|---|---|---|---|',...[...byTrack.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([track,s])=>line(safe(track),s)),''].join('\n'))
