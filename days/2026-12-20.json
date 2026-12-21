@@ -3,219 +3,219 @@
  "stats": {
   "total": 71,
   "forecast": 70,
-  "scored": 31,
-  "win": 14,
-  "place": 19,
-  "show": 22,
-  "pair": 3,
+  "scored": 42,
+  "win": 19,
+  "place": 25,
+  "show": 30,
+  "pair": 6,
   "exact": 1,
-  "box": 5,
-  "covered": 22,
-  "hits": 53
+  "box": 7,
+  "covered": 31,
+  "hits": 72
  },
  "paper": {
   "races": 70,
   "baseline": 9,
-  "unresolved": 22,
+  "unresolved": 11,
   "skipped": 1,
   "win": {
-   "stake": 27000,
-   "gross": 30036,
+   "stake": 33600,
+   "gross": 37536,
    "refund": 1800,
-   "pending": 13200,
+   "pending": 6600,
    "off": 0,
-   "hit": 16,
-   "settled": 45,
-   "net": 3036,
-   "roi": 11.244444444444444,
+   "hit": 21,
+   "settled": 56,
+   "net": 3936,
+   "roi": 11.714285714285714,
    "verdict": "Pending",
-   "count": 45,
-   "full": 45,
+   "count": 56,
+   "full": 56,
    "partial": 0,
-   "hits": 16,
-   "profitable": 16,
-   "drawdown": 3888,
-   "longest": 5,
+   "hits": 21,
+   "profitable": 21,
+   "drawdown": 4668,
+   "longest": 6,
    "nextReview": 500
   },
   "wp": {
-   "stake": 27000,
-   "gross": 28377,
+   "stake": 33600,
+   "gross": 35322,
    "refund": 1800,
-   "pending": 13200,
+   "pending": 6600,
    "off": 0,
-   "hit": 40,
-   "settled": 90,
-   "net": 1377,
-   "roi": 5.1,
+   "hit": 51,
+   "settled": 112,
+   "net": 1722,
+   "roi": 5.125,
    "verdict": "Pending",
-   "count": 45,
-   "full": 45,
+   "count": 56,
+   "full": 56,
    "partial": 0,
-   "hits": 24,
-   "profitable": 17,
-   "drawdown": 3267,
-   "longest": 5,
+   "hits": 30,
+   "profitable": 22,
+   "drawdown": 4104,
+   "longest": 6,
    "nextReview": 500
   },
   "wps": {
-   "stake": 27000,
-   "gross": 27160,
+   "stake": 33600,
+   "gross": 33840,
    "refund": 1800,
-   "pending": 13200,
+   "pending": 6600,
    "off": 0,
-   "hit": 71,
-   "settled": 135,
-   "net": 160,
-   "roi": 0.5925925925925926,
+   "hit": 90,
+   "settled": 168,
+   "net": 240,
+   "roi": 0.7142857142857143,
    "verdict": "Pending",
-   "count": 45,
-   "full": 45,
+   "count": 56,
+   "full": 56,
    "partial": 0,
-   "hits": 31,
-   "profitable": 18,
-   "drawdown": 2852,
-   "longest": 4,
+   "hits": 39,
+   "profitable": 23,
+   "drawdown": 4170,
+   "longest": 6,
    "nextReview": 500
   },
   "box": {
-   "stake": 25200,
-   "gross": 23560,
-   "refund": 4200,
-   "pending": 12600,
+   "stake": 31800,
+   "gross": 27400,
+   "refund": 4800,
+   "pending": 5400,
    "off": 0,
-   "hit": 6,
-   "settled": 42,
-   "net": -1640,
-   "roi": -6.507936507936508,
+   "hit": 8,
+   "settled": 53,
+   "net": -4400,
+   "roi": -13.836477987421384,
    "verdict": "Pending",
-   "count": 42,
-   "full": 42,
+   "count": 53,
+   "full": 53,
    "partial": 0,
-   "hits": 6,
-   "profitable": 6,
+   "hits": 8,
+   "profitable": 8,
    "drawdown": 9520,
-   "longest": 10,
+   "longest": 13,
    "nextReview": 500
   },
   "combined": {
-   "stake": 52200,
-   "gross": 50720,
-   "refund": 6000,
-   "pending": 25800,
+   "stake": 65400,
+   "gross": 61240,
+   "refund": 6600,
+   "pending": 12000,
    "off": 0,
-   "hit": 77,
-   "settled": 177,
-   "net": -1480,
-   "roi": -2.835249042145594,
+   "hit": 98,
+   "settled": 221,
+   "net": -4160,
+   "roi": -6.36085626911315,
    "verdict": "Pending",
-   "count": 45,
-   "full": 42,
+   "count": 56,
+   "full": 53,
    "partial": 0,
-   "hits": 31,
-   "profitable": 13,
-   "drawdown": 8758,
+   "hits": 39,
+   "profitable": 16,
+   "drawdown": 10630,
    "longest": 8,
    "nextReview": 500
   },
   "matched": {
    "win": {
-    "stake": 25200,
-    "gross": 30036,
+    "stake": 31800,
+    "gross": 37536,
     "refund": 0,
     "pending": 0,
     "off": 0,
-    "hit": 16,
-    "settled": 42,
-    "net": 4836,
-    "roi": 19.19047619047619,
+    "hit": 21,
+    "settled": 53,
+    "net": 5736,
+    "roi": 18.037735849056602,
     "verdict": "Profit",
-    "count": 42,
-    "full": 42,
+    "count": 53,
+    "full": 53,
     "partial": 0,
-    "hits": 16,
-    "profitable": 16,
+    "hits": 21,
+    "profitable": 21,
     "drawdown": 3660,
-    "longest": 5,
+    "longest": 6,
     "nextReview": 500
    },
    "wp": {
-    "stake": 25200,
-    "gross": 27417,
+    "stake": 31800,
+    "gross": 34362,
     "refund": 0,
     "pending": 0,
     "off": 0,
-    "hit": 38,
-    "settled": 84,
-    "net": 2217,
-    "roi": 8.797619047619047,
+    "hit": 49,
+    "settled": 106,
+    "net": 2562,
+    "roi": 8.056603773584905,
     "verdict": "Profit",
-    "count": 42,
-    "full": 42,
+    "count": 53,
+    "full": 53,
     "partial": 0,
-    "hits": 22,
-    "profitable": 17,
-    "drawdown": 3267,
-    "longest": 4,
+    "hits": 28,
+    "profitable": 22,
+    "drawdown": 3864,
+    "longest": 6,
     "nextReview": 500
    },
    "wps": {
-    "stake": 25200,
-    "gross": 25750,
+    "stake": 31800,
+    "gross": 32430,
     "refund": 0,
     "pending": 0,
     "off": 0,
-    "hit": 66,
-    "settled": 126,
-    "net": 550,
-    "roi": 2.1825396825396823,
+    "hit": 85,
+    "settled": 159,
+    "net": 630,
+    "roi": 1.9811320754716981,
     "verdict": "Profit",
-    "count": 42,
-    "full": 42,
+    "count": 53,
+    "full": 53,
     "partial": 0,
-    "hits": 28,
-    "profitable": 17,
-    "drawdown": 2852,
-    "longest": 4,
+    "hits": 36,
+    "profitable": 22,
+    "drawdown": 4080,
+    "longest": 6,
     "nextReview": 500
    },
    "box": {
-    "stake": 25200,
-    "gross": 23560,
+    "stake": 31800,
+    "gross": 27400,
     "refund": 0,
     "pending": 0,
     "off": 0,
-    "hit": 6,
-    "settled": 42,
-    "net": -1640,
-    "roi": -6.507936507936508,
+    "hit": 8,
+    "settled": 53,
+    "net": -4400,
+    "roi": -13.836477987421384,
     "verdict": "Loss",
-    "count": 42,
-    "full": 42,
+    "count": 53,
+    "full": 53,
     "partial": 0,
-    "hits": 6,
-    "profitable": 6,
+    "hits": 8,
+    "profitable": 8,
     "drawdown": 9520,
-    "longest": 10,
+    "longest": 13,
     "nextReview": 500
    },
    "combined": {
-    "stake": 50400,
-    "gross": 49310,
+    "stake": 63600,
+    "gross": 59830,
     "refund": 0,
     "pending": 0,
     "off": 0,
-    "hit": 72,
-    "settled": 168,
-    "net": -1090,
-    "roi": -2.1626984126984126,
+    "hit": 93,
+    "settled": 212,
+    "net": -3770,
+    "roi": -5.927672955974843,
     "verdict": "Loss",
-    "count": 42,
-    "full": 42,
+    "count": 53,
+    "full": 53,
     "partial": 0,
-    "hits": 28,
-    "profitable": 12,
-    "drawdown": 8368,
+    "hits": 36,
+    "profitable": 15,
+    "drawdown": 10630,
     "longest": 8,
     "nextReview": 500
    }
@@ -378,7 +378,7 @@
    ],
    "firstPost": "2026-12-20T16:40:00.000Z",
    "post": "2026-12-20T16:40:00.000Z",
-   "checked": "2026-12-20T23:49:49.311Z",
+   "checked": "2026-12-21T04:14:56.552Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-1",
    "surface": "synthetic",
    "reason": "",
@@ -542,7 +542,7 @@
    ],
    "firstPost": "2026-12-20T17:00:00.000Z",
    "post": "2026-12-20T17:00:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.024Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -711,7 +711,7 @@
    ],
    "firstPost": "2026-12-20T17:10:00.000Z",
    "post": "2026-12-20T17:10:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.553Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-2",
    "surface": "synthetic",
    "reason": "",
@@ -865,7 +865,7 @@
    ],
    "firstPost": "2026-12-20T17:15:00.000Z",
    "post": "2026-12-20T17:15:00.000Z",
-   "checked": "2026-12-20T23:49:50.251Z",
+   "checked": "2026-12-21T04:14:57.512Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -1029,7 +1029,7 @@
    ],
    "firstPost": "2026-12-20T17:20:00.000Z",
    "post": "2026-12-20T17:20:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.450Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-1",
    "surface": "synthetic",
    "reason": "",
@@ -1188,7 +1188,7 @@
    ],
    "firstPost": "2026-12-20T17:28:00.000Z",
    "post": "2026-12-20T17:28:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.024Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-2",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -1353,7 +1353,7 @@
    ],
    "firstPost": "2026-12-20T17:39:00.000Z",
    "post": "2026-12-20T17:38:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.553Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-3",
    "surface": "synthetic",
    "reason": "",
@@ -1506,8 +1506,8 @@
     }
    ],
    "firstPost": "2026-12-20T17:43:00.000Z",
-   "post": "2026-12-20T17:45:00.000Z",
-   "checked": "2026-12-20T23:49:50.251Z",
+   "post": "2026-12-20T17:43:00.000Z",
+   "checked": "2026-12-21T04:14:57.512Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -1722,7 +1722,7 @@
    ],
    "firstPost": "2026-12-20T17:49:00.000Z",
    "post": "2026-12-20T17:48:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.451Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-2",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -1886,14 +1886,61 @@
       }
      },
      "at": "2026-12-20T19:49:54.530Z"
+    },
+    {
+     "finish": [
+      "2",
+      "3",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        460,
+        3020
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        300,
+        1080,
+        760
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        96620
+       ],
+       "order": [
+        "2",
+        "3",
+        "6"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:57.024Z"
     }
    ],
    "firstPost": "2026-12-20T17:56:00.000Z",
    "post": "2026-12-20T17:56:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.024Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-3",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -2055,7 +2102,7 @@
    ],
    "firstPost": "2026-12-20T18:08:00.000Z",
    "post": "2026-12-20T18:07:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.553Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-4",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -2199,8 +2246,8 @@
     }
    ],
    "firstPost": "2026-12-20T18:11:00.000Z",
-   "post": "2026-12-20T18:14:00.000Z",
-   "checked": "2026-12-20T23:49:50.251Z",
+   "post": "2026-12-20T18:11:00.000Z",
+   "checked": "2026-12-21T04:14:57.512Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -2448,7 +2495,7 @@
    ],
    "firstPost": "2026-12-20T18:19:00.000Z",
    "post": "2026-12-20T18:18:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.451Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-3",
    "surface": "synthetic",
    "reason": "",
@@ -2607,7 +2654,7 @@
    ],
    "firstPost": "2026-12-20T18:26:00.000Z",
    "post": "2026-12-20T18:26:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.024Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -2766,7 +2813,7 @@
    ],
    "firstPost": "2026-12-20T18:30:00.000Z",
    "post": "2026-12-20T18:30:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.924Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-1",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -3037,7 +3084,7 @@
    ],
    "firstPost": "2026-12-20T18:38:00.000Z",
    "post": "2026-12-20T18:37:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.553Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-5",
    "surface": "synthetic",
    "reason": "Field changed after forecast",
@@ -3234,14 +3281,61 @@
       }
      },
      "at": "2026-12-20T21:31:52.868Z"
+    },
+    {
+     "finish": [
+      "4",
+      "6",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1160
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        800,
+        1000
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        480,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        6800
+       ],
+       "order": [
+        "4",
+        "6",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:57.512Z"
     }
    ],
    "firstPost": "2026-12-20T18:39:00.000Z",
-   "post": "2026-12-20T18:42:00.000Z",
-   "checked": "2026-12-20T23:49:50.251Z",
+   "post": "2026-12-20T18:39:00.000Z",
+   "checked": "2026-12-21T04:14:57.512Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-4",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -3378,7 +3472,7 @@
    ],
    "firstPost": "2026-12-20T18:45:00.000Z",
    "post": "2026-12-20T18:45:00.000Z",
-   "checked": "2026-12-20T23:49:51.750Z",
+   "checked": "2026-12-21T04:14:59.398Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -3586,7 +3680,7 @@
    ],
    "firstPost": "2026-12-20T18:49:00.000Z",
    "post": "2026-12-20T18:48:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.451Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-4",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -3749,14 +3843,61 @@
       }
      },
      "at": "2026-12-20T19:49:54.530Z"
+    },
+    {
+     "finish": [
+      "2",
+      "4",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        880
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        480,
+        740
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        360,
+        360,
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        9040
+       ],
+       "order": [
+        "2",
+        "4",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:57.025Z"
     }
    ],
    "firstPost": "2026-12-20T18:55:00.000Z",
    "post": "2026-12-20T18:55:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.025Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-5",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -3965,7 +4106,7 @@
    ],
    "firstPost": "2026-12-20T18:58:00.000Z",
    "post": "2026-12-20T18:58:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.924Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-2",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -4167,7 +4308,7 @@
    ],
    "firstPost": "2026-12-20T19:07:00.000Z",
    "post": "2026-12-20T19:07:00.000Z",
-   "checked": "2026-12-20T23:49:50.251Z",
+   "checked": "2026-12-21T04:14:57.512Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-5",
    "surface": "dirt",
    "reason": "",
@@ -4341,7 +4482,7 @@
    ],
    "firstPost": "2026-12-20T19:08:00.000Z",
    "post": "2026-12-20T19:11:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.553Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-6",
    "surface": "synthetic",
    "reason": "",
@@ -4505,7 +4646,7 @@
    ],
    "firstPost": "2026-12-20T19:15:00.000Z",
    "post": "2026-12-20T19:18:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.398Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-2",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -4704,7 +4845,7 @@
    ],
    "firstPost": "2026-12-20T19:18:00.000Z",
    "post": "2026-12-20T19:19:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.451Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-5",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -4920,14 +5061,61 @@
       }
      },
      "at": "2026-12-20T20:17:30.847Z"
+    },
+    {
+     "finish": [
+      "5",
+      "8",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        400,
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        260,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        2910
+       ],
+       "order": [
+        "5",
+        "8",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:57.025Z"
     }
    ],
    "firstPost": "2026-12-20T19:25:00.000Z",
    "post": "2026-12-20T19:25:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.025Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-6",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -5116,7 +5304,7 @@
    ],
    "firstPost": "2026-12-20T19:28:00.000Z",
    "post": "2026-12-20T19:28:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -5332,7 +5520,7 @@
    ],
    "firstPost": "2026-12-20T19:35:00.000Z",
    "post": "2026-12-20T19:35:00.000Z",
-   "checked": "2026-12-20T23:49:50.251Z",
+   "checked": "2026-12-21T04:14:57.513Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -5653,7 +5841,7 @@
    ],
    "firstPost": "2026-12-20T19:38:00.000Z",
    "post": "2026-12-20T19:41:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.554Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-7",
    "surface": "synthetic",
    "reason": "",
@@ -5859,7 +6047,7 @@
    ],
    "firstPost": "2026-12-20T19:48:00.000Z",
    "post": "2026-12-20T19:49:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.451Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-6",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -6021,7 +6209,7 @@
    ],
    "firstPost": "2026-12-20T19:45:00.000Z",
    "post": "2026-12-20T19:51:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.398Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-3",
    "surface": "turf",
    "reason": "Field changed after forecast",
@@ -6208,7 +6396,7 @@
    ],
    "firstPost": "2026-12-20T19:55:00.000Z",
    "post": "2026-12-20T19:55:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "checked": "2026-12-21T04:14:57.025Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -6500,7 +6688,7 @@
    ],
    "firstPost": "2026-12-20T19:58:00.000Z",
    "post": "2026-12-20T19:57:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -6658,7 +6846,7 @@
    ],
    "firstPost": "2026-12-20T20:03:00.000Z",
    "post": "2026-12-20T20:03:00.000Z",
-   "checked": "2026-12-20T23:49:50.252Z",
+   "checked": "2026-12-21T04:14:57.513Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -6986,7 +7174,7 @@
    ],
    "firstPost": "2026-12-20T20:09:00.000Z",
    "post": "2026-12-20T20:12:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.554Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-8",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -7137,7 +7325,7 @@
    ],
    "firstPost": "2026-12-20T20:18:00.000Z",
    "post": "2026-12-20T20:19:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.451Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-7",
    "surface": "synthetic",
    "reason": "Surface changed",
@@ -7437,11 +7625,58 @@
       }
      },
      "at": "2026-12-20T21:31:52.340Z"
+    },
+    {
+     "finish": [
+      "2",
+      "6",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        2120
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        480,
+        210
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        480,
+        210,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        9830
+       ],
+       "order": [
+        "2",
+        "6",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:57.025Z"
     }
    ],
    "firstPost": "2026-12-20T20:25:00.000Z",
-   "post": "2026-12-20T20:24:00.000Z",
-   "checked": "2026-12-20T23:49:49.782Z",
+   "post": "2026-12-20T20:25:00.000Z",
+   "checked": "2026-12-21T04:14:57.025Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-20/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -7647,7 +7882,7 @@
    ],
    "firstPost": "2026-12-20T20:15:00.000Z",
    "post": "2026-12-20T20:25:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.398Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -7797,7 +8032,7 @@
    ],
    "firstPost": "2026-12-20T20:28:00.000Z",
    "post": "2026-12-20T20:27:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-5",
    "surface": "dirt",
    "reason": "No pre-race forecast",
@@ -7946,8 +8181,8 @@
     }
    ],
    "firstPost": "2026-12-20T20:31:00.000Z",
-   "post": "2026-12-20T20:32:00.000Z",
-   "checked": "2026-12-20T23:49:50.252Z",
+   "post": "2026-12-20T20:31:00.000Z",
+   "checked": "2026-12-21T04:14:57.513Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-20/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -8173,7 +8408,7 @@
    ],
    "firstPost": "2026-12-20T20:40:00.000Z",
    "post": "2026-12-20T20:43:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.554Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-9",
    "surface": "synthetic",
    "reason": "",
@@ -8332,7 +8567,7 @@
    ],
    "firstPost": "2026-12-20T20:48:00.000Z",
    "post": "2026-12-20T20:49:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.452Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -8592,7 +8827,7 @@
    ],
    "firstPost": "2026-12-20T20:45:00.000Z",
    "post": "2026-12-20T20:55:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.399Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-5",
    "surface": "turf",
    "reason": "",
@@ -8823,7 +9058,7 @@
    ],
    "firstPost": "2026-12-20T20:58:00.000Z",
    "post": "2026-12-20T20:59:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -9108,7 +9343,7 @@
    ],
    "firstPost": "2026-12-20T21:10:00.000Z",
    "post": "2026-12-20T21:13:00.000Z",
-   "checked": "2026-12-20T23:49:49.312Z",
+   "checked": "2026-12-21T04:14:56.554Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-20/#race-10",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -9472,7 +9707,7 @@
    ],
    "firstPost": "2026-12-20T21:18:00.000Z",
    "post": "2026-12-20T21:19:00.000Z",
-   "checked": "2026-12-20T23:49:50.758Z",
+   "checked": "2026-12-21T04:14:58.452Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-9",
    "surface": "synthetic",
    "reason": "Surface changed",
@@ -9617,7 +9852,7 @@
    ],
    "firstPost": "2026-12-20T21:15:00.000Z",
    "post": "2026-12-20T21:25:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.399Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -9791,7 +10026,7 @@
    ],
    "firstPost": "2026-12-20T21:28:00.000Z",
    "post": "2026-12-20T21:29:00.000Z",
-   "checked": "2026-12-20T23:49:51.255Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -10188,7 +10423,7 @@
    ],
    "firstPost": "2026-12-20T21:48:00.000Z",
    "post": "2026-12-20T21:48:00.000Z",
-   "checked": "2026-12-20T23:49:50.759Z",
+   "checked": "2026-12-21T04:14:58.452Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-20/#race-10",
    "surface": "synthetic",
    "reason": "Starter count changed",
@@ -10456,7 +10691,7 @@
    ],
    "firstPost": "2026-12-20T21:45:00.000Z",
    "post": "2026-12-20T21:55:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.399Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-7",
    "surface": "turf",
    "reason": "",
@@ -10637,7 +10872,7 @@
    ],
    "firstPost": "2026-12-20T21:58:00.000Z",
    "post": "2026-12-20T21:58:00.000Z",
-   "checked": "2026-12-20T23:49:51.256Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -10886,11 +11121,60 @@
       }
      },
      "at": "2026-12-20T23:29:58.283Z"
+    },
+    {
+     "finish": [
+      "9",
+      "1",
+      "5"
+     ],
+     "scratches": [
+      "8"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        210,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        260,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1940
+       ],
+       "order": [
+        "9",
+        "1",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.399Z"
     }
    ],
    "firstPost": "2026-12-20T22:15:00.000Z",
    "post": "2026-12-20T22:25:00.000Z",
-   "checked": "2026-12-20T23:49:51.751Z",
+   "checked": "2026-12-21T04:14:59.399Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-20/#race-8",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -11060,7 +11344,7 @@
    ],
    "firstPost": "2026-12-20T22:26:00.000Z",
    "post": "2026-12-20T22:27:00.000Z",
-   "checked": "2026-12-20T23:49:51.256Z",
+   "checked": "2026-12-21T04:14:58.925Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-9",
    "surface": "dirt",
    "reason": "",
@@ -11189,15 +11473,77 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "3",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 11,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1840
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        552,
+        300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        390,
+        238,
+        756
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        15382
+       ],
+       "order": [
+        "9",
+        "3",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.881Z"
+    }
+   ],
    "firstPost": "2026-12-20T22:55:00.000Z",
    "post": "2026-12-20T22:55:00.000Z",
-   "checked": "2026-12-20T23:29:54.614Z",
+   "checked": "2026-12-21T04:14:59.881Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-1",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Pending",
+   "score": {
+    "win": false,
+    "place": true,
+    "show": true,
+    "covered": false,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": false,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
    "blocked": false,
    "closed": true
   },
@@ -11358,16 +11704,77 @@
       }
      },
      "at": "2026-12-20T23:29:57.775Z"
+    },
+    {
+     "finish": [
+      "8",
+      "7",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 12,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        860
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        540,
+        1160
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        480,
+        740,
+        1620
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        46265
+       ],
+       "order": [
+        "8",
+        "7",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:58.926Z"
     }
    ],
    "firstPost": "2026-12-20T22:54:00.000Z",
    "post": "2026-12-20T22:56:00.000Z",
-   "checked": "2026-12-20T23:49:51.256Z",
+   "checked": "2026-12-21T04:14:58.926Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-20/#race-10",
    "surface": "dirt",
-   "reason": "Starter count changed",
-   "score": null,
-   "state": "Review",
+   "reason": "",
+   "score": {
+    "win": false,
+    "place": false,
+    "show": false,
+    "covered": true,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": false,
+     "place": false,
+     "show": false
+    }
+   },
+   "state": "Scored",
    "blocked": false,
    "note": "Also eligible or main-track only · 13, 14",
    "closed": true
@@ -11558,15 +11965,79 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "10",
+      "5"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1216
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        644,
+        1048
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        396,
+        712,
+        338
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        13047
+       ],
+       "order": [
+        "1",
+        "10",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.881Z"
+    }
+   ],
    "firstPost": "2026-12-20T23:25:00.000Z",
-   "post": "2026-12-20T23:25:00.000Z",
-   "checked": "2026-12-20T23:29:54.616Z",
+   "post": "2026-12-20T23:29:00.000Z",
+   "checked": "2026-12-21T04:14:59.881Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-2",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Pending",
+   "score": {
+    "win": false,
+    "place": false,
+    "show": false,
+    "covered": false,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": false,
+     "place": false,
+     "show": false
+    }
+   },
+   "state": "Scored",
    "blocked": false,
    "closed": true
   },
@@ -11953,16 +12424,68 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "5",
+      "10"
+     ],
+     "scratches": [
+      "7",
+      "9"
+     ],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        818
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        404,
+        466
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        322,
+        356,
+        370
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        3695
+       ],
+       "order": [
+        "6",
+        "5",
+        "10"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.881Z"
+    }
+   ],
    "firstPost": "2026-12-20T23:55:00.000Z",
-   "post": "2026-12-20T23:55:00.000Z",
-   "checked": "2026-12-20T23:49:48.240Z",
+   "post": "2026-12-20T23:56:00.000Z",
+   "checked": "2026-12-21T04:14:59.881Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-3",
    "surface": "synthetic",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"turfway-park\",4]",
@@ -12347,16 +12870,83 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "11",
+      "2",
+      "8"
+     ],
+     "scratches": [
+      "3",
+      "5",
+      "12"
+     ],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1542
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        648,
+        604
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        468,
+        502,
+        938
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        26163
+       ],
+       "order": [
+        "11",
+        "2",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.881Z"
+    }
+   ],
    "firstPost": "2026-12-21T00:25:00.000Z",
-   "post": "2026-12-21T00:25:00.000Z",
-   "checked": "2026-12-20T23:49:48.249Z",
+   "post": "2026-12-21T00:28:00.000Z",
+   "checked": "2026-12-21T04:14:59.881Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-4",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": false,
+    "place": false,
+    "show": false,
+    "covered": true,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": false,
+     "place": false,
+     "show": false
+    }
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"turfway-park\",5]",
@@ -12468,17 +13058,83 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "7",
+      "11"
+     ],
+     "scratches": [
+      "13",
+      "14"
+     ],
+     "starters": 12,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1406
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        640,
+        2338
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        292,
+        916,
+        234
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        21507
+       ],
+       "order": [
+        "9",
+        "7",
+        "11"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.882Z"
+    }
+   ],
    "firstPost": "2026-12-21T00:55:00.000Z",
-   "post": "2026-12-21T00:55:00.000Z",
-   "checked": "2026-12-20T23:49:48.250Z",
+   "post": "2026-12-21T00:56:00.000Z",
+   "checked": "2026-12-21T04:14:59.882Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-5",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
+   "score": {
+    "win": false,
+    "place": false,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": false,
+     "place": false,
+     "show": true
+    }
+   },
+   "state": "Scored",
    "blocked": false,
-   "note": "Also eligible or main-track only · 13, 14"
+   "note": "Also eligible or main-track only · 13, 14",
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",1]",
@@ -12555,16 +13211,75 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "3",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        360,
+        620
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        220,
+        210
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        870
+       ],
+       "order": [
+        "1",
+        "3",
+        "2"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:56.055Z"
+    }
+   ],
    "firstPost": "2026-12-21T01:15:00.000Z",
    "post": "2026-12-21T01:15:00.000Z",
-   "checked": "2026-12-20T23:49:48.838Z",
+   "checked": "2026-12-21T04:14:56.055Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-1",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 3,
+    "pair": false,
+    "box": true,
+    "exact": false,
+    "wps": null
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"turfway-park\",6]",
@@ -12980,16 +13695,82 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "8",
+      "6"
+     ],
+     "scratches": [
+      "1",
+      "3"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        334
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        250,
+        442
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        214,
+        300,
+        264
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        897
+       ],
+       "order": [
+        "7",
+        "8",
+        "6"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.882Z"
+    }
+   ],
    "firstPost": "2026-12-21T01:25:00.000Z",
    "post": "2026-12-21T01:25:00.000Z",
-   "checked": "2026-12-20T23:49:48.252Z",
+   "checked": "2026-12-21T04:14:59.882Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-6",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": true,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": true,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",2]",
@@ -13066,16 +13847,75 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "2",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        460
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        300,
+        300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        240,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        1870
+       ],
+       "order": [
+        "1",
+        "2",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:56.056Z"
+    }
+   ],
    "firstPost": "2026-12-21T01:43:00.000Z",
-   "post": "2026-12-21T01:43:00.000Z",
-   "checked": "2026-12-20T23:49:48.839Z",
+   "post": "2026-12-21T01:46:00.000Z",
+   "checked": "2026-12-21T04:14:56.056Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-2",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": true,
+    "box": false,
+    "exact": false,
+    "wps": null
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"turfway-park\",7]",
@@ -13263,16 +14103,81 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "9",
+      "7"
+     ],
+     "scratches": [
+      "8"
+     ],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1026
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        640,
+        562
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        494,
+        388,
+        986
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        18721
+       ],
+       "order": [
+        "6",
+        "9",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.882Z"
+    }
+   ],
    "firstPost": "2026-12-21T01:55:00.000Z",
-   "post": "2026-12-21T01:55:00.000Z",
-   "checked": "2026-12-20T23:49:48.253Z",
+   "post": "2026-12-21T01:54:00.000Z",
+   "checked": "2026-12-21T04:14:59.882Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-7",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": true,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",3]",
@@ -13359,16 +14264,75 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "6",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        880
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        380,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        240,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        2970
+       ],
+       "order": [
+        "3",
+        "6",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:56.057Z"
+    }
+   ],
    "firstPost": "2026-12-21T02:11:00.000Z",
-   "post": "2026-12-21T02:11:00.000Z",
-   "checked": "2026-12-20T23:49:48.839Z",
+   "post": "2026-12-21T02:13:00.000Z",
+   "checked": "2026-12-21T04:14:56.057Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-3",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": false,
+    "place": false,
+    "show": true,
+    "covered": true,
+    "hits": 3,
+    "pair": false,
+    "box": true,
+    "exact": false,
+    "wps": null
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"turfway-park\",8]",
@@ -13859,17 +14823,70 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "10",
+      "8",
+      "1"
+     ],
+     "scratches": [
+      "5",
+      "12",
+      "14"
+     ],
+     "starters": 11,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1656
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        998,
+        3090
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        560,
+        1220,
+        2544
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        562535
+       ],
+       "order": [
+        "10",
+        "8",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.882Z"
+    }
+   ],
    "firstPost": "2026-12-21T02:25:00.000Z",
-   "post": "2026-12-21T02:25:00.000Z",
-   "checked": "2026-12-20T23:49:48.253Z",
+   "post": "2026-12-21T02:24:00.000Z",
+   "checked": "2026-12-21T04:14:59.882Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-8",
    "surface": "synthetic",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
+   "state": "Review",
    "blocked": false,
-   "note": "Also eligible or main-track only · 13"
+   "note": "Also eligible or main-track only · 13",
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",4]",
@@ -13951,16 +14968,75 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "3",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        280,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        220,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 100,
+       "paid": [
+        1020
+       ],
+       "order": [
+        "6",
+        "3",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:56.057Z"
+    }
+   ],
    "firstPost": "2026-12-21T02:39:00.000Z",
-   "post": "2026-12-21T02:39:00.000Z",
-   "checked": "2026-12-20T23:49:48.839Z",
+   "post": "2026-12-21T02:40:00.000Z",
+   "checked": "2026-12-21T04:14:56.057Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-4",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": true,
+    "box": false,
+    "exact": false,
+    "wps": null
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"turfway-park\",9]",
@@ -14355,17 +15431,69 @@
      ]
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "12",
+      "13",
+      "8"
+     ],
+     "scratches": [
+      "6",
+      "11"
+     ],
+     "starters": 11,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        11540
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        3832,
+        576
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        1312,
+        376,
+        336
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        59554
+       ],
+       "order": [
+        "12",
+        "13",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-21T04:14:59.882Z"
+    }
+   ],
    "firstPost": "2026-12-21T02:55:00.000Z",
-   "post": "2026-12-21T02:55:00.000Z",
-   "checked": "2026-12-20T23:49:48.254Z",
+   "post": "2026-12-21T02:54:00.000Z",
+   "checked": "2026-12-21T04:14:59.882Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-20/#race-9",
    "surface": "synthetic",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
+   "state": "Review",
    "blocked": false,
-   "note": "Also eligible or main-track only · 13"
+   "note": "Also eligible or main-track only · 13",
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",5]",
@@ -14449,14 +15577,15 @@
    ],
    "results": [],
    "firstPost": "2026-12-21T03:07:00.000Z",
-   "post": "2026-12-21T03:07:00.000Z",
-   "checked": "2026-12-20T23:49:48.839Z",
+   "post": "2026-12-21T03:06:00.000Z",
+   "checked": "2026-12-21T04:14:56.057Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-5",
    "surface": "dirt",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",6]",
@@ -14606,14 +15735,15 @@
    ],
    "results": [],
    "firstPost": "2026-12-21T03:35:00.000Z",
-   "post": "2026-12-21T03:35:00.000Z",
-   "checked": "2026-12-20T23:49:48.840Z",
+   "post": "2026-12-21T03:34:00.000Z",
+   "checked": "2026-12-21T04:14:56.057Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-6",
    "surface": "dirt",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",7]",
@@ -14697,14 +15827,15 @@
    ],
    "results": [],
    "firstPost": "2026-12-21T04:03:00.000Z",
-   "post": "2026-12-21T04:03:00.000Z",
-   "checked": "2026-12-20T23:49:48.840Z",
+   "post": "2026-12-21T04:02:00.000Z",
+   "checked": "2026-12-21T04:14:56.057Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-7",
    "surface": "dirt",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-20\",\"los-alamitos\",8]",
@@ -14804,12 +15935,98 @@
        null
       ]
      ]
+    },
+    {
+     "at": "2026-12-21T04:14:56.057Z",
+     "post": "2026-12-21T04:31:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-21T04:14:56.057Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "10",
+      "8",
+      "7"
+     ],
+     "names": [
+      "Doodah Cartel",
+      "Hi Octane",
+      "Brother Ray"
+     ],
+     "field": [
+      [
+       "2",
+       "Went to London",
+       "12/1"
+      ],
+      [
+       "3",
+       "More of It",
+       "20/1"
+      ],
+      [
+       "4",
+       "Muscle Max",
+       "30/1"
+      ],
+      [
+       "5",
+       "Sm My Valentine",
+       "10/1"
+      ],
+      [
+       "6",
+       "Slatedtoshine",
+       "10/1"
+      ],
+      [
+       "7",
+       "Brother Ray",
+       "5/1"
+      ],
+      [
+       "8",
+       "Hi Octane",
+       "4/1"
+      ],
+      [
+       "9",
+       "Got You Figured",
+       "12/1"
+      ],
+      [
+       "10",
+       "Doodah Cartel",
+       "8/5"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": null,
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ]
     }
    ],
    "results": [],
    "firstPost": "2026-12-21T04:31:00.000Z",
    "post": "2026-12-21T04:31:00.000Z",
-   "checked": "2026-12-20T23:49:48.840Z",
+   "checked": "2026-12-21T04:14:56.057Z",
    "url": "https://turfarchive.com/tracks/los-alamitos/2026-12-20/#race-8",
    "surface": "dirt",
    "reason": "",
