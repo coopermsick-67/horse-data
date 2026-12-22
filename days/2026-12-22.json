@@ -94,8 +94,8 @@
     "box": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 1200,
+     "pending": 19800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -111,14 +111,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 33,
      "withoutLargest": 0
     },
     "combined": {
      "stake": 0,
      "gross": 0,
      "refund": 0,
-     "pending": 42000,
+     "pending": 40800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -148,8 +148,8 @@
     "win": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 1200,
+     "pending": 19800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -165,14 +165,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 33,
      "withoutLargest": 0
     },
     "wp": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 1200,
+     "pending": 19800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -188,14 +188,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 33,
      "withoutLargest": 0
     },
     "wps": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 1200,
+     "pending": 19800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -211,14 +211,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 33,
      "withoutLargest": 0
     },
     "box": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 20400,
+     "refund": 3000,
+     "pending": 17400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -234,14 +234,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 34,
-     "open": 34,
+     "open": 29,
      "withoutLargest": 0
     },
     "combined": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 40800,
+     "refund": 2400,
+     "pending": 36600,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -257,7 +257,7 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 34,
-     "open": 34,
+     "open": 32,
      "withoutLargest": 0
     }
    }
@@ -1113,8 +1113,8 @@
   "box": {
    "stake": 0,
    "gross": 0,
-   "refund": 0,
-   "pending": 21000,
+   "refund": 1200,
+   "pending": 19800,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1133,8 +1133,8 @@
   "combined": {
    "stake": 0,
    "gross": 0,
-   "refund": 0,
-   "pending": 42000,
+   "refund": 1200,
+   "pending": 40800,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1716,14 +1716,64 @@
       }
      },
      "at": "2026-12-22T18:14:57.740Z"
+    },
+    {
+     "finish": [
+      "6",
+      "4",
+      "7"
+     ],
+     "scratches": [
+      "3",
+      "8"
+     ],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1800
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        800,
+        1000
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        400,
+        520,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        12265
+       ],
+       "order": [
+        "6",
+        "4",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.960Z"
     }
    ],
    "firstPost": "2026-12-22T17:05:00.000Z",
    "post": "2026-12-22T17:05:00.000Z",
-   "checked": "2026-12-22T19:16:29.437Z",
+   "checked": "2026-12-22T23:32:11.960Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-1",
    "surface": "dirt",
-   "reason": "Horse identity mismatch",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -2199,14 +2249,63 @@
       }
      },
      "at": "2026-12-22T19:16:28.252Z"
+    },
+    {
+     "finish": [
+      "4",
+      "7",
+      "6"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        700
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        340,
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        480,
+        260,
+        560
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1115
+       ],
+       "order": [
+        "4",
+        "7",
+        "6"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.590Z"
     }
    ],
    "firstPost": "2026-12-22T17:15:00.000Z",
    "post": "2026-12-22T17:15:00.000Z",
-   "checked": "2026-12-22T19:16:28.252Z",
+   "checked": "2026-12-22T23:32:12.590Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-1",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -2674,14 +2773,63 @@
       }
      },
      "at": "2026-12-22T18:14:57.741Z"
+    },
+    {
+     "finish": [
+      "6",
+      "2",
+      "1"
+     ],
+     "scratches": [
+      "1"
+     ],
+     "starters": 80,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        260,
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        220,
+        420,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2920
+       ],
+       "order": [
+        "6",
+        "2",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.960Z"
     }
    ],
    "firstPost": "2026-12-22T17:32:00.000Z",
    "post": "2026-12-22T17:32:00.000Z",
-   "checked": "2026-12-22T19:16:29.438Z",
+   "checked": "2026-12-22T23:32:11.960Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-2",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -3111,8 +3259,8 @@
     }
    ],
    "firstPost": "2026-12-22T17:43:00.000Z",
-   "post": "2026-12-22T17:43:00.000Z",
-   "checked": "2026-12-22T19:16:28.253Z",
+   "post": "2026-12-22T17:42:00.000Z",
+   "checked": "2026-12-22T23:32:12.591Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -3550,14 +3698,63 @@
       }
      },
      "at": "2026-12-22T19:16:29.438Z"
+    },
+    {
+     "finish": [
+      "6",
+      "1",
+      "5"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 80,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        580
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        320,
+        320
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        210,
+        210
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        745
+       ],
+       "order": [
+        "6",
+        "1",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.960Z"
     }
    ],
    "firstPost": "2026-12-22T17:59:00.000Z",
-   "post": "2026-12-22T17:59:00.000Z",
-   "checked": "2026-12-22T19:16:29.438Z",
+   "post": "2026-12-22T18:00:00.000Z",
+   "checked": "2026-12-22T23:32:11.960Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-3",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -4431,14 +4628,63 @@
       }
      },
      "at": "2026-12-22T19:16:28.254Z"
+    },
+    {
+     "finish": [
+      "2",
+      "3",
+      "7"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        210,
+        560
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        380,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1225
+       ],
+       "order": [
+        "2",
+        "3",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.591Z"
     }
    ],
    "firstPost": "2026-12-22T18:11:00.000Z",
-   "post": "2026-12-22T18:11:00.000Z",
-   "checked": "2026-12-22T19:16:28.254Z",
+   "post": "2026-12-22T18:10:00.000Z",
+   "checked": "2026-12-22T23:32:12.591Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-3",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -5098,8 +5344,8 @@
     }
    ],
    "firstPost": "2026-12-22T18:26:00.000Z",
-   "post": "2026-12-22T18:26:00.000Z",
-   "checked": "2026-12-22T19:16:29.438Z",
+   "post": "2026-12-22T18:25:00.000Z",
+   "checked": "2026-12-22T23:32:11.960Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-4",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -5570,14 +5816,61 @@
       }
      },
      "at": "2026-12-22T19:16:28.254Z"
+    },
+    {
+     "finish": [
+      "5",
+      "7",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        920
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        500,
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        280,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        3495
+       ],
+       "order": [
+        "5",
+        "7",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.592Z"
     }
    ],
    "firstPost": "2026-12-22T18:39:00.000Z",
-   "post": "2026-12-22T18:39:00.000Z",
-   "checked": "2026-12-22T19:16:28.254Z",
+   "post": "2026-12-22T18:38:00.000Z",
+   "checked": "2026-12-22T23:32:12.592Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-4",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Horse identity mismatch",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -6004,14 +6297,63 @@
       }
      },
      "at": "2026-12-22T19:16:29.438Z"
+    },
+    {
+     "finish": [
+      "3",
+      "1",
+      "5"
+     ],
+     "scratches": [
+      "3"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        240,
+        320
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        220,
+        220,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        580
+       ],
+       "order": [
+        "3",
+        "1",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.961Z"
     }
    ],
    "firstPost": "2026-12-22T18:53:00.000Z",
-   "post": "2026-12-22T18:53:00.000Z",
-   "checked": "2026-12-22T19:16:29.438Z",
+   "post": "2026-12-22T18:52:00.000Z",
+   "checked": "2026-12-22T23:32:11.961Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-5",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -6961,15 +7303,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "10",
+      "7"
+     ],
+     "scratches": [
+      "9"
+     ],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        560
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        340,
+        740
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        480,
+        560
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        4880
+       ],
+       "order": [
+        "2",
+        "10",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.592Z"
+    }
+   ],
    "firstPost": "2026-12-22T19:07:00.000Z",
-   "post": "2026-12-22T19:07:00.000Z",
-   "checked": "2026-12-22T19:16:28.254Z",
+   "post": "2026-12-22T19:06:00.000Z",
+   "checked": "2026-12-22T23:32:12.592Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-5",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -7429,15 +7821,66 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "1",
+      "8"
+     ],
+     "scratches": [
+      "4",
+      "7"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        640
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        380,
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        240,
+        260,
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1755
+       ],
+       "order": [
+        "3",
+        "1",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.085Z"
+    }
+   ],
    "firstPost": "2026-12-22T19:15:00.000Z",
    "post": "2026-12-22T19:15:00.000Z",
-   "checked": "2026-12-22T19:16:28.808Z",
+   "checked": "2026-12-22T23:32:13.085Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-1",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -7840,16 +8283,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "2",
+      "3"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        220,
+        320
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        240,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        370
+       ],
+       "order": [
+        "6",
+        "2",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.961Z"
+    }
+   ],
    "firstPost": "2026-12-22T19:20:00.000Z",
    "post": "2026-12-22T19:20:00.000Z",
-   "checked": "2026-12-22T19:16:29.439Z",
+   "checked": "2026-12-22T23:32:11.961Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-6",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"mahoning-valley\",6]",
@@ -9402,16 +9896,68 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "2",
+      "3"
+     ],
+     "scratches": [
+      "5",
+      "6"
+     ],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        210,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        210,
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        895
+       ],
+       "order": [
+        "7",
+        "2",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.592Z"
+    }
+   ],
    "firstPost": "2026-12-22T19:35:00.000Z",
-   "post": "2026-12-22T19:35:00.000Z",
-   "checked": "2026-12-22T19:16:28.255Z",
+   "post": "2026-12-22T19:34:00.000Z",
+   "checked": "2026-12-22T23:32:12.592Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-6",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",2]",
@@ -9787,16 +10333,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "6",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        880
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        460,
+        480
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        360,
+        380,
+        540
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        5395
+       ],
+       "order": [
+        "4",
+        "6",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.085Z"
+    }
+   ],
    "firstPost": "2026-12-22T19:43:00.000Z",
    "post": "2026-12-22T19:43:00.000Z",
-   "checked": "2026-12-22T19:16:28.808Z",
+   "checked": "2026-12-22T23:32:13.085Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-2",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"parx-racing\",7]",
@@ -10861,16 +11456,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        580,
+        480
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        320,
+        240,
+        210
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        5070
+       ],
+       "order": [
+        "4",
+        "3",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.961Z"
+    }
+   ],
    "firstPost": "2026-12-22T19:47:00.000Z",
    "post": "2026-12-22T19:47:00.000Z",
-   "checked": "2026-12-22T19:16:29.443Z",
+   "checked": "2026-12-22T23:32:11.961Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-7",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",1]",
@@ -11115,16 +11759,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "2",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        260,
+        640
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        380,
+        1260,
+        1160
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2385
+       ],
+       "order": [
+        "5",
+        "2",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.311Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:00:00.000Z",
    "post": "2026-12-22T20:00:00.000Z",
-   "checked": "2026-12-22T19:16:29.986Z",
+   "checked": "2026-12-22T23:32:11.311Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-1",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"mahoning-valley\",7]",
@@ -11489,16 +12182,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "1",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        760,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        460,
+        420,
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        6320
+       ],
+       "order": [
+        "6",
+        "1",
+        "2"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.593Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:03:00.000Z",
-   "post": "2026-12-22T20:03:00.000Z",
-   "checked": "2026-12-22T19:16:28.259Z",
+   "post": "2026-12-22T20:02:00.000Z",
+   "checked": "2026-12-22T23:32:12.593Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-7",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",3]",
@@ -12188,16 +12930,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "5",
+      "4"
+     ],
+     "scratches": [
+      "1"
+     ],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        840
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        540,
+        320
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        220,
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2865
+       ],
+       "order": [
+        "3",
+        "5",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.085Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:11:00.000Z",
-   "post": "2026-12-22T20:11:00.000Z",
-   "checked": "2026-12-22T19:16:28.888Z",
+   "post": "2026-12-22T20:10:00.000Z",
+   "checked": "2026-12-22T23:32:13.085Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-3",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"parx-racing\",8]",
@@ -12594,16 +13387,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "7",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        2380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        1040,
+        700
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        600,
+        480,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        11200
+       ],
+       "order": [
+        "5",
+        "7",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.961Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:14:00.000Z",
-   "post": "2026-12-22T20:14:00.000Z",
-   "checked": "2026-12-22T19:16:29.444Z",
+   "post": "2026-12-22T20:15:00.000Z",
+   "checked": "2026-12-22T23:32:11.961Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-8",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",2]",
@@ -13212,16 +14054,55 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "4",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1800
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        1900,
+        300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        680,
+        240,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": null
+     },
+     "at": "2026-12-22T23:32:11.328Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:27:00.000Z",
    "post": "2026-12-22T20:27:00.000Z",
-   "checked": "2026-12-22T19:16:29.987Z",
+   "checked": "2026-12-22T23:32:11.328Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-2",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"mahoning-valley\",8]",
@@ -13638,16 +14519,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "6",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1720
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        620,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        380,
+        220,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        10455
+       ],
+       "order": [
+        "5",
+        "6",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:12.593Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:31:00.000Z",
-   "post": "2026-12-22T20:31:00.000Z",
-   "checked": "2026-12-22T19:16:28.261Z",
+   "post": "2026-12-22T20:30:00.000Z",
+   "checked": "2026-12-22T23:32:12.593Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-22/#race-8",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",4]",
@@ -14105,16 +15035,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        280,
+        540
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        240,
+        320,
+        400
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        3500
+       ],
+       "order": [
+        "4",
+        "3",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.086Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:39:00.000Z",
    "post": "2026-12-22T20:39:00.000Z",
-   "checked": "2026-12-22T19:16:28.889Z",
+   "checked": "2026-12-22T23:32:13.086Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-4",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"parx-racing\",9]",
@@ -15548,16 +16527,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "7",
+      "4"
+     ],
+     "scratches": [
+      "1",
+      "5"
+     ],
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        280,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        220,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        640
+       ],
+       "order": [
+        "8",
+        "7",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.961Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:41:00.000Z",
-   "post": "2026-12-22T20:41:00.000Z",
-   "checked": "2026-12-22T19:16:29.445Z",
+   "post": "2026-12-22T20:48:00.000Z",
+   "checked": "2026-12-22T23:32:11.961Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-9",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",3]",
@@ -15974,16 +17004,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "5",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        280,
+        320
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        280,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2330
+       ],
+       "order": [
+        "7",
+        "5",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.328Z"
+    }
+   ],
    "firstPost": "2026-12-22T20:55:00.000Z",
    "post": "2026-12-22T20:55:00.000Z",
-   "checked": "2026-12-22T19:16:29.988Z",
+   "checked": "2026-12-22T23:32:11.328Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-3",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",5]",
@@ -16439,16 +17518,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "2",
+      "9"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1060
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        380,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        300,
+        210,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        880
+       ],
+       "order": [
+        "7",
+        "2",
+        "9"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.086Z"
+    }
+   ],
    "firstPost": "2026-12-22T21:07:00.000Z",
-   "post": "2026-12-22T21:07:00.000Z",
-   "checked": "2026-12-22T19:16:28.890Z",
+   "post": "2026-12-22T21:08:00.000Z",
+   "checked": "2026-12-22T23:32:13.086Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-5",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"parx-racing\",10]",
@@ -18657,17 +19785,71 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "4",
+      "11"
+     ],
+     "scratches": [
+      "7",
+      "13",
+      "14",
+      "15"
+     ],
+     "starters": 10,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        240,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        220,
+        220,
+        440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1200
+       ],
+       "order": [
+        "8",
+        "4",
+        "11"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.962Z"
+    }
+   ],
    "firstPost": "2026-12-22T21:08:00.000Z",
-   "post": "2026-12-22T21:08:00.000Z",
-   "checked": "2026-12-22T19:16:29.446Z",
+   "post": "2026-12-22T21:15:00.000Z",
+   "checked": "2026-12-22T23:32:11.962Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-22/#race-10",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13, 14, 15",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",4]",
@@ -19084,16 +20266,64 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "3",
+      "6"
+     ],
+     "scratches": [],
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1800
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        800,
+        440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        520,
+        340,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        10305
+       ],
+       "order": [
+        "2",
+        "3",
+        "6"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.328Z"
+    }
+   ],
    "firstPost": "2026-12-22T21:23:00.000Z",
    "post": "2026-12-22T21:23:00.000Z",
-   "checked": "2026-12-22T19:16:29.989Z",
+   "checked": "2026-12-22T23:32:11.328Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-4",
    "surface": "turf",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",6]",
@@ -19957,16 +21187,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "6",
+      "5"
+     ],
+     "scratches": [
+      "2"
+     ],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        2180
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        480,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        380,
+        210,
+        560
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        13365
+       ],
+       "order": [
+        "9",
+        "6",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.086Z"
+    }
+   ],
    "firstPost": "2026-12-22T21:35:00.000Z",
-   "post": "2026-12-22T21:35:00.000Z",
-   "checked": "2026-12-22T19:16:28.891Z",
+   "post": "2026-12-22T21:36:00.000Z",
+   "checked": "2026-12-22T23:32:13.086Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-6",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",5]",
@@ -20383,16 +21664,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        460
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        320,
+        900
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        560,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        5725
+       ],
+       "order": [
+        "4",
+        "3",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.328Z"
+    }
+   ],
    "firstPost": "2026-12-22T21:51:00.000Z",
    "post": "2026-12-22T21:51:00.000Z",
-   "checked": "2026-12-22T19:16:29.990Z",
+   "checked": "2026-12-22T23:32:11.328Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-5",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",7]",
@@ -21297,17 +22627,71 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "7",
+      "9"
+     ],
+     "scratches": [
+      "2",
+      "10",
+      "11",
+      "12"
+     ],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        500,
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        520,
+        500,
+        840
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        15390
+       ],
+       "order": [
+        "4",
+        "7",
+        "9"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.086Z"
+    }
+   ],
    "firstPost": "2026-12-22T22:03:00.000Z",
    "post": "2026-12-22T22:03:00.000Z",
-   "checked": "2026-12-22T19:16:28.893Z",
+   "checked": "2026-12-22T23:32:13.086Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-7",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 11, 12",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",6]",
@@ -22171,17 +23555,66 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "6",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        580,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        400,
+        260,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        10940
+       ],
+       "order": [
+        "1",
+        "6",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.328Z"
+    }
+   ],
    "firstPost": "2026-12-22T22:19:00.000Z",
    "post": "2026-12-22T22:19:00.000Z",
-   "checked": "2026-12-22T19:16:29.991Z",
+   "checked": "2026-12-22T23:32:11.328Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-6",
    "surface": "turf",
    "note": "Also eligible or main-track only · 10",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",8]",
@@ -22963,16 +24396,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "5",
+      "7"
+     ],
+     "scratches": [
+      "6"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        280,
+        1440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        600,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        5065
+       ],
+       "order": [
+        "8",
+        "5",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.086Z"
+    }
+   ],
    "firstPost": "2026-12-22T22:31:00.000Z",
-   "post": "2026-12-22T22:31:00.000Z",
-   "checked": "2026-12-22T19:16:28.894Z",
+   "post": "2026-12-22T22:30:00.000Z",
+   "checked": "2026-12-22T23:32:13.086Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-8",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",7]",
@@ -23471,16 +24955,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "5",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 40,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        540
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        480,
+        2940
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        380,
+        1720,
+        760
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        44365
+       ],
+       "order": [
+        "7",
+        "5",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:11.329Z"
+    }
+   ],
    "firstPost": "2026-12-22T22:47:00.000Z",
    "post": "2026-12-22T22:47:00.000Z",
-   "checked": "2026-12-22T19:16:29.993Z",
+   "checked": "2026-12-22T23:32:11.329Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-7",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"delta-downs\",9]",
@@ -24426,16 +25959,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "5"
+     ],
+     "scratches": [
+      "10"
+     ],
+     "starters": 3,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1120
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        540,
+        580
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        360,
+        360,
+        300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        5110
+       ],
+       "order": [
+        "3",
+        "2",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-22T23:32:13.086Z"
+    }
+   ],
    "firstPost": "2026-12-22T22:59:00.000Z",
-   "post": "2026-12-22T22:59:00.000Z",
-   "checked": "2026-12-22T19:16:28.895Z",
+   "post": "2026-12-22T22:56:00.000Z",
+   "checked": "2026-12-22T23:32:13.086Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-22/#race-9",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-22\",\"turf-paradise\",8]",
@@ -24814,13 +26398,14 @@
    "results": [],
    "firstPost": "2026-12-22T23:15:00.000Z",
    "post": "2026-12-22T23:15:00.000Z",
-   "checked": "2026-12-22T19:16:29.994Z",
+   "checked": "2026-12-22T23:32:11.329Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-22/#race-8",
    "surface": "turf",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   }
  ]
 }
