@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-22](days/2026-12-22.md) · [2026-12-21](days/2026-12-21.md)
-Forecast feed checked 2026-12-22T18:14:58.787Z UTC · 4/4 track cards · 35 races read.
+Forecast feed checked 2026-12-22T19:16:29.994Z UTC · 4/4 track cards · 35 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -31,8 +31,8 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 |all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$24.00|55|
 |all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|58|
 |all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$24.00|55|
-|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|56|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$48.00|48|
+|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$12.00|57|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$42.00|49|
 |all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$12.00|58|
 |all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|53|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
@@ -48,7 +48,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 #### Model C research checks
 
-59 of 59 boards have frozen checks. 31 of 59 eligible first picks differ from prices alone. 18 have equal leading prices.
+59 of 59 boards have frozen checks. 32 of 59 eligible first picks differ from prices alone. 18 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
@@ -107,7 +107,7 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 #### Model C research checks
 
-2 of 2 boards have frozen checks. 0 of 2 eligible first picks differ from prices alone. 1 have equal leading prices.
+2 of 2 boards have frozen checks. 0 of 2 eligible first picks differ from prices alone. 0 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
@@ -137,8 +137,8 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 |[2026-12-22](days/2026-12-22.md)|Win $6|0|$210.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-22](days/2026-12-22.md)|Win/place $3 each|0|$210.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-22](days/2026-12-22.md)|WPS $2 each|0|$210.00|$0.00|$0.00|$0.00|—|Pending|
-|[2026-12-22](days/2026-12-22.md)|Box 6 × $1|0|$204.00|$0.00|$0.00|$0.00|—|Pending|
-|[2026-12-22](days/2026-12-22.md)|WPS + box $12|0|$414.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-22](days/2026-12-22.md)|Box 6 × $1|0|$210.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-22](days/2026-12-22.md)|WPS + box $12|0|$420.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-21](days/2026-12-21.md)|Win $6|0|$150.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-21](days/2026-12-21.md)|Win/place $3 each|0|$150.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-21](days/2026-12-21.md)|WPS $2 each|0|$150.00|$0.00|$0.00|$0.00|—|Pending|
@@ -162,8 +162,8 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 |Win $6|14|2|2|$84.00|$61.20|$24.00|−$22.80|-27.14%|$678.00|$0.00|$42.00|7|
 |Win/place $3 each|14|5|2|$84.00|$63.90|$24.00|−$20.10|-23.93%|$678.00|$0.00|$27.90|7|
 |WPS $2 each|14|9|3|$84.00|$65.24|$24.00|−$18.76|-22.33%|$678.00|$0.00|$21.40|4|
-|Box 6 × $1|11|1|1|$66.00|$34.50|$66.00|−$31.50|-47.73%|$654.00|$0.00|$48.00|8|
-|WPS + box $12|14|9|4|$150.00|$99.74|$90.00|−$50.26|-33.51%|$1332.00|$0.00|$55.40|4|
+|Box 6 × $1|11|1|1|$66.00|$34.50|$60.00|−$31.50|-47.73%|$660.00|$0.00|$48.00|8|
+|WPS + box $12|14|9|4|$150.00|$99.74|$84.00|−$50.26|-33.51%|$1338.00|$0.00|$55.40|4|
 
 ### Matched full tickets · 11
 
@@ -222,8 +222,8 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 |Parx Racing · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$114.00|$0.00|$0.00|0|
 |Parx Racing · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$114.00|$0.00|$0.00|0|
 |Parx Racing · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$114.00|$0.00|$0.00|0|
-|Parx Racing · Box 6 × $1|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Parx Racing · WPS + box $12|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$222.00|$0.00|$0.00|0|
+|Parx Racing · Box 6 × $1|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$114.00|$0.00|$0.00|0|
+|Parx Racing · WPS + box $12|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$228.00|$0.00|$0.00|0|
 |Turf Paradise · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
 |Turf Paradise · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
 |Turf Paradise · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
