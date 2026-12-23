@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
-[2026-12-22](days/2026-12-22.md) · [2026-12-21](days/2026-12-21.md)
-Forecast feed checked 2026-12-23T00:27:24.821Z UTC · 4/4 track cards · 35 races read.
+[2026-12-22](days/2026-12-22.md) · [2026-12-23](days/2026-12-23.md) · [2026-12-21](days/2026-12-21.md)
+Forecast feed checked 2026-12-23T03:38:38.790Z UTC · 10/10 track cards · 88 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -242,7 +242,8 @@ The first pick counts for win, top two and top three. Covered means any selectio
 
 |Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|
 |---|---|---|---|---|---|---|---|---|---|---|
-|All dates|269|136|4|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|1/4 (25.0%)|1/4 (25.0%)|0/4 (0.0%)|
+|All dates|322|189|4|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|1/4 (25.0%)|1/4 (25.0%)|0/4 (0.0%)|
+|[2026-12-23](days/2026-12-23.md)|53|53|0|—|—|—|—|—|—|—|
 |[2026-12-22](days/2026-12-22.md)|35|35|0|—|—|—|—|—|—|—|
 |[2026-12-21](days/2026-12-21.md)|26|26|0|—|—|—|—|—|—|—|
 |[2026-12-20](days/2026-12-20.md)|71|70|0|—|—|—|—|—|—|—|
@@ -254,17 +255,17 @@ The first pick counts for win, top two and top three. Covered means any selectio
 |---|---|---|---|---|---|---|---|---|---|---|
 |Belmont Park|20|10|0|—|—|—|—|—|—|—|
 |Charles Town|9|1|0|—|—|—|—|—|—|—|
-|Delta Downs|27|18|0|—|—|—|—|—|—|—|
+|Delta Downs|36|27|0|—|—|—|—|—|—|—|
 |Evangeline Downs|12|0|0|—|—|—|—|—|—|—|
 |Fair Grounds|20|8|0|—|—|—|—|—|—|—|
 |Gulfstream Park|21|10|0|—|—|—|—|—|—|—|
 |Laurel Park|17|8|0|—|—|—|—|—|—|—|
 |Los Alamitos Quarter Horse|16|10|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|0/2 (0.0%)|1/2 (50.0%)|0/2 (0.0%)|
-|Mahoning Valley|24|24|0|—|—|—|—|—|—|—|
+|Mahoning Valley|32|32|0|—|—|—|—|—|—|—|
 |Oaklawn Park|20|9|0|—|—|—|—|—|—|—|
-|Parx Racing|19|19|0|—|—|—|—|—|—|—|
+|Parx Racing|29|29|0|—|—|—|—|—|—|—|
 |Remington Park|12|2|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|1/2 (50.0%)|0/2 (0.0%)|0/2 (0.0%)|
 |Sam Houston|8|0|0|—|—|—|—|—|—|—|
-|Tampa Bay Downs|9|0|0|—|—|—|—|—|—|—|
-|Turf Paradise|16|8|0|—|—|—|—|—|—|—|
-|Turfway Park|19|9|0|—|—|—|—|—|—|—|
+|Tampa Bay Downs|18|9|0|—|—|—|—|—|—|—|
+|Turf Paradise|24|16|0|—|—|—|—|—|—|—|
+|Turfway Park|28|18|0|—|—|—|—|—|—|—|
