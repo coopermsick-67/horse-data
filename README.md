@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-23](days/2026-12-23.md) · [2026-12-24](days/2026-12-24.md) · [2026-12-22](days/2026-12-22.md)
-Forecast feed checked 2026-12-24T01:25:17.237Z UTC · 9/9 track cards · 83 races read.
+Forecast feed checked 2026-12-24T03:41:47.765Z UTC · 9/9 track cards · 83 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -32,7 +32,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 |all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$12.00|108|
 |all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|104|
 |all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$78.00|97|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$96.00|90|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$108.00|88|
 |all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$24.00|108|
 |all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$60.00|101|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
