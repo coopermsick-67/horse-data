@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
-[2026-12-23](days/2026-12-23.md) · [2026-12-22](days/2026-12-22.md)
-Forecast feed checked 2026-12-23T23:30:02.394Z UTC · 6/6 track cards · 53 races read.
+[2026-12-23](days/2026-12-23.md) · [2026-12-24](days/2026-12-24.md) · [2026-12-22](days/2026-12-22.md)
+Forecast feed checked 2026-12-24T01:25:17.237Z UTC · 9/9 track cards · 83 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -252,7 +252,8 @@ The first pick counts for win, top two and top three. Covered means any selectio
 
 |Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|
 |---|---|---|---|---|---|---|---|---|---|---|
-|All dates|322|189|4|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|1/4 (25.0%)|1/4 (25.0%)|0/4 (0.0%)|
+|All dates|352|219|4|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|1/4 (25.0%)|1/4 (25.0%)|0/4 (0.0%)|
+|[2026-12-24](days/2026-12-24.md)|30|30|0|—|—|—|—|—|—|—|
 |[2026-12-23](days/2026-12-23.md)|53|53|0|—|—|—|—|—|—|—|
 |[2026-12-22](days/2026-12-22.md)|35|35|0|—|—|—|—|—|—|—|
 |[2026-12-21](days/2026-12-21.md)|26|26|0|—|—|—|—|—|—|—|
@@ -268,14 +269,14 @@ The first pick counts for win, top two and top three. Covered means any selectio
 |Delta Downs|36|27|0|—|—|—|—|—|—|—|
 |Evangeline Downs|12|0|0|—|—|—|—|—|—|—|
 |Fair Grounds|20|8|0|—|—|—|—|—|—|—|
-|Gulfstream Park|21|10|0|—|—|—|—|—|—|—|
+|Gulfstream Park|31|20|0|—|—|—|—|—|—|—|
 |Laurel Park|17|8|0|—|—|—|—|—|—|—|
 |Los Alamitos Quarter Horse|16|10|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|0/2 (0.0%)|1/2 (50.0%)|0/2 (0.0%)|
 |Mahoning Valley|32|32|0|—|—|—|—|—|—|—|
 |Oaklawn Park|20|9|0|—|—|—|—|—|—|—|
-|Parx Racing|29|29|0|—|—|—|—|—|—|—|
+|Parx Racing|40|40|0|—|—|—|—|—|—|—|
 |Remington Park|12|2|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|1/2 (50.0%)|0/2 (0.0%)|0/2 (0.0%)|
 |Sam Houston|8|0|0|—|—|—|—|—|—|—|
-|Tampa Bay Downs|18|9|0|—|—|—|—|—|—|—|
+|Tampa Bay Downs|27|18|0|—|—|—|—|—|—|—|
 |Turf Paradise|24|16|0|—|—|—|—|—|—|—|
 |Turfway Park|28|18|0|—|—|—|—|—|—|—|
