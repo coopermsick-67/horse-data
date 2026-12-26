@@ -1,15 +1,14 @@
 # MAC Equine · Daily journal
-[2026-12-26](days/2026-12-26.md) · [2026-12-24](days/2026-12-24.md)
-Forecast feed checked 2026-12-26T03:21:27.647Z UTC · 11/11 track cards · 107 races read.
+[2026-12-26](days/2026-12-26.md)
+Forecast feed checked 2026-12-26T09:51:13.366Z UTC · 11/11 track cards · 107 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
-2026-12-25   HTTP 404
 
 ## A and C paper trial · AC-1.0
 
 A original · C longshots only. Prices are pre-race quotes. Form signals are experimental. No qualifying horse means no action. Short C lists skip both box strategies.
 
-144 snapshots · 0 C passes · 140 C boxes available.
+249 snapshots · 1 C passes · 237 C boxes available.
 
 All uses each model’s closed tickets. AC includes only full tickets on identical races for each strategy. Accuracy requires a confirmed start. Open tickets are omitted from net. Partial refunds count only in all.
 
@@ -26,16 +25,16 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 |Sample|Strategy|Model|Closed|Hits|Profitable|Risk|Gross|Net|ROI|Drawdown|Net ex largest payout ticket|Refunds|Open|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|all|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|137|
-|all|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|134|
-|all|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|137|
-|all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|134|
-|all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|137|
-|all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|134|
-|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$90.00|125|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$132.00|114|
-|all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|137|
-|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$60.00|131|
+|all|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|232|
+|all|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|229|
+|all|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|232|
+|all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|229|
+|all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$18.00|232|
+|all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|229|
+|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$90.00|220|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$132.00|206|
+|all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$36.00|232|
+|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$60.00|223|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
@@ -49,7 +48,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 #### Model C research checks
 
-140 of 140 boards have frozen checks. 77 of 140 eligible first picks differ from prices alone. 44 have equal leading prices.
+235 of 235 boards have frozen checks. 134 of 235 eligible first picks differ from prices alone. 67 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
@@ -68,11 +67,12 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 |Model|Odds to 1|Selected|Wins / graded|Risk|Gross|Net|ROI|
 |---|---|---|---|---|---|---|---|
-|A|under 5|140|0/0|$0.00|$0.00|$0.00|—|
+|A|under 5|235|0/0|$0.00|$0.00|$0.00|—|
 |C|5–<6|1|0/0|$0.00|$0.00|$0.00|—|
-|C|6–<10|93|0/0|$0.00|$0.00|$0.00|—|
-|C|10–<20|35|0/0|$0.00|$0.00|$0.00|—|
-|C|20–<30|11|0/0|$0.00|$0.00|$0.00|—|
+|C|6–<10|142|0/0|$0.00|$0.00|$0.00|—|
+|C|10–<20|66|0/0|$0.00|$0.00|$0.00|—|
+|C|20–<30|22|0/0|$0.00|$0.00|$0.00|—|
+|C|30–<50|4|0/0|$0.00|$0.00|$0.00|—|
 
 ### other
 
@@ -85,16 +85,16 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 |Sample|Strategy|Model|Closed|Hits|Profitable|Risk|Gross|Net|ROI|Drawdown|Net ex largest payout ticket|Refunds|Open|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|all|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|4|
-|all|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|3|
-|all|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|4|
-|all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|3|
-|all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|4|
-|all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|3|
-|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|3|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|3|
-|all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|4|
-|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$12.00|3|
+|all|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|14|
+|all|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|12|
+|all|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|14|
+|all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|12|
+|all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|14|
+|all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|12|
+|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|13|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$6.00|8|
+|all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|14|
+|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$12.00|8|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
@@ -108,7 +108,7 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 #### Model C research checks
 
-4 of 4 boards have frozen checks. 0 of 4 eligible first picks differ from prices alone. 1 have equal leading prices.
+14 of 14 boards have frozen checks. 0 of 13 eligible first picks differ from prices alone. 3 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
@@ -127,14 +127,19 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 |Model|Odds to 1|Selected|Wins / graded|Risk|Gross|Net|ROI|
 |---|---|---|---|---|---|---|---|
-|A|under 5|4|0/0|$0.00|$0.00|$0.00|—|
-|C|6–<10|3|0/0|$0.00|$0.00|$0.00|—|
-|C|10–<20|1|0/0|$0.00|$0.00|$0.00|—|
+|A|under 5|14|0/0|$0.00|$0.00|$0.00|—|
+|C|6–<10|8|0/0|$0.00|$0.00|$0.00|—|
+|C|10–<20|5|0/0|$0.00|$0.00|$0.00|—|
 
 ## Original model · paper results by day
 
 |Day|Strategy|Closed|Open stake|Settled stake|Gross|Net|ROI|Status|
 |---|---|---|---|---|---|---|---|---|
+|[2026-12-26](days/2026-12-26.md)|Win $6|0|$630.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-26](days/2026-12-26.md)|Win/place $3 each|0|$630.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-26](days/2026-12-26.md)|WPS $2 each|0|$630.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-26](days/2026-12-26.md)|Box 6 × $1|0|$630.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-26](days/2026-12-26.md)|WPS + box $12|0|$1260.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-24](days/2026-12-24.md)|Win $6|0|$174.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-24](days/2026-12-24.md)|Win/place $3 each|0|$174.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-24](days/2026-12-24.md)|WPS $2 each|0|$174.00|$0.00|$0.00|$0.00|—|Pending|
@@ -165,16 +170,16 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 ## Five paper strategies · Provisional
 
-214 rankings · 13 without a separate WPS leader · 1 skipped · 194 unresolved.
+319 rankings · 24 without a separate WPS leader · 3 skipped · 299 unresolved.
 Separate scenarios using the same first pick and top three. Do not add rows. Box pays once in any order. Gross includes winning stakes. ROI excludes refunds, pending and unavailable amounts. Partial tickets contribute settled legs only to money totals. Counts and streaks use closed active tickets in post order. Single-source figures remain provisional.
 
 |Strategy|Settled races|Paid|Profitable|Stake|Gross|Refund|Net|ROI|Pending|Off|Max drawdown|Longest loss streak|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Win $6|14|2|2|$84.00|$61.20|$36.00|−$22.80|-27.14%|$1164.00|$0.00|$42.00|7|
-|Win/place $3 each|14|5|2|$84.00|$63.90|$36.00|−$20.10|-23.93%|$1164.00|$0.00|$27.90|7|
-|WPS $2 each|14|9|3|$84.00|$65.24|$36.00|−$18.76|-22.33%|$1164.00|$0.00|$21.40|4|
-|Box 6 × $1|11|1|1|$66.00|$34.50|$144.00|−$31.50|-47.73%|$1074.00|$0.00|$48.00|8|
-|WPS + box $12|14|9|4|$150.00|$99.74|$180.00|−$50.26|-33.51%|$2238.00|$0.00|$55.40|4|
+|Win $6|14|2|2|$84.00|$61.20|$36.00|−$22.80|-27.14%|$1794.00|$0.00|$42.00|7|
+|Win/place $3 each|14|5|2|$84.00|$63.90|$36.00|−$20.10|-23.93%|$1794.00|$0.00|$27.90|7|
+|WPS $2 each|14|9|3|$84.00|$65.24|$36.00|−$18.76|-22.33%|$1794.00|$0.00|$21.40|4|
+|Box 6 × $1|11|1|1|$66.00|$34.50|$144.00|−$31.50|-47.73%|$1704.00|$0.00|$48.00|8|
+|WPS + box $12|14|9|4|$150.00|$99.74|$180.00|−$50.26|-33.51%|$3498.00|$0.00|$55.40|4|
 
 ### Matched full tickets · 11
 
@@ -190,66 +195,76 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 
 |Strategy|Settled races|Paid|Profitable|Stake|Gross|Refund|Net|ROI|Pending|Off|Max drawdown|Longest loss streak|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Belmont Park · Win $6|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$36.00|$0.00|$24.00|4|
-|Belmont Park · Win/place $3 each|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$36.00|$0.00|$24.00|4|
-|Belmont Park · WPS $2 each|4|1|0|$24.00|$2.34|$0.00|−$21.66|-90.25%|$36.00|$0.00|$21.66|4|
-|Belmont Park · Box 6 × $1|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$36.00|$0.00|$24.00|4|
-|Belmont Park · WPS + box $12|4|1|0|$48.00|$2.34|$0.00|−$45.66|-95.13%|$72.00|$0.00|$45.66|4|
+|Belmont Park · Win $6|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$102.00|$0.00|$24.00|4|
+|Belmont Park · Win/place $3 each|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$102.00|$0.00|$24.00|4|
+|Belmont Park · WPS $2 each|4|1|0|$24.00|$2.34|$0.00|−$21.66|-90.25%|$102.00|$0.00|$21.66|4|
+|Belmont Park · Box 6 × $1|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$102.00|$0.00|$24.00|4|
+|Belmont Park · WPS + box $12|4|1|0|$48.00|$2.34|$0.00|−$45.66|-95.13%|$204.00|$0.00|$45.66|4|
 |Delta Downs · Win $6|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$156.00|$0.00|$0.00|0|
 |Delta Downs · Win/place $3 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$156.00|$0.00|$0.00|0|
 |Delta Downs · WPS $2 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$156.00|$0.00|$0.00|0|
 |Delta Downs · Box 6 × $1|0|0|0|$0.00|$0.00|$18.00|$0.00|—|$144.00|$0.00|$0.00|0|
 |Delta Downs · WPS + box $12|0|0|0|$0.00|$0.00|$24.00|$0.00|—|$300.00|$0.00|$0.00|0|
-|Fair Grounds · Win $6|2|0|0|$12.00|$0.00|$0.00|−$12.00|-100.00%|$36.00|$0.00|$12.00|2|
-|Fair Grounds · Win/place $3 each|2|1|0|$12.00|$3.90|$0.00|−$8.10|-67.50%|$36.00|$0.00|$8.10|2|
-|Fair Grounds · WPS $2 each|2|1|0|$12.00|$4.70|$0.00|−$7.30|-60.83%|$36.00|$0.00|$7.30|2|
-|Fair Grounds · Box 6 × $1|1|0|0|$6.00|$0.00|$12.00|−$6.00|-100.00%|$30.00|$0.00|$6.00|1|
-|Fair Grounds · WPS + box $12|2|1|0|$18.00|$4.70|$12.00|−$13.30|-73.89%|$66.00|$0.00|$13.30|2|
-|Gulfstream Park · Win $6|2|0|0|$12.00|$0.00|$18.00|−$12.00|-100.00%|$90.00|$0.00|$12.00|2|
-|Gulfstream Park · Win/place $3 each|2|1|0|$12.00|$4.50|$18.00|−$7.50|-62.50%|$90.00|$0.00|$7.50|2|
-|Gulfstream Park · WPS $2 each|2|2|0|$12.00|$7.30|$18.00|−$4.70|-39.17%|$90.00|$0.00|$4.70|2|
-|Gulfstream Park · Box 6 × $1|2|1|1|$12.00|$34.50|$24.00|$22.50|187.50%|$84.00|$0.00|$6.00|1|
-|Gulfstream Park · WPS + box $12|2|2|1|$24.00|$41.80|$42.00|$17.80|74.17%|$174.00|$0.00|$9.90|1|
-|Laurel Park · Win $6|3|1|1|$18.00|$26.40|$6.00|$8.40|46.67%|$24.00|$0.00|$6.00|1|
-|Laurel Park · Win/place $3 each|3|2|1|$18.00|$26.10|$6.00|$8.10|45.00%|$24.00|$0.00|$6.00|1|
-|Laurel Park · WPS $2 each|3|2|2|$18.00|$23.60|$6.00|$5.60|31.11%|$24.00|$0.00|$6.00|1|
-|Laurel Park · Box 6 × $1|2|0|0|$12.00|$0.00|$12.00|−$12.00|-100.00%|$24.00|$0.00|$12.00|2|
-|Laurel Park · WPS + box $12|3|2|2|$30.00|$23.60|$18.00|−$6.40|-21.33%|$48.00|$0.00|$12.00|1|
-|Los Alamitos Quarter Horse · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
-|Los Alamitos Quarter Horse · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
-|Los Alamitos Quarter Horse · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
-|Los Alamitos Quarter Horse · Box 6 × $1|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$48.00|$0.00|$0.00|0|
-|Los Alamitos Quarter Horse · WPS + box $12|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$96.00|$0.00|$0.00|0|
+|Fair Grounds · Win $6|2|0|0|$12.00|$0.00|$0.00|−$12.00|-100.00%|$96.00|$0.00|$12.00|2|
+|Fair Grounds · Win/place $3 each|2|1|0|$12.00|$3.90|$0.00|−$8.10|-67.50%|$96.00|$0.00|$8.10|2|
+|Fair Grounds · WPS $2 each|2|1|0|$12.00|$4.70|$0.00|−$7.30|-60.83%|$96.00|$0.00|$7.30|2|
+|Fair Grounds · Box 6 × $1|1|0|0|$6.00|$0.00|$12.00|−$6.00|-100.00%|$90.00|$0.00|$6.00|1|
+|Fair Grounds · WPS + box $12|2|1|0|$18.00|$4.70|$12.00|−$13.30|-73.89%|$186.00|$0.00|$13.30|2|
+|Gulfstream Park · Win $6|2|0|0|$12.00|$0.00|$18.00|−$12.00|-100.00%|$156.00|$0.00|$12.00|2|
+|Gulfstream Park · Win/place $3 each|2|1|0|$12.00|$4.50|$18.00|−$7.50|-62.50%|$156.00|$0.00|$7.50|2|
+|Gulfstream Park · WPS $2 each|2|2|0|$12.00|$7.30|$18.00|−$4.70|-39.17%|$156.00|$0.00|$4.70|2|
+|Gulfstream Park · Box 6 × $1|2|1|1|$12.00|$34.50|$24.00|$22.50|187.50%|$150.00|$0.00|$6.00|1|
+|Gulfstream Park · WPS + box $12|2|2|1|$24.00|$41.80|$42.00|$17.80|74.17%|$306.00|$0.00|$9.90|1|
+|Laurel Park · Win $6|3|1|1|$18.00|$26.40|$6.00|$8.40|46.67%|$72.00|$0.00|$6.00|1|
+|Laurel Park · Win/place $3 each|3|2|1|$18.00|$26.10|$6.00|$8.10|45.00%|$72.00|$0.00|$6.00|1|
+|Laurel Park · WPS $2 each|3|2|2|$18.00|$23.60|$6.00|$5.60|31.11%|$72.00|$0.00|$6.00|1|
+|Laurel Park · Box 6 × $1|2|0|0|$12.00|$0.00|$12.00|−$12.00|-100.00%|$72.00|$0.00|$12.00|2|
+|Laurel Park · WPS + box $12|3|2|2|$30.00|$23.60|$18.00|−$6.40|-21.33%|$144.00|$0.00|$12.00|1|
+|Los Alamitos Quarter Horse · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$102.00|$0.00|$0.00|0|
+|Los Alamitos Quarter Horse · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$102.00|$0.00|$0.00|0|
+|Los Alamitos Quarter Horse · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$102.00|$0.00|$0.00|0|
+|Los Alamitos Quarter Horse · Box 6 × $1|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$102.00|$0.00|$0.00|0|
+|Los Alamitos Quarter Horse · WPS + box $12|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$204.00|$0.00|$0.00|0|
 |Mahoning Valley · Win $6|1|1|1|$6.00|$34.80|$0.00|$28.80|480.00%|$186.00|$0.00|$0.00|0|
 |Mahoning Valley · Win/place $3 each|1|1|1|$6.00|$29.40|$0.00|$23.40|390.00%|$186.00|$0.00|$0.00|0|
 |Mahoning Valley · WPS $2 each|1|1|1|$6.00|$21.70|$0.00|$15.70|261.67%|$186.00|$0.00|$0.00|0|
 |Mahoning Valley · Box 6 × $1|1|0|0|$6.00|$0.00|$12.00|−$6.00|-100.00%|$174.00|$0.00|$6.00|1|
 |Mahoning Valley · WPS + box $12|1|1|1|$12.00|$21.70|$12.00|$9.70|80.83%|$360.00|$0.00|$0.00|0|
-|Oaklawn Park · Win $6|2|0|0|$12.00|$0.00|$0.00|−$12.00|-100.00%|$42.00|$0.00|$12.00|2|
-|Oaklawn Park · Win/place $3 each|2|0|0|$12.00|$0.00|$0.00|−$12.00|-100.00%|$42.00|$0.00|$12.00|2|
-|Oaklawn Park · WPS $2 each|2|2|0|$12.00|$5.60|$0.00|−$6.40|-53.33%|$42.00|$0.00|$6.40|2|
-|Oaklawn Park · Box 6 × $1|1|0|0|$6.00|$0.00|$6.00|−$6.00|-100.00%|$42.00|$0.00|$6.00|1|
-|Oaklawn Park · WPS + box $12|2|2|0|$18.00|$5.60|$6.00|−$12.40|-68.89%|$84.00|$0.00|$12.40|2|
+|Oaklawn Park · Win $6|2|0|0|$12.00|$0.00|$0.00|−$12.00|-100.00%|$96.00|$0.00|$12.00|2|
+|Oaklawn Park · Win/place $3 each|2|0|0|$12.00|$0.00|$0.00|−$12.00|-100.00%|$96.00|$0.00|$12.00|2|
+|Oaklawn Park · WPS $2 each|2|2|0|$12.00|$5.60|$0.00|−$6.40|-53.33%|$96.00|$0.00|$6.40|2|
+|Oaklawn Park · Box 6 × $1|1|0|0|$6.00|$0.00|$6.00|−$6.00|-100.00%|$96.00|$0.00|$6.00|1|
+|Oaklawn Park · WPS + box $12|2|2|0|$18.00|$5.60|$6.00|−$12.40|-68.89%|$192.00|$0.00|$12.40|2|
 |Parx Racing · Win $6|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$234.00|$0.00|$0.00|0|
 |Parx Racing · Win/place $3 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$234.00|$0.00|$0.00|0|
 |Parx Racing · WPS $2 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$234.00|$0.00|$0.00|0|
 |Parx Racing · Box 6 × $1|0|0|0|$0.00|$0.00|$30.00|$0.00|—|$210.00|$0.00|$0.00|0|
 |Parx Racing · WPS + box $12|0|0|0|$0.00|$0.00|$36.00|$0.00|—|$444.00|$0.00|$0.00|0|
-|Tampa Bay Downs · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Tampa Bay Downs · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Tampa Bay Downs · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Tampa Bay Downs · Box 6 × $1|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$96.00|$0.00|$0.00|0|
-|Tampa Bay Downs · WPS + box $12|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$204.00|$0.00|$0.00|0|
-|Turf Paradise · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$96.00|$0.00|$0.00|0|
-|Turf Paradise · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$96.00|$0.00|$0.00|0|
-|Turf Paradise · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$96.00|$0.00|$0.00|0|
-|Turf Paradise · Box 6 × $1|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$84.00|$0.00|$0.00|0|
-|Turf Paradise · WPS + box $12|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$180.00|$0.00|$0.00|0|
-|Turfway Park · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Turfway Park · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Turfway Park · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
-|Turfway Park · Box 6 × $1|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$102.00|$0.00|$0.00|0|
-|Turfway Park · WPS + box $12|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$210.00|$0.00|$0.00|0|
+|Sam Houston · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$54.00|$0.00|$0.00|0|
+|Sam Houston · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$54.00|$0.00|$0.00|0|
+|Sam Houston · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$54.00|$0.00|$0.00|0|
+|Sam Houston · Box 6 × $1|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$54.00|$0.00|$0.00|0|
+|Sam Houston · WPS + box $12|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$108.00|$0.00|$0.00|0|
+|Santa Anita · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$66.00|$0.00|$0.00|0|
+|Santa Anita · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$66.00|$0.00|$0.00|0|
+|Santa Anita · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$66.00|$0.00|$0.00|0|
+|Santa Anita · Box 6 × $1|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$66.00|$0.00|$0.00|0|
+|Santa Anita · WPS + box $12|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$132.00|$0.00|$0.00|0|
+|Tampa Bay Downs · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$162.00|$0.00|$0.00|0|
+|Tampa Bay Downs · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$162.00|$0.00|$0.00|0|
+|Tampa Bay Downs · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$162.00|$0.00|$0.00|0|
+|Tampa Bay Downs · Box 6 × $1|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$150.00|$0.00|$0.00|0|
+|Tampa Bay Downs · WPS + box $12|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$312.00|$0.00|$0.00|0|
+|Turf Paradise · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$144.00|$0.00|$0.00|0|
+|Turf Paradise · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$144.00|$0.00|$0.00|0|
+|Turf Paradise · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$144.00|$0.00|$0.00|0|
+|Turf Paradise · Box 6 × $1|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$132.00|$0.00|$0.00|0|
+|Turf Paradise · WPS + box $12|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$276.00|$0.00|$0.00|0|
+|Turfway Park · Win $6|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$168.00|$0.00|$0.00|0|
+|Turfway Park · Win/place $3 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$168.00|$0.00|$0.00|0|
+|Turfway Park · WPS $2 each|0|0|0|$0.00|$0.00|$0.00|$0.00|—|$168.00|$0.00|$0.00|0|
+|Turfway Park · Box 6 × $1|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$162.00|$0.00|$0.00|0|
+|Turfway Park · WPS + box $12|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$330.00|$0.00|$0.00|0|
 
 
 ## Accuracy
