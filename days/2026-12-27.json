@@ -1391,7 +1391,7 @@
    "results": [],
    "firstPost": "2026-12-27T16:40:00.000Z",
    "post": "2026-12-27T16:40:00.000Z",
-   "checked": "2026-12-27T07:09:03.791Z",
+   "checked": "2026-12-27T07:45:27.833Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-1",
    "surface": "synthetic",
    "reason": "",
@@ -1898,7 +1898,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:00:00.000Z",
    "post": "2026-12-27T17:00:00.000Z",
-   "checked": "2026-12-27T07:09:04.361Z",
+   "checked": "2026-12-27T07:45:28.421Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -2442,12 +2442,541 @@
       ],
       "topTie": true
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.844Z",
+     "post": "2026-12-27T17:10:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.844Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "11",
+      "1",
+      "8"
+     ],
+     "names": [
+      "Sailaway",
+      "Devastating",
+      "Verdejo"
+     ],
+     "field": [
+      [
+       "1",
+       "Devastating",
+       "9/2"
+      ],
+      [
+       "2",
+       "Fast and Frisky",
+       "12/1"
+      ],
+      [
+       "3",
+       "Hauntress",
+       "30/1"
+      ],
+      [
+       "4",
+       "Y'allreadyforthis",
+       "10/1"
+      ],
+      [
+       "5",
+       "That's Funny",
+       "15/1"
+      ],
+      [
+       "6",
+       "Grace Reformed",
+       "6/1"
+      ],
+      [
+       "7",
+       "Summer Flower",
+       "6/1"
+      ],
+      [
+       "8",
+       "Verdejo",
+       "5/1"
+      ],
+      [
+       "9",
+       "Denver's Alley",
+       "10/1"
+      ],
+      [
+       "10",
+       "Princess Becca",
+       "8/1"
+      ],
+      [
+       "11",
+       "Sailaway",
+       "4/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "11",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1539872,
+       0.2987673,
+       0.4335155
+      ],
+      [
+       0.1399883,
+       0.2743001,
+       0.4021027
+      ],
+      [
+       0.1283226,
+       0.2534386,
+       0.3746564
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "11",
+       "1",
+       "8"
+      ],
+      "C": [
+       "6",
+       "4",
+       "10"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 11,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         60,
+         69,
+         66
+        ],
+        "staff": [
+         [
+          462,
+          9,
+          38
+         ],
+         [
+          222,
+          23,
+          57
+         ]
+        ],
+        "market": 0.139988,
+        "typical": 66,
+        "signals": {
+         "speed": 1.333333,
+         "jockey": -0.274021,
+         "trainer": 1.149068,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.159297,
+        "proxy": 0.153605,
+        "breakEven": 0.181818,
+        "index": 0.844828,
+        "score": 0.665453
+       },
+       {
+        "id": "2",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         55,
+         46,
+         55
+        ],
+        "staff": [
+         [
+          28,
+          7,
+          18
+         ],
+         [
+          48,
+          8,
+          33
+         ]
+        ],
+        "market": 0.059226,
+        "typical": 55,
+        "signals": {
+         "speed": -0.5,
+         "jockey": -0.145833,
+         "trainer": -0.27027,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.026036,
+        "proxy": 0.043115,
+        "breakEven": 0.076923,
+        "index": 0.560499,
+        "score": 0.391402
+       },
+       {
+        "id": "3",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         50,
+         60,
+         48
+        ],
+        "staff": [
+         [
+          564,
+          17,
+          48
+         ],
+         [
+          181,
+          6,
+          22
+         ]
+        ],
+        "market": 0.024837,
+        "typical": 50,
+        "signals": {
+         "speed": -1.333333,
+         "jockey": 0.849398,
+         "trainer": -0.751483,
+         "range": 12
+        },
+        "quality": "form",
+        "formShare": 0.017331,
+        "proxy": 0.019655,
+        "breakEven": 0.032258,
+        "index": 0.609319,
+        "score": 0.376751
+       },
+       {
+        "id": "4",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         60,
+         63,
+         66
+        ],
+        "staff": [
+         [
+          411,
+          9,
+          34
+         ],
+         [
+          181,
+          6,
+          22
+         ]
+        ],
+        "market": 0.069994,
+        "typical": 63,
+        "signals": {
+         "speed": 0.833333,
+         "jockey": -0.268102,
+         "trainer": -0.751483,
+         "range": 6
+        },
+        "quality": "form",
+        "formShare": 0.077599,
+        "proxy": 0.071502,
+        "breakEven": 0.090909,
+        "index": 0.786524,
+        "score": 0.562234
+       },
+       {
+        "id": "5",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         65,
+         54,
+         57
+        ],
+        "staff": [
+         [
+          347,
+          6,
+          25
+         ],
+         [
+          85,
+          7,
+          26
+         ]
+        ],
+        "market": 0.048121,
+        "typical": 57,
+        "signals": {
+         "speed": -0.166667,
+         "jockey": -0.646905,
+         "trainer": -0.459459,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.036106,
+        "proxy": 0.041458,
+        "breakEven": 0.0625,
+        "index": 0.663325,
+        "score": 0.449934
+       },
+       {
+        "id": "6",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         60,
+         71,
+         51
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          115,
+          24,
+          57
+         ]
+        ],
+        "market": 0.109991,
+        "typical": 60,
+        "signals": {
+         "speed": 0.333333,
+         "jockey": 1.558862,
+         "trainer": 0.98062,
+         "range": 20
+        },
+        "quality": "form",
+        "formShare": 0.103408,
+        "proxy": 0.110464,
+        "breakEven": 0.142857,
+        "index": 0.77325,
+        "score": 0.588852
+       },
+       {
+        "id": "7",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         65,
+         50,
+         56
+        ],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          104,
+          16,
+          53
+         ]
+        ],
+        "market": 0.109991,
+        "typical": 56,
+        "signals": {
+         "speed": -0.333333,
+         "jockey": 0,
+         "trainer": 0.254902,
+         "range": 15
+        },
+        "quality": "form",
+        "formShare": 0.040436,
+        "proxy": 0.079523,
+        "breakEven": 0.142857,
+        "index": 0.556664,
+        "score": 0.423916
+       },
+       {
+        "id": "8",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         64,
+         74,
+         75
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          153,
+          16,
+          43
+         ]
+        ],
+        "market": 0.128323,
+        "typical": 74,
+        "signals": {
+         "speed": 2,
+         "jockey": 0.150824,
+         "trainer": 0.302372,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.216696,
+        "proxy": 0.160404,
+        "breakEven": 0.166667,
+        "index": 0.962427,
+        "score": 0.748904
+       },
+       {
+        "id": "9",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         50,
+         73,
+         57
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          115,
+          13,
+          44
+         ]
+        ],
+        "market": 0.069994,
+        "typical": 57,
+        "signals": {
+         "speed": -0.166667,
+         "jockey": 0.735867,
+         "trainer": 0,
+         "range": 23
+        },
+        "quality": "form",
+        "formShare": 0.05455,
+        "proxy": 0.063204,
+        "breakEven": 0.090909,
+        "index": 0.695248,
+        "score": 0.496987
+       },
+       {
+        "id": "10",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         58,
+         56,
+         70
+        ],
+        "staff": [
+         [
+          219,
+          14,
+          47
+         ],
+         [
+          62,
+          18,
+          48
+         ]
+        ],
+        "market": 0.085548,
+        "typical": 58,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.34326,
+         "trainer": 0.31893,
+         "range": 14
+        },
+        "quality": "form",
+        "formShare": 0.060988,
+        "proxy": 0.076242,
+        "breakEven": 0.111111,
+        "index": 0.68618,
+        "score": 0.504481
+       },
+       {
+        "id": "11",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [
+         62,
+         70,
+         71
+        ],
+        "staff": [
+         [
+          541,
+          11,
+          38
+         ],
+         [
+          138,
+          13,
+          43
+         ]
+        ],
+        "market": 0.153987,
+        "typical": 70,
+        "signals": {
+         "speed": 2,
+         "jockey": 0,
+         "trainer": 0,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.207555,
+        "proxy": 0.180825,
+        "breakEven": 0.2,
+        "index": 0.904127,
+        "score": 0.721728
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "6",
+       "7",
+       "10"
+      ],
+      "tie": [
+       "6",
+       "7",
+       "10"
+      ],
+      "reverse": [
+       "7",
+       "6",
+       "10"
+      ],
+      "topTie": true
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T17:10:00.000Z",
    "post": "2026-12-27T17:10:00.000Z",
-   "checked": "2026-12-27T07:09:03.803Z",
+   "checked": "2026-12-27T07:45:27.844Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-2",
    "surface": "synthetic",
    "reason": "",
@@ -2863,7 +3392,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:15:00.000Z",
    "post": "2026-12-27T17:15:00.000Z",
-   "checked": "2026-12-27T07:09:04.909Z",
+   "checked": "2026-12-27T07:45:28.991Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -3346,12 +3875,480 @@
       ],
       "topTie": true
      }
+    },
+    {
+     "at": "2026-12-27T07:45:29.555Z",
+     "post": "2026-12-27T17:20:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:29.555Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "2",
+      "9",
+      "4"
+     ],
+     "names": [
+      "Stone Aged",
+      "Epic Road",
+      "Con's the Man (IRE)"
+     ],
+     "field": [
+      [
+       "1",
+       "No Election",
+       "30/1"
+      ],
+      [
+       "2",
+       "Stone Aged",
+       "7/2"
+      ],
+      [
+       "3",
+       "It's On My Honor",
+       "30/1"
+      ],
+      [
+       "4",
+       "Con's the Man (IRE)",
+       "9/2"
+      ],
+      [
+       "5",
+       "Special Warfare",
+       "5/1"
+      ],
+      [
+       "6",
+       "Flowline",
+       "5/1"
+      ],
+      [
+       "7",
+       "Tapit's Challenge",
+       "8/1"
+      ],
+      [
+       "8",
+       "Criticly Acclaimed",
+       "15/1"
+      ],
+      [
+       "9",
+       "Epic Road",
+       "4/1"
+      ],
+      [
+       "10",
+       "Powered Up",
+       "8/1"
+      ]
+     ],
+     "surface": "turf",
+     "wps": "2",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1727189,
+       0.3346946,
+       0.4845824
+      ],
+      [
+       0.155447,
+       0.3050679,
+       0.4476124
+      ],
+      [
+       0.1413155,
+       0.2800882,
+       0.4154028
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "2",
+       "9",
+       "4"
+      ],
+      "C": [
+       "7",
+       "10",
+       "8"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 4,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         3
+        ],
+        "staff": [
+         [
+          846,
+          11,
+          38
+         ],
+         [
+          243,
+          10,
+          36
+         ]
+        ],
+        "market": 0.025072,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.745243,
+         "trainer": -0.767493,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.024146,
+        "breakEven": 0.032258,
+        "index": 0.748522,
+        "score": 0.462822
+       },
+       {
+        "id": "2",
+        "odds": 3.5,
+        "band": "under 5",
+        "speed": [
+         57,
+         37,
+         57
+        ],
+        "staff": [
+         [
+          755,
+          14,
+          41
+         ],
+         [
+          612,
+          16,
+          44
+         ]
+        ],
+        "market": 0.172719,
+        "typical": 57,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.294347,
+         "trainer": -0.071629,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.172409,
+        "breakEven": 0.222222,
+        "index": 0.775838,
+        "score": 0.628523
+       },
+       {
+        "id": "3",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         54,
+         34,
+         0
+        ],
+        "staff": [
+         [
+          1502,
+          24,
+          56
+         ],
+         [
+          90,
+          2,
+          14
+         ]
+        ],
+        "market": 0.025072,
+        "typical": 34,
+        "signals": {
+         "speed": 0,
+         "jockey": 1.250104,
+         "trainer": -1.144737,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.024582,
+        "breakEven": 0.032258,
+        "index": 0.762047,
+        "score": 0.471185
+       },
+       {
+        "id": "4",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         55,
+         48
+        ],
+        "staff": [
+         [
+          852,
+          16,
+          44
+         ],
+         [
+          831,
+          17,
+          43
+         ]
+        ],
+        "market": 0.141315,
+        "typical": 51.5,
+        "signals": {
+         "speed": 0,
+         "jockey": 0,
+         "trainer": 0.074382,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.141607,
+        "breakEven": 0.181818,
+        "index": 0.77884,
+        "score": 0.613476
+       },
+       {
+        "id": "5",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         63,
+         55
+        ],
+        "staff": [
+         [
+          1336,
+          15,
+          45
+         ],
+         [
+          202,
+          17,
+          50
+         ]
+        ],
+        "market": 0.129539,
+        "typical": 59,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.15506,
+         "trainer": 0.05574,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.129414,
+        "breakEven": 0.166667,
+        "index": 0.776485,
+        "score": 0.604215
+       },
+       {
+        "id": "6",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         55
+        ],
+        "staff": [
+         [
+          633,
+          12,
+          37
+         ],
+         [
+          149,
+          11,
+          38
+         ]
+        ],
+        "market": 0.129539,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.575716,
+         "trainer": -0.548527,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.127524,
+        "breakEven": 0.166667,
+        "index": 0.765141,
+        "score": 0.595389
+       },
+       {
+        "id": "7",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [],
+        "staff": [
+         [
+          737,
+          16,
+          41
+         ],
+         [
+          1076,
+          25,
+          57
+         ]
+        ],
+        "market": 0.086359,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0,
+         "trainer": 1.296202,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.087813,
+        "breakEven": 0.111111,
+        "index": 0.790314,
+        "score": 0.581039
+       },
+       {
+        "id": "8",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [],
+        "staff": [
+         [
+          493,
+          19,
+          49
+         ],
+         [
+          913,
+          23,
+          54
+         ]
+        ],
+        "market": 0.048577,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.415683,
+         "trainer": 0.97639,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.049105,
+        "breakEven": 0.0625,
+        "index": 0.785679,
+        "score": 0.532927
+       },
+       {
+        "id": "9",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [
+         62
+        ],
+        "staff": [
+         [
+          1286,
+          17,
+          43
+         ],
+         [
+          682,
+          16,
+          43
+         ]
+        ],
+        "market": 0.155447,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.154642,
+         "trainer": -0.072677,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.155839,
+        "breakEven": 0.2,
+        "index": 0.779195,
+        "score": 0.622
+       },
+       {
+        "id": "10",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [],
+        "staff": [
+         [
+          1330,
+          25,
+          57
+         ],
+         [
+          583,
+          17,
+          43
+         ]
+        ],
+        "market": 0.086359,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 1.395105,
+         "trainer": 0.071132,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.087562,
+        "breakEven": 0.111111,
+        "index": 0.788057,
+        "score": 0.57938
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "7",
+       "10",
+       "8"
+      ],
+      "tie": [
+       "7",
+       "10",
+       "8"
+      ],
+      "reverse": [
+       "10",
+       "7",
+       "8"
+      ],
+      "topTie": true
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T17:20:00.000Z",
    "post": "2026-12-27T17:20:00.000Z",
-   "checked": "2026-12-27T07:09:05.451Z",
+   "checked": "2026-12-27T07:45:29.555Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-1",
    "surface": "turf",
    "reason": "",
@@ -3777,7 +4774,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:28:00.000Z",
    "post": "2026-12-27T17:28:00.000Z",
-   "checked": "2026-12-27T07:09:04.363Z",
+   "checked": "2026-12-27T07:45:28.423Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -4121,7 +5118,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:33:00.000Z",
    "post": "2026-12-27T17:33:00.000Z",
-   "checked": "2026-12-27T07:09:05.950Z",
+   "checked": "2026-12-27T07:45:30.123Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -4703,12 +5700,579 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.848Z",
+     "post": "2026-12-27T17:39:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.848Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "5",
+      "8",
+      "6"
+     ],
+     "names": [
+      "Fogg Cove",
+      "Suited Connectors",
+      "Kat Stormy"
+     ],
+     "field": [
+      [
+       "1",
+       "Worship My Name",
+       "20/1"
+      ],
+      [
+       "2",
+       "Luciana's Honor",
+       "12/1"
+      ],
+      [
+       "3",
+       "Amicus Curiae",
+       "10/1"
+      ],
+      [
+       "4",
+       "Miss Marenga",
+       "20/1"
+      ],
+      [
+       "5",
+       "Fogg Cove",
+       "3/1"
+      ],
+      [
+       "6",
+       "Kat Stormy",
+       "9/2"
+      ],
+      [
+       "7",
+       "Extravagant",
+       "6/1"
+      ],
+      [
+       "8",
+       "Suited Connectors",
+       "7/2"
+      ],
+      [
+       "9",
+       "Paraiba Blue",
+       "20/1"
+      ],
+      [
+       "10",
+       "One Bad Habit",
+       "20/1"
+      ],
+      [
+       "11",
+       "No Difference",
+       "30/1"
+      ],
+      [
+       "12",
+       "Camber",
+       "8/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "5",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1925187,
+       0.366253,
+       0.5197946
+      ],
+      [
+       0.1711277,
+       0.3310275,
+       0.4775937
+      ],
+      [
+       0.1400136,
+       0.2769522,
+       0.4092
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "5",
+       "8",
+       "6"
+      ],
+      "C": [
+       "12",
+       "3",
+       "9"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 11,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         37,
+         15,
+         21
+        ],
+        "staff": [
+         [
+          411,
+          9,
+          34
+         ],
+         [
+          181,
+          6,
+          22
+         ]
+        ],
+        "market": 0.03667,
+        "typical": 21,
+        "signals": {
+         "speed": -1.226347,
+         "jockey": -0.335127,
+         "trainer": -0.644128,
+         "range": 22
+        },
+        "quality": "form",
+        "formShare": 0.02081,
+        "proxy": 0.028226,
+        "breakEven": 0.047619,
+        "index": 0.592737,
+        "score": 0.387036
+       },
+       {
+        "id": "2",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         34,
+         50,
+         32
+        ],
+        "staff": [
+         [
+          795,
+          9,
+          33
+         ],
+         [
+          203,
+          9,
+          34
+         ]
+        ],
+        "market": 0.059237,
+        "typical": 34,
+        "signals": {
+         "speed": -0.429221,
+         "jockey": -0.370112,
+         "trainer": -0.334983,
+         "range": 18
+        },
+        "quality": "form",
+        "formShare": 0.042911,
+        "proxy": 0.051853,
+        "breakEven": 0.076923,
+        "index": 0.674088,
+        "score": 0.470722
+       },
+       {
+        "id": "3",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         0,
+         53,
+         52
+        ],
+        "staff": [
+         [
+          493,
+          14,
+          40
+         ],
+         [
+          131,
+          14,
+          49
+         ]
+        ],
+        "market": 0.070007,
+        "typical": 52,
+        "signals": {
+         "speed": 0.674491,
+         "jockey": 0.346402,
+         "trainer": 0.189033,
+         "range": 53
+        },
+        "quality": "form",
+        "formShare": 0.099451,
+        "proxy": 0.078745,
+        "breakEven": 0.090909,
+        "index": 0.866198,
+        "score": 0.619188
+       },
+       {
+        "id": "4",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         17
+        ],
+        "staff": [
+         [
+          564,
+          17,
+          48
+         ],
+         [
+          131,
+          14,
+          49
+         ]
+        ],
+        "market": 0.03667,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.778614,
+         "trainer": 0.189033,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.036553,
+        "breakEven": 0.047619,
+        "index": 0.767617,
+        "score": 0.501226
+       },
+       {
+        "id": "5",
+        "odds": 3,
+        "band": "under 5",
+        "speed": [
+         54,
+         55,
+         55
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          545,
+          18,
+          48
+         ]
+        ],
+        "market": 0.192519,
+        "typical": 55,
+        "signals": {
+         "speed": 0.858443,
+         "jockey": 1.480918,
+         "trainer": 0.844961,
+         "range": 1
+        },
+        "quality": "form",
+        "formShare": 0.194615,
+        "proxy": 0.210561,
+        "breakEven": 0.25,
+        "index": 0.842246,
+        "score": 0.693666
+       },
+       {
+        "id": "6",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         40,
+         29,
+         40
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          307,
+          15,
+          46
+         ]
+        ],
+        "market": 0.140014,
+        "typical": 40,
+        "signals": {
+         "speed": -0.061317,
+         "jockey": 1.148208,
+         "trainer": 0.37715,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.075051,
+        "proxy": 0.119178,
+        "breakEven": 0.181818,
+        "index": 0.655481,
+        "score": 0.516309
+       },
+       {
+        "id": "7",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         34,
+         39
+        ],
+        "staff": [
+         [
+          219,
+          14,
+          47
+         ],
+         [
+          97,
+          18,
+          51
+         ]
+        ],
+        "market": 0.110011,
+        "typical": 36.5,
+        "signals": {
+         "speed": -0.275928,
+         "jockey": 0.28605,
+         "trainer": 0.492386,
+         "range": 5
+        },
+        "quality": "form",
+        "formShare": 0.060878,
+        "proxy": 0.092658,
+        "breakEven": 0.142857,
+        "index": 0.648603,
+        "score": 0.49393
+       },
+       {
+        "id": "8",
+        "odds": 3.5,
+        "band": "under 5",
+        "speed": [
+         57,
+         59,
+         59
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          526,
+          12,
+          41
+         ]
+        ],
+        "market": 0.171128,
+        "typical": 59,
+        "signals": {
+         "speed": 1.103712,
+         "jockey": 0.075412,
+         "trainer": 0,
+         "range": 2
+        },
+        "quality": "form",
+        "formShare": 0.160784,
+        "proxy": 0.180509,
+        "breakEven": 0.222222,
+        "index": 0.812292,
+        "score": 0.658055
+       },
+       {
+        "id": "9",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         50,
+         30,
+         49
+        ],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          47,
+          4,
+          15
+         ]
+        ],
+        "market": 0.03667,
+        "typical": 49,
+        "signals": {
+         "speed": 0.490539,
+         "jockey": -0.074804,
+         "trainer": -0.426304,
+         "range": 20
+        },
+        "quality": "form",
+        "formShare": 0.078187,
+        "proxy": 0.044859,
+        "breakEven": 0.047619,
+        "index": 0.94203,
+        "score": 0.615112
+       },
+       {
+        "id": "10",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         49,
+         33,
+         41
+        ],
+        "staff": [
+         [
+          134,
+          3,
+          10
+         ],
+         [
+          44,
+          2,
+          14
+         ]
+        ],
+        "market": 0.03667,
+        "typical": 41,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.811254,
+         "trainer": -0.509259,
+         "range": 16
+        },
+        "quality": "form",
+        "formShare": 0.051301,
+        "proxy": 0.038707,
+        "breakEven": 0.047619,
+        "index": 0.812855,
+        "score": 0.530765
+       },
+       {
+        "id": "11",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         43,
+         25,
+         27
+        ],
+        "staff": [
+         [
+          78,
+          1,
+          8
+         ],
+         [
+          181,
+          6,
+          22
+         ]
+        ],
+        "market": 0.024841,
+        "typical": 27,
+        "signals": {
+         "speed": -0.858443,
+         "jockey": -0.766854,
+         "trainer": -0.644128,
+         "range": 18
+        },
+        "quality": "form",
+        "formShare": 0.026962,
+        "proxy": 0.023166,
+        "breakEven": 0.032258,
+        "index": 0.718137,
+        "score": 0.444034
+       },
+       {
+        "id": "12",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         54,
+         53,
+         47
+        ],
+        "staff": [
+         [
+          139,
+          9,
+          32
+         ],
+         [
+          526,
+          12,
+          41
+         ]
+        ],
+        "market": 0.085564,
+        "typical": 53,
+        "signals": {
+         "speed": 0.735808,
+         "jockey": -0.242329,
+         "trainer": 0,
+         "range": 7
+        },
+        "quality": "form",
+        "formShare": 0.111174,
+        "proxy": 0.094985,
+        "breakEven": 0.111111,
+        "index": 0.854862,
+        "score": 0.628495
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "7",
+       "12",
+       "3"
+      ],
+      "tie": [
+       "7",
+       "12",
+       "3"
+      ],
+      "reverse": [
+       "7",
+       "12",
+       "3"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T17:39:00.000Z",
    "post": "2026-12-27T17:39:00.000Z",
-   "checked": "2026-12-27T07:09:03.805Z",
+   "checked": "2026-12-27T07:45:27.848Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-3",
    "surface": "synthetic",
    "reason": "",
@@ -5134,7 +6698,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:43:00.000Z",
    "post": "2026-12-27T17:43:00.000Z",
-   "checked": "2026-12-27T07:09:04.909Z",
+   "checked": "2026-12-27T07:45:28.992Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -5554,7 +7118,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:49:00.000Z",
    "post": "2026-12-27T17:49:00.000Z",
-   "checked": "2026-12-27T07:09:05.452Z",
+   "checked": "2026-12-27T07:45:29.556Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-2",
    "surface": "synthetic",
    "reason": "",
@@ -6136,7 +7700,7 @@
    "results": [],
    "firstPost": "2026-12-27T17:56:00.000Z",
    "post": "2026-12-27T17:56:00.000Z",
-   "checked": "2026-12-27T07:09:04.364Z",
+   "checked": "2026-12-27T07:45:28.423Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -6480,7 +8044,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:03:00.000Z",
    "post": "2026-12-27T18:03:00.000Z",
-   "checked": "2026-12-27T07:09:05.951Z",
+   "checked": "2026-12-27T07:45:30.123Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -7065,12 +8629,582 @@
       ],
       "topTie": true
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.850Z",
+     "post": "2026-12-27T18:08:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.850Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "11",
+      "4",
+      "6"
+     ],
+     "names": [
+      "Laurel Valley",
+      "Ican",
+      "Oracle of Beaufort"
+     ],
+     "field": [
+      [
+       "1",
+       "Followill",
+       "30/1"
+      ],
+      [
+       "2",
+       "Riyadh Moon",
+       "8/1"
+      ],
+      [
+       "3",
+       "Gypsy Dreaming",
+       "15/1"
+      ],
+      [
+       "4",
+       "Ican",
+       "7/2"
+      ],
+      [
+       "5",
+       "Zo Zucchera",
+       "10/1"
+      ],
+      [
+       "6",
+       "Oracle of Beaufort",
+       "9/2"
+      ],
+      [
+       "7",
+       "Petrolo",
+       "8/1"
+      ],
+      [
+       "8",
+       "York Tavern",
+       "50/1"
+      ],
+      [
+       "9",
+       "Billy White Shoes (IRE)",
+       "20/1"
+      ],
+      [
+       "10",
+       "Yoheda Money Maker",
+       "20/1"
+      ],
+      [
+       "11",
+       "Laurel Valley",
+       "5/2"
+      ],
+      [
+       "12",
+       "Whitby",
+       "10/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "11",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.2192071,
+       0.4101015,
+       0.5720166
+      ],
+      [
+       0.1704944,
+       0.331791,
+       0.4807088
+      ],
+      [
+       0.1394954,
+       0.2775235,
+       0.4119718
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "11",
+       "4",
+       "6"
+      ],
+      "C": [
+       "7",
+       "2",
+       "5"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 12,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         59,
+         55,
+         54
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          31,
+          0,
+          39
+         ]
+        ],
+        "market": 0.024749,
+        "typical": 55,
+        "signals": {
+         "speed": -0.539593,
+         "jockey": 0.367934,
+         "trainer": -0.256361,
+         "range": 5
+        },
+        "quality": "form",
+        "formShare": 0.034632,
+        "proxy": 0.026047,
+        "breakEven": 0.032258,
+        "index": 0.807445,
+        "score": 0.499255
+       },
+       {
+        "id": "2",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         61,
+         83,
+         68
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          105,
+          4,
+          27
+         ]
+        ],
+        "market": 0.085247,
+        "typical": 68,
+        "signals": {
+         "speed": 1.214083,
+         "jockey": -0.226236,
+         "trainer": -0.213415,
+         "range": 22
+        },
+        "quality": "form",
+        "formShare": 0.115301,
+        "proxy": 0.099093,
+        "breakEven": 0.111111,
+        "index": 0.891835,
+        "score": 0.655678
+       },
+       {
+        "id": "3",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         62,
+         56,
+         46
+        ],
+        "staff": [
+         [
+          541,
+          11,
+          38
+         ],
+         [
+          138,
+          13,
+          43
+         ]
+        ],
+        "market": 0.047952,
+        "typical": 56,
+        "signals": {
+         "speed": -0.404694,
+         "jockey": -0.351664,
+         "trainer": 0.628151,
+         "range": 16
+        },
+        "quality": "form",
+        "formShare": 0.03681,
+        "proxy": 0.043409,
+        "breakEven": 0.0625,
+        "index": 0.694545,
+        "score": 0.471111
+       },
+       {
+        "id": "4",
+        "odds": 3.5,
+        "band": "under 5",
+        "speed": [
+         70,
+         57,
+         61
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          925,
+          22,
+          56
+         ]
+        ],
+        "market": 0.170494,
+        "typical": 61,
+        "signals": {
+         "speed": 0.269796,
+         "jockey": 1.169146,
+         "trainer": 2,
+         "range": 13
+        },
+        "quality": "form",
+        "formShare": 0.114683,
+        "proxy": 0.165191,
+        "breakEven": 0.222222,
+        "index": 0.743361,
+        "score": 0.602213
+       },
+       {
+        "id": "5",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         48,
+         62,
+         72
+        ],
+        "staff": [
+         [
+          596,
+          18,
+          50
+         ],
+         [
+          300,
+          11,
+          41
+         ]
+        ],
+        "market": 0.069748,
+        "typical": 62,
+        "signals": {
+         "speed": 0.404694,
+         "jockey": 0.642241,
+         "trainer": 0.5625,
+         "range": 24
+        },
+        "quality": "form",
+        "formShare": 0.087846,
+        "proxy": 0.077662,
+        "breakEven": 0.090909,
+        "index": 0.854287,
+        "score": 0.610673
+       },
+       {
+        "id": "6",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         59,
+         70,
+         76
+        ],
+        "staff": [
+         [
+          219,
+          14,
+          47
+         ],
+         [
+          463,
+          27,
+          59
+         ]
+        ],
+        "market": 0.139495,
+        "typical": 70,
+        "signals": {
+         "speed": 1.48388,
+         "jockey": 0.05721,
+         "trainer": 2,
+         "range": 17
+        },
+        "quality": "form",
+        "formShare": 0.222609,
+        "proxy": 0.179602,
+        "breakEven": 0.181818,
+        "index": 0.987811,
+        "score": 0.778078
+       },
+       {
+        "id": "7",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         74,
+         27,
+         76
+        ],
+        "staff": [
+         [
+          493,
+          14,
+          40
+         ],
+         [
+          31,
+          0,
+          39
+         ]
+        ],
+        "market": 0.085247,
+        "typical": 74,
+        "signals": {
+         "speed": 2,
+         "jockey": 0.06928,
+         "trainer": -0.256361,
+         "range": 49
+        },
+        "quality": "form",
+        "formShare": 0.197605,
+        "proxy": 0.119655,
+        "breakEven": 0.111111,
+        "index": 1.076892,
+        "score": 0.791732
+       },
+       {
+        "id": "8",
+        "odds": 50,
+        "band": "50+",
+        "speed": [
+         20,
+         42,
+         60
+        ],
+        "staff": [
+         [
+          411,
+          9,
+          34
+         ],
+         [
+          59,
+          3,
+          34
+         ]
+        ],
+        "market": 0.015044,
+        "typical": 42,
+        "signals": {
+         "speed": -2,
+         "jockey": -0.603229,
+         "trainer": -0.216457,
+         "range": 40
+        },
+        "quality": "form",
+        "formShare": 0.010329,
+        "proxy": 0.011799,
+        "breakEven": 0.019608,
+        "index": 0.601768,
+        "score": 0.347032
+       },
+       {
+        "id": "9",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         48,
+         53,
+         64
+        ],
+        "staff": [
+         [
+          2,
+          0,
+          0
+         ],
+         [
+          50,
+          0,
+          2
+         ]
+        ],
+        "market": 0.036535,
+        "typical": 53,
+        "signals": {
+         "speed": -0.809389,
+         "jockey": -0.044118,
+         "trainer": -0.361111,
+         "range": 16
+        },
+        "quality": "form",
+        "formShare": 0.025488,
+        "proxy": 0.031212,
+        "breakEven": 0.047619,
+        "index": 0.655445,
+        "score": 0.427982
+       },
+       {
+        "id": "10",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         36,
+         63,
+         67
+        ],
+        "staff": [
+         [
+          405,
+          13,
+          39
+         ],
+         [
+          32,
+          3,
+          34
+         ]
+        ],
+        "market": 0.036535,
+        "typical": 63,
+        "signals": {
+         "speed": 0.539593,
+         "jockey": -0.066832,
+         "trainer": -0.141414,
+         "range": 31
+        },
+        "quality": "form",
+        "formShare": 0.067145,
+        "proxy": 0.043808,
+        "breakEven": 0.047619,
+        "index": 0.919965,
+        "score": 0.600704
+       },
+       {
+        "id": "11",
+        "odds": 2.5,
+        "band": "under 5",
+        "speed": [
+         52,
+         0,
+         83
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          374,
+          14,
+          42
+         ]
+        ],
+        "market": 0.219207,
+        "typical": 52,
+        "signals": {
+         "speed": -0.944287,
+         "jockey": 0.84202,
+         "trainer": 0.986287,
+         "range": 83
+        },
+        "quality": "form",
+        "formShare": 0.043223,
+        "proxy": 0.141393,
+        "breakEven": 0.285714,
+        "index": 0.494876,
+        "score": 0.415267
+       },
+       {
+        "id": "12",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         50,
+         70,
+         57
+        ],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          203,
+          9,
+          34
+         ]
+        ],
+        "market": 0.069748,
+        "typical": 57,
+        "signals": {
+         "speed": -0.269796,
+         "jockey": -0.374019,
+         "trainer": 0.279153,
+         "range": 20
+        },
+        "quality": "form",
+        "formShare": 0.044329,
+        "proxy": 0.061129,
+        "breakEven": 0.090909,
+        "index": 0.672421,
+        "score": 0.480669
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "2",
+       "7",
+       "5"
+      ],
+      "tie": [
+       "7",
+       "2",
+       "5"
+      ],
+      "reverse": [
+       "7",
+       "2",
+       "12"
+      ],
+      "topTie": true
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T18:08:00.000Z",
    "post": "2026-12-27T18:08:00.000Z",
-   "checked": "2026-12-27T07:09:03.807Z",
+   "checked": "2026-12-27T07:45:27.850Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-4",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14, 15, 16",
@@ -7532,7 +9666,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:11:00.000Z",
    "post": "2026-12-27T18:11:00.000Z",
-   "checked": "2026-12-27T07:09:04.910Z",
+   "checked": "2026-12-27T07:45:28.993Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -8081,7 +10215,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:18:00.000Z",
    "post": "2026-12-27T18:18:00.000Z",
-   "checked": "2026-12-27T07:09:05.453Z",
+   "checked": "2026-12-27T07:45:29.557Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-3",
    "surface": "turf",
    "reason": "",
@@ -8589,7 +10723,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:24:00.000Z",
    "post": "2026-12-27T18:24:00.000Z",
-   "checked": "2026-12-27T07:09:04.365Z",
+   "checked": "2026-12-27T07:45:28.425Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -9045,7 +11179,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:30:00.000Z",
    "post": "2026-12-27T18:30:00.000Z",
-   "checked": "2026-12-27T07:09:06.490Z",
+   "checked": "2026-12-27T07:45:30.692Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -9430,7 +11564,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:33:00.000Z",
    "post": "2026-12-27T18:33:00.000Z",
-   "checked": "2026-12-27T07:09:05.951Z",
+   "checked": "2026-12-27T07:45:30.124Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -10004,12 +12138,571 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.852Z",
+     "post": "2026-12-27T18:38:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.852Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "4",
+      "5",
+      "11"
+     ],
+     "names": [
+      "Max O Nidas",
+      "Borago",
+      "Mitofury"
+     ],
+     "field": [
+      [
+       "1",
+       "Rockin Red",
+       "15/1"
+      ],
+      [
+       "2",
+       "Tartah",
+       "10/1"
+      ],
+      [
+       "3",
+       "Pyralis",
+       "15/1"
+      ],
+      [
+       "4",
+       "Max O Nidas",
+       "3/1"
+      ],
+      [
+       "5",
+       "Borago",
+       "4/1"
+      ],
+      [
+       "6",
+       "Negril Badness",
+       "50/1"
+      ],
+      [
+       "7",
+       "Solo Saint",
+       "30/1"
+      ],
+      [
+       "8",
+       "Shake My Hand",
+       "15/1"
+      ],
+      [
+       "9",
+       "Calico Jack",
+       "8/1"
+      ],
+      [
+       "10",
+       "Name Your Martini",
+       "15/1"
+      ],
+      [
+       "11",
+       "Mitofury",
+       "5/1"
+      ],
+      [
+       "12",
+       "Locked Horns",
+       "5/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "4",
+     "tie": true,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1942171,
+       0.3684674,
+       0.5218062
+      ],
+      [
+       0.1553737,
+       0.3036416,
+       0.442945
+      ],
+      [
+       0.1294781,
+       0.2575948,
+       0.3831445
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "4",
+       "5",
+       "11"
+      ],
+      "C": [
+       "9",
+       "2",
+       "8"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 9,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         43,
+         36
+        ],
+        "staff": [
+         [
+          493,
+          14,
+          40
+         ],
+         [
+          191,
+          20,
+          44
+         ]
+        ],
+        "market": 0.048554,
+        "typical": 39.5,
+        "signals": {
+         "speed": -0.583333,
+         "jockey": 0.06928,
+         "trainer": 0.656357,
+         "range": 7
+        },
+        "quality": "form",
+        "formShare": 0.040502,
+        "proxy": 0.043266,
+        "breakEven": 0.0625,
+        "index": 0.692261,
+        "score": 0.469562
+       },
+       {
+        "id": "2",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         45,
+         45,
+         24
+        ],
+        "staff": [
+         [
+          888,
+          15,
+          41
+         ],
+         [
+          97,
+          18,
+          51
+         ]
+        ],
+        "market": 0.070624,
+        "typical": 45,
+        "signals": {
+         "speed": 0.333333,
+         "jockey": 0.224696,
+         "trainer": 0.328257,
+         "range": 21
+        },
+        "quality": "form",
+        "formShare": 0.066622,
+        "proxy": 0.067955,
+        "breakEven": 0.090909,
+        "index": 0.747501,
+        "score": 0.534339
+       },
+       {
+        "id": "3",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         33,
+         40,
+         43
+        ],
+        "staff": [
+         [
+          219,
+          14,
+          47
+         ],
+         [
+          97,
+          18,
+          51
+         ]
+        ],
+        "market": 0.048554,
+        "typical": 40,
+        "signals": {
+         "speed": -0.5,
+         "jockey": 0.05721,
+         "trainer": 0.328257,
+         "range": 10
+        },
+        "quality": "form",
+        "formShare": 0.037609,
+        "proxy": 0.042159,
+        "breakEven": 0.0625,
+        "index": 0.674539,
+        "score": 0.457541
+       },
+       {
+        "id": "4",
+        "odds": 3,
+        "band": "under 5",
+        "speed": [
+         51,
+         62,
+         38
+        ],
+        "staff": [
+         [
+          317,
+          11,
+          32
+         ],
+         [
+          372,
+          17,
+          45
+         ]
+        ],
+        "market": 0.194217,
+        "typical": 51,
+        "signals": {
+         "speed": 1.333333,
+         "jockey": -0.316747,
+         "trainer": 0.394068,
+         "range": 24
+        },
+        "quality": "form",
+        "formShare": 0.154106,
+        "proxy": 0.192662,
+        "breakEven": 0.25,
+        "index": 0.770649,
+        "score": 0.6347
+       },
+       {
+        "id": "5",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [
+         54,
+         57,
+         51
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          307,
+          15,
+          46
+         ]
+        ],
+        "market": 0.155374,
+        "typical": 54,
+        "signals": {
+         "speed": 1.833333,
+         "jockey": 1.169146,
+         "trainer": 0.125717,
+         "range": 6
+        },
+        "quality": "form",
+        "formShare": 0.283399,
+        "proxy": 0.202156,
+        "breakEven": 0.2,
+        "index": 1.010778,
+        "score": 0.806863
+       },
+       {
+        "id": "6",
+        "odds": 50,
+        "band": "50+",
+        "speed": [
+         17,
+         26,
+         0
+        ],
+        "staff": [
+         [
+          49,
+          2,
+          24
+         ],
+         [
+          13,
+          0,
+          8
+         ]
+        ],
+        "market": 0.015233,
+        "typical": 17,
+        "signals": {
+         "speed": -2,
+         "jockey": -0.630313,
+         "trainer": -0.268437,
+         "range": 26
+        },
+        "quality": "form",
+        "formShare": 0.008043,
+        "proxy": 0.01042,
+        "breakEven": 0.019608,
+        "index": 0.531428,
+        "score": 0.306468
+       },
+       {
+        "id": "7",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         21
+        ],
+        "staff": [
+         [
+          405,
+          13,
+          39
+         ],
+         [
+          317,
+          11,
+          37
+         ]
+        ],
+        "market": 0.02506,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.066832,
+         "trainer": -0.380096,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.023835,
+        "breakEven": 0.032258,
+        "index": 0.7389,
+        "score": 0.456872
+       },
+       {
+        "id": "8",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         43,
+         43
+        ],
+        "staff": [
+         [
+          795,
+          9,
+          33
+         ],
+         [
+          104,
+          11,
+          32
+         ]
+        ],
+        "market": 0.048554,
+        "typical": 43,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.666201,
+         "trainer": -0.254902,
+         "range": 0
+        },
+        "quality": "form",
+        "formShare": 0.050506,
+        "proxy": 0.046742,
+        "breakEven": 0.0625,
+        "index": 0.74787,
+        "score": 0.507282
+       },
+       {
+        "id": "9",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          115,
+          13,
+          44
+         ]
+        ],
+        "market": 0.086319,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.367934,
+         "trainer": -0.089147,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.083946,
+        "breakEven": 0.111111,
+        "index": 0.755517,
+        "score": 0.555457
+       },
+       {
+        "id": "10",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         33
+        ],
+        "staff": [
+         [
+          134,
+          3,
+          10
+         ],
+         [
+          74,
+          12,
+          27
+         ]
+        ],
+        "market": 0.048554,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -1.002137,
+         "trainer": -0.141762,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.046144,
+        "breakEven": 0.0625,
+        "index": 0.738311,
+        "score": 0.500798
+       },
+       {
+        "id": "11",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         50,
+         49
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          526,
+          12,
+          41
+         ]
+        ],
+        "market": 0.129478,
+        "typical": 49.5,
+        "signals": {
+         "speed": 1.083333,
+         "jockey": -0.226236,
+         "trainer": -0.280085,
+         "range": 1
+        },
+        "quality": "form",
+        "formShare": 0.126857,
+        "proxy": 0.133325,
+        "breakEven": 0.166667,
+        "index": 0.79995,
+        "score": 0.622474
+       },
+       {
+        "id": "12",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         54,
+         42,
+         30
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          376,
+          17,
+          50
+         ]
+        ],
+        "market": 0.129478,
+        "typical": 42,
+        "signals": {
+         "speed": -0.166667,
+         "jockey": 0.84202,
+         "trainer": 0.394958,
+         "range": 24
+        },
+        "quality": "form",
+        "formShare": 0.068372,
+        "proxy": 0.107389,
+        "breakEven": 0.166667,
+        "index": 0.644335,
+        "score": 0.501384
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "9",
+       "2",
+       "1"
+      ],
+      "tie": [
+       "9",
+       "2",
+       "8"
+      ],
+      "reverse": [
+       "9",
+       "2",
+       "10"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T18:38:00.000Z",
    "post": "2026-12-27T18:38:00.000Z",
-   "checked": "2026-12-27T07:09:03.808Z",
+   "checked": "2026-12-27T07:45:27.852Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-5",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14, 15, 16",
@@ -10554,7 +13247,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:39:00.000Z",
    "post": "2026-12-27T18:39:00.000Z",
-   "checked": "2026-12-27T07:09:04.910Z",
+   "checked": "2026-12-27T07:45:28.994Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -10929,7 +13622,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:45:00.000Z",
    "post": "2026-12-27T18:45:00.000Z",
-   "checked": "2026-12-27T07:09:07.028Z",
+   "checked": "2026-12-27T07:45:31.258Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -11273,7 +13966,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:47:00.000Z",
    "post": "2026-12-27T18:47:00.000Z",
-   "checked": "2026-12-27T07:09:05.454Z",
+   "checked": "2026-12-27T07:45:29.558Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -11799,7 +14492,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:51:00.000Z",
    "post": "2026-12-27T18:51:00.000Z",
-   "checked": "2026-12-27T07:09:04.366Z",
+   "checked": "2026-12-27T07:45:28.426Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-5",
    "surface": "dirt",
    "reason": "",
@@ -12348,7 +15041,7 @@
    "results": [],
    "firstPost": "2026-12-27T18:58:00.000Z",
    "post": "2026-12-27T18:58:00.000Z",
-   "checked": "2026-12-27T07:09:06.491Z",
+   "checked": "2026-12-27T07:45:30.693Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -12692,7 +15385,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:00:00.000Z",
    "post": "2026-12-27T19:00:00.000Z",
-   "checked": "2026-12-27T07:09:07.577Z",
+   "checked": "2026-12-27T07:45:31.813Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-1",
    "surface": "dirt",
    "reason": "",
@@ -13068,7 +15761,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:03:00.000Z",
    "post": "2026-12-27T19:03:00.000Z",
-   "checked": "2026-12-27T07:09:05.952Z",
+   "checked": "2026-12-27T07:45:30.124Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -13576,7 +16269,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:07:00.000Z",
    "post": "2026-12-27T19:07:00.000Z",
-   "checked": "2026-12-27T07:09:04.911Z",
+   "checked": "2026-12-27T07:45:28.995Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-5",
    "surface": "dirt",
    "reason": "",
@@ -14100,12 +16793,521 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.854Z",
+     "post": "2026-12-27T19:08:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.854Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "5",
+      "8",
+      "11"
+     ],
+     "names": [
+      "Katz in the Cradle",
+      "Utterly",
+      "Smead"
+     ],
+     "field": [
+      [
+       "1",
+       "Stabilizer",
+       "10/1"
+      ],
+      [
+       "2",
+       "Silver Rider",
+       "15/1"
+      ],
+      [
+       "3",
+       "Hillbilly Kobe",
+       "8/1"
+      ],
+      [
+       "4",
+       "Top Lad",
+       "15/1"
+      ],
+      [
+       "5",
+       "Katz in the Cradle",
+       "3/1"
+      ],
+      [
+       "6",
+       "Shawhan",
+       "12/1"
+      ],
+      [
+       "7",
+       "Air Devil",
+       "12/1"
+      ],
+      [
+       "8",
+       "Utterly",
+       "4/1"
+      ],
+      [
+       "9",
+       "Nonstop",
+       "10/1"
+      ],
+      [
+       "10",
+       "Hetch Hetchy",
+       "12/1"
+      ],
+      [
+       "11",
+       "Smead",
+       "4/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "5",
+     "tie": true,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1925004,
+       0.365397,
+       0.517663
+      ],
+      [
+       0.1540003,
+       0.3009966,
+       0.4391137
+      ],
+      [
+       0.1540003,
+       0.3009966,
+       0.4391137
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "5",
+       "8",
+       "11"
+      ],
+      "C": [
+       "3",
+       "1",
+       "9"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 5,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         45
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          306,
+          16,
+          44
+         ]
+        ],
+        "market": 0.07,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.588694,
+         "trainer": 0,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.069887,
+        "breakEven": 0.090909,
+        "index": 0.768759,
+        "score": 0.549535
+       },
+       {
+        "id": "2",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          307,
+          15,
+          46
+         ]
+        ],
+        "market": 0.048125,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.149608,
+         "trainer": -0.125717,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.04735,
+        "breakEven": 0.0625,
+        "index": 0.757603,
+        "score": 0.513884
+       },
+       {
+        "id": "3",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         63,
+         45
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          1568,
+          16,
+          45
+         ]
+        ],
+        "market": 0.085556,
+        "typical": 54,
+        "signals": {
+         "speed": 0,
+         "jockey": 1.071661,
+         "trainer": 0,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.086087,
+        "breakEven": 0.111111,
+        "index": 0.77478,
+        "score": 0.569619
+       },
+       {
+        "id": "4",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         55
+        ],
+        "staff": [
+         [
+          200,
+          11,
+          37
+         ],
+         [
+          336,
+          17,
+          46
+         ]
+        ],
+        "market": 0.048125,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.111111,
+         "trainer": 0.12844,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.047565,
+        "breakEven": 0.0625,
+        "index": 0.761041,
+        "score": 0.516216
+       },
+       {
+        "id": "5",
+        "odds": 3,
+        "band": "under 5",
+        "speed": [
+         69,
+         66,
+         62
+        ],
+        "staff": [
+         [
+          888,
+          15,
+          41
+         ],
+         [
+          178,
+          13,
+          43
+         ]
+        ],
+        "market": 0.1925,
+        "typical": 66,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.449393,
+         "trainer": -0.320144,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.192829,
+        "breakEven": 0.25,
+        "index": 0.771317,
+        "score": 0.63525
+       },
+       {
+        "id": "6",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         69
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          336,
+          17,
+          46
+         ]
+        ],
+        "market": 0.059231,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0,
+         "trainer": 0.12844,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.058742,
+        "breakEven": 0.076923,
+        "index": 0.763641,
+        "score": 0.533257
+       },
+       {
+        "id": "7",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         66,
+         58,
+         64
+        ],
+        "staff": [
+         [
+          462,
+          9,
+          38
+         ],
+         [
+          243,
+          10,
+          36
+         ]
+        ],
+        "market": 0.059231,
+        "typical": 64,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.411032,
+         "trainer": -0.708455,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.057675,
+        "breakEven": 0.076923,
+        "index": 0.749776,
+        "score": 0.523576
+       },
+       {
+        "id": "8",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          899,
+          23,
+          59
+         ]
+        ],
+        "market": 0.154,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 1.402975,
+         "trainer": 1.049883,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.159141,
+        "breakEven": 0.2,
+        "index": 0.795707,
+        "score": 0.635181
+       },
+       {
+        "id": "9",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [],
+        "staff": [
+         [
+          541,
+          11,
+          38
+         ],
+         [
+          612,
+          16,
+          44
+         ]
+        ],
+        "market": 0.07,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.140666,
+         "trainer": 0,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.069278,
+        "breakEven": 0.090909,
+        "index": 0.76206,
+        "score": 0.544746
+       },
+       {
+        "id": "10",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         67,
+         72,
+         67
+        ],
+        "staff": [
+         [
+          493,
+          14,
+          40
+         ],
+         [
+          121,
+          15,
+          43
+         ]
+        ],
+        "market": 0.059231,
+        "typical": 67,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.277122,
+         "trainer": -0.091252,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.05873,
+        "breakEven": 0.076923,
+        "index": 0.763496,
+        "score": 0.533156
+       },
+       {
+        "id": "11",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [
+         76,
+         77
+        ],
+        "staff": [
+         [
+          795,
+          9,
+          33
+         ],
+         [
+          550,
+          15,
+          46
+         ]
+        ],
+        "market": 0.154,
+        "typical": 76.5,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.444134,
+         "trainer": -0.141026,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.152715,
+        "breakEven": 0.2,
+        "index": 0.763575,
+        "score": 0.609531
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "3",
+       "1",
+       "9"
+      ],
+      "tie": [
+       "3",
+       "1",
+       "9"
+      ],
+      "reverse": [
+       "3",
+       "9",
+       "1"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T19:08:00.000Z",
    "post": "2026-12-27T19:08:00.000Z",
-   "checked": "2026-12-27T07:09:03.809Z",
+   "checked": "2026-12-27T07:45:27.854Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-6",
    "surface": "synthetic",
    "reason": "",
@@ -14490,7 +17692,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:15:00.000Z",
    "post": "2026-12-27T19:15:00.000Z",
-   "checked": "2026-12-27T07:09:07.029Z",
+   "checked": "2026-12-27T07:45:31.258Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -14998,7 +18200,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:16:00.000Z",
    "post": "2026-12-27T19:16:00.000Z",
-   "checked": "2026-12-27T07:09:05.454Z",
+   "checked": "2026-12-27T07:45:29.558Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-5",
    "surface": "turf",
    "reason": "",
@@ -15506,7 +18708,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:18:00.000Z",
    "post": "2026-12-27T19:18:00.000Z",
-   "checked": "2026-12-27T07:09:04.366Z",
+   "checked": "2026-12-27T07:45:28.427Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-6",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 11, 12, 13, 14, 15, 16",
@@ -15845,7 +19047,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:27:00.000Z",
    "post": "2026-12-27T19:27:00.000Z",
-   "checked": "2026-12-27T07:09:07.577Z",
+   "checked": "2026-12-27T07:45:31.813Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -16312,7 +19514,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:28:00.000Z",
    "post": "2026-12-27T19:28:00.000Z",
-   "checked": "2026-12-27T07:09:06.492Z",
+   "checked": "2026-12-27T07:45:30.694Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -16820,7 +20022,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:33:00.000Z",
    "post": "2026-12-27T19:33:00.000Z",
-   "checked": "2026-12-27T07:09:05.953Z",
+   "checked": "2026-12-27T07:45:30.125Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-5",
    "surface": "turf",
    "note": "Also eligible or main-track only · 11, 12, 13, 14",
@@ -17288,7 +20490,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:35:00.000Z",
    "post": "2026-12-27T19:35:00.000Z",
-   "checked": "2026-12-27T07:09:04.912Z",
+   "checked": "2026-12-27T07:45:28.996Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -17871,12 +21073,580 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.855Z",
+     "post": "2026-12-27T19:38:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.855Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "10",
+      "8",
+      "7"
+     ],
+     "names": [
+      "Mobile",
+      "Ilenas Kaz Way",
+      "Erice"
+     ],
+     "field": [
+      [
+       "1",
+       "Bay West",
+       "10/1"
+      ],
+      [
+       "2",
+       "Rare Society",
+       "15/1"
+      ],
+      [
+       "3",
+       "Garden of Grace",
+       "8/1"
+      ],
+      [
+       "4",
+       "Hola Gata",
+       "8/1"
+      ],
+      [
+       "5",
+       "Justice Prevails",
+       "20/1"
+      ],
+      [
+       "6",
+       "Backstreets",
+       "15/1"
+      ],
+      [
+       "7",
+       "Erice",
+       "6/1"
+      ],
+      [
+       "8",
+       "Ilenas Kaz Way",
+       "9/2"
+      ],
+      [
+       "9",
+       "Circuit Court",
+       "15/1"
+      ],
+      [
+       "10",
+       "Mobile",
+       "5/2"
+      ],
+      [
+       "11",
+       "Mischievous Jo",
+       "15/1"
+      ],
+      [
+       "12",
+       "It's Nancytime Now",
+       "12/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "10",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.2201082,
+       0.4077479,
+       0.5644016
+      ],
+      [
+       0.1400688,
+       0.2761925,
+       0.4059823
+      ],
+      [
+       0.1100541,
+       0.2213247,
+       0.3325587
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "10",
+       "8",
+       "7"
+      ],
+      "C": [
+       "3",
+       "4",
+       "7"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 11,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         53,
+         57,
+         20
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          545,
+          18,
+          48
+         ]
+        ],
+        "market": 0.070034,
+        "typical": 53,
+        "signals": {
+         "speed": -0.337245,
+         "jockey": 0.662281,
+         "trainer": 0.281654,
+         "range": 37
+        },
+        "quality": "form",
+        "formShare": 0.04168,
+        "proxy": 0.057573,
+        "breakEven": 0.090909,
+        "index": 0.633307,
+        "score": 0.452709
+       },
+       {
+        "id": "2",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         56,
+         58,
+         44
+        ],
+        "staff": [
+         [
+          795,
+          9,
+          33
+         ],
+         [
+          925,
+          22,
+          56
+         ]
+        ],
+        "market": 0.048149,
+        "typical": 56,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.370112,
+         "trainer": 0.902439,
+         "range": 14
+        },
+        "quality": "form",
+        "formShare": 0.053747,
+        "proxy": 0.047693,
+        "breakEven": 0.0625,
+        "index": 0.763084,
+        "score": 0.517602
+       },
+       {
+        "id": "3",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         30,
+         69,
+         69
+        ],
+        "staff": [
+         [
+          219,
+          14,
+          47
+         ],
+         [
+          284,
+          20,
+          52
+         ]
+        ],
+        "market": 0.085598,
+        "typical": 69,
+        "signals": {
+         "speed": 1.461397,
+         "jockey": 0.28605,
+         "trainer": 0.493056,
+         "range": 39
+        },
+        "quality": "form",
+        "formShare": 0.161232,
+        "proxy": 0.107237,
+        "breakEven": 0.111111,
+        "index": 0.965133,
+        "score": 0.709567
+       },
+       {
+        "id": "4",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         60,
+         72,
+         63
+        ],
+        "staff": [
+         [
+          596,
+          18,
+          50
+         ],
+         [
+          99,
+          9,
+          32
+         ]
+        ],
+        "market": 0.085598,
+        "typical": 63,
+        "signals": {
+         "speed": 0.786906,
+         "jockey": 0.927682,
+         "trainer": -0.580402,
+         "range": 12
+        },
+        "quality": "form",
+        "formShare": 0.106145,
+        "proxy": 0.092641,
+        "breakEven": 0.111111,
+        "index": 0.833766,
+        "score": 0.612985
+       },
+       {
+        "id": "5",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         44,
+         68,
+         42
+        ],
+        "staff": [
+         [
+          423,
+          17,
+          48
+         ],
+         [
+          179,
+          13,
+          49
+         ]
+        ],
+        "market": 0.036685,
+        "typical": 44,
+        "signals": {
+         "speed": -1.348982,
+         "jockey": 0.741396,
+         "trainer": -0.320789,
+         "range": 26
+        },
+        "quality": "form",
+        "formShare": 0.023849,
+        "proxy": 0.029346,
+        "breakEven": 0.047619,
+        "index": 0.616267,
+        "score": 0.4024
+       },
+       {
+        "id": "6",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         53,
+         67,
+         60
+        ],
+        "staff": [
+         [
+          462,
+          9,
+          38
+         ],
+         [
+          203,
+          9,
+          34
+         ]
+        ],
+        "market": 0.048149,
+        "typical": 60,
+        "signals": {
+         "speed": 0.449661,
+         "jockey": -0.342527,
+         "trainer": -0.781628,
+         "range": 14
+        },
+        "quality": "form",
+        "formShare": 0.060417,
+        "proxy": 0.049686,
+        "breakEven": 0.0625,
+        "index": 0.794977,
+        "score": 0.539235
+       },
+       {
+        "id": "7",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         65
+        ],
+        "staff": [
+         [
+          317,
+          11,
+          32
+         ],
+         [
+          463,
+          27,
+          59
+         ]
+        ],
+        "market": 0.110054,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.063349,
+         "trainer": 1.507697,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.109467,
+        "breakEven": 0.142857,
+        "index": 0.766268,
+        "score": 0.583535
+       },
+       {
+        "id": "8",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         55,
+         69,
+         48
+        ],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          70,
+          23,
+          56
+         ]
+        ],
+        "market": 0.140069,
+        "typical": 55,
+        "signals": {
+         "speed": -0.112415,
+         "jockey": -0.074804,
+         "trainer": 0.480392,
+         "range": 21
+        },
+        "quality": "form",
+        "formShare": 0.055642,
+        "proxy": 0.10639,
+        "breakEven": 0.181818,
+        "index": 0.585143,
+        "score": 0.460905
+       },
+       {
+        "id": "9",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         39,
+         35,
+         56
+        ],
+        "staff": [
+         [
+          347,
+          6,
+          25
+         ],
+         [
+          67,
+          9,
+          33
+         ]
+        ],
+        "market": 0.048149,
+        "typical": 39,
+        "signals": {
+         "speed": -1.911057,
+         "jockey": -0.711596,
+         "trainer": -0.468064,
+         "range": 21
+        },
+        "quality": "form",
+        "formShare": 0.010473,
+        "proxy": 0.026906,
+        "breakEven": 0.0625,
+        "index": 0.430496,
+        "score": 0.292006
+       },
+       {
+        "id": "10",
+        "odds": 2.5,
+        "band": "under 5",
+        "speed": [
+         72,
+         73,
+         70
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          336,
+          17,
+          46
+         ]
+        ],
+        "market": 0.220108,
+        "typical": 72,
+        "signals": {
+         "speed": 1.798642,
+         "jockey": 1.480918,
+         "trainer": 0.12844,
+         "range": 3
+        },
+        "quality": "form",
+        "formShare": 0.291915,
+        "proxy": 0.265525,
+        "breakEven": 0.285714,
+        "index": 0.929339,
+        "score": 0.779838
+       },
+       {
+        "id": "11",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         61,
+         56,
+         37
+        ],
+        "staff": [
+         [
+          541,
+          11,
+          38
+         ],
+         [
+          74,
+          12,
+          27
+         ]
+        ],
+        "market": 0.048149,
+        "typical": 56,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.070333,
+         "trainer": -0.283525,
+         "range": 24
+        },
+        "quality": "form",
+        "formShare": 0.044473,
+        "proxy": 0.044634,
+        "breakEven": 0.0625,
+        "index": 0.714137,
+        "score": 0.484401
+       },
+       {
+        "id": "12",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         62,
+         0,
+         64
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          220,
+          15,
+          50
+         ]
+        ],
+        "market": 0.05926,
+        "typical": 62,
+        "signals": {
+         "speed": 0.674491,
+         "jockey": 0.075412,
+         "trainer": -0.114583,
+         "range": 64
+        },
+        "quality": "form",
+        "formShare": 0.076414,
+        "proxy": 0.062903,
+        "breakEven": 0.076923,
+        "index": 0.817735,
+        "score": 0.571032
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "7",
+       "3",
+       "4"
+      ],
+      "tie": [
+       "7",
+       "3",
+       "4"
+      ],
+      "reverse": [
+       "7",
+       "4",
+       "3"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T19:38:00.000Z",
    "post": "2026-12-27T19:38:00.000Z",
-   "checked": "2026-12-27T07:09:03.811Z",
+   "checked": "2026-12-27T07:45:27.855Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-7",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14, 15",
@@ -18262,7 +22032,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:45:00.000Z",
    "post": "2026-12-27T19:45:00.000Z",
-   "checked": "2026-12-27T07:09:07.029Z",
+   "checked": "2026-12-27T07:45:31.259Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-3",
    "surface": "turf",
    "reason": "",
@@ -18803,7 +22573,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:48:00.000Z",
    "post": "2026-12-27T19:48:00.000Z",
-   "checked": "2026-12-27T07:09:04.367Z",
+   "checked": "2026-12-27T07:45:28.428Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -19229,7 +22999,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:51:00.000Z",
    "post": "2026-12-27T19:51:00.000Z",
-   "checked": "2026-12-27T07:09:05.455Z",
+   "checked": "2026-12-27T07:45:29.559Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-6",
    "surface": "synthetic",
    "reason": "",
@@ -19696,7 +23466,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:58:00.000Z",
    "post": "2026-12-27T19:58:00.000Z",
-   "checked": "2026-12-27T07:09:06.493Z",
+   "checked": "2026-12-27T07:45:30.695Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -20031,7 +23801,7 @@
    "results": [],
    "firstPost": "2026-12-27T19:58:00.000Z",
    "post": "2026-12-27T19:58:00.000Z",
-   "checked": "2026-12-27T07:09:07.578Z",
+   "checked": "2026-12-27T07:45:31.814Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -20451,7 +24221,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:00:00.000Z",
    "post": "2026-12-27T20:00:00.000Z",
-   "checked": "2026-12-27T07:09:08.236Z",
+   "checked": "2026-12-27T07:45:32.413Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-1",
    "surface": "turf",
    "reason": "",
@@ -20836,7 +24606,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:03:00.000Z",
    "post": "2026-12-27T20:03:00.000Z",
-   "checked": "2026-12-27T07:09:04.913Z",
+   "checked": "2026-12-27T07:45:28.996Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -21221,7 +24991,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:04:00.000Z",
    "post": "2026-12-27T20:04:00.000Z",
-   "checked": "2026-12-27T07:09:05.954Z",
+   "checked": "2026-12-27T07:45:30.126Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -21683,12 +25453,459 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.857Z",
+     "post": "2026-12-27T20:09:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.857Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "3",
+      "5",
+      "6"
+     ],
+     "names": [
+      "Creditworthy",
+      "Repentless",
+      "Porosity"
+     ],
+     "field": [
+      [
+       "1",
+       "Marshal",
+       "12/1"
+      ],
+      [
+       "2",
+       "Chasing Liberty",
+       "8/1"
+      ],
+      [
+       "3",
+       "Creditworthy",
+       "3/1"
+      ],
+      [
+       "4",
+       "Bite and Strike",
+       "8/1"
+      ],
+      [
+       "5",
+       "Repentless",
+       "7/2"
+      ],
+      [
+       "6",
+       "Porosity",
+       "9/2"
+      ],
+      [
+       "7",
+       "Mission Improbable",
+       "5/1"
+      ],
+      [
+       "8",
+       "General Banker",
+       "30/1"
+      ],
+      [
+       "9",
+       "Witty",
+       "6/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "3",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.193055,
+       0.3703974,
+       0.5303669
+      ],
+      [
+       0.1716045,
+       0.3347487,
+       0.4875489
+      ],
+      [
+       0.1404037,
+       0.2800373,
+       0.4179431
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "3",
+       "5",
+       "6"
+      ],
+      "C": [
+       "2",
+       "1",
+       "9"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 9,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         89,
+         89,
+         70
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          99,
+          35,
+          69
+         ]
+        ],
+        "market": 0.059402,
+        "typical": 89,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.588694,
+         "trainer": 1.243719,
+         "range": 19
+        },
+        "quality": "form",
+        "formShare": 0.123569,
+        "proxy": 0.073058,
+        "breakEven": 0.076923,
+        "index": 0.949748,
+        "score": 0.663218
+       },
+       {
+        "id": "2",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         83,
+         90,
+         96
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          212,
+          20,
+          46
+         ]
+        ],
+        "market": 0.085802,
+        "typical": 90,
+        "signals": {
+         "speed": 0.166667,
+         "jockey": 1.402975,
+         "trainer": 0,
+         "range": 13
+        },
+        "quality": "form",
+        "formShare": 0.145989,
+        "proxy": 0.101669,
+        "breakEven": 0.111111,
+        "index": 0.915018,
+        "score": 0.672722
+       },
+       {
+        "id": "3",
+        "odds": 3,
+        "band": "under 5",
+        "speed": [
+         94,
+         88,
+         92
+        ],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          899,
+          23,
+          59
+         ]
+        ],
+        "market": 0.193055,
+        "typical": 92,
+        "signals": {
+         "speed": 0.5,
+         "jockey": -0.149608,
+         "trainer": 0.44995,
+         "range": 6
+        },
+        "quality": "form",
+        "formShare": 0.167442,
+        "proxy": 0.194376,
+        "breakEven": 0.25,
+        "index": 0.777504,
+        "score": 0.640345
+       },
+       {
+        "id": "4",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         78,
+         83,
+         88
+        ],
+        "staff": [
+         [
+          795,
+          9,
+          33
+         ],
+         [
+          925,
+          22,
+          56
+         ]
+        ],
+        "market": 0.085802,
+        "typical": 83,
+        "signals": {
+         "speed": -1,
+         "jockey": -0.444134,
+         "trainer": 0.300813,
+         "range": 10
+        },
+        "quality": "form",
+        "formShare": 0.046835,
+        "proxy": 0.068293,
+        "breakEven": 0.111111,
+        "index": 0.614635,
+        "score": 0.45188
+       },
+       {
+        "id": "5",
+        "odds": 3.5,
+        "band": "under 5",
+        "speed": [
+         95,
+         92,
+         82
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          384,
+          13,
+          40
+         ]
+        ],
+        "market": 0.171604,
+        "typical": 92,
+        "signals": {
+         "speed": 0.5,
+         "jockey": 1.071661,
+         "trainer": -0.92562,
+         "range": 13
+        },
+        "quality": "form",
+        "formShare": 0.139126,
+        "proxy": 0.166967,
+        "breakEven": 0.222222,
+        "index": 0.75135,
+        "score": 0.608685
+       },
+       {
+        "id": "6",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         96,
+         92,
+         87
+        ],
+        "staff": [
+         [
+          888,
+          15,
+          41
+         ],
+         [
+          925,
+          22,
+          56
+         ]
+        ],
+        "market": 0.140404,
+        "typical": 92,
+        "signals": {
+         "speed": 0.5,
+         "jockey": 0.449393,
+         "trainer": 0.300813,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.176618,
+        "proxy": 0.156462,
+        "breakEven": 0.181818,
+        "index": 0.860541,
+        "score": 0.67783
+       },
+       {
+        "id": "7",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         88,
+         89,
+         86
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          208,
+          16,
+          46
+         ]
+        ],
+        "market": 0.128703,
+        "typical": 88,
+        "signals": {
+         "speed": -0.166667,
+         "jockey": 0,
+         "trainer": -0.450216,
+         "range": 3
+        },
+        "quality": "form",
+        "formShare": 0.086751,
+        "proxy": 0.114388,
+        "breakEven": 0.166667,
+        "index": 0.686325,
+        "score": 0.534059
+       },
+       {
+        "id": "8",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         70,
+         89,
+         80
+        ],
+        "staff": [
+         [
+          462,
+          9,
+          38
+         ],
+         [
+          184,
+          9,
+          27
+         ]
+        ],
+        "market": 0.02491,
+        "typical": 80,
+        "signals": {
+         "speed": -1.5,
+         "jockey": -0.411032,
+         "trainer": -1.187793,
+         "range": 19
+        },
+        "quality": "form",
+        "formShare": 0.025042,
+        "proxy": 0.021965,
+        "breakEven": 0.032258,
+        "index": 0.680927,
+        "score": 0.421027
+       },
+       {
+        "id": "9",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         91,
+         78,
+         89
+        ],
+        "staff": [
+         [
+          317,
+          11,
+          32
+         ],
+         [
+          80,
+          18,
+          44
+         ]
+        ],
+        "market": 0.110317,
+        "typical": 89,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.126699,
+         "trainer": -0.148148,
+         "range": 13
+        },
+        "quality": "form",
+        "formShare": 0.088628,
+        "proxy": 0.102824,
+        "breakEven": 0.142857,
+        "index": 0.719765,
+        "score": 0.548121
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "9",
+       "2",
+       "4"
+      ],
+      "tie": [
+       "9",
+       "2",
+       "4"
+      ],
+      "reverse": [
+       "9",
+       "4",
+       "2"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T20:09:00.000Z",
    "post": "2026-12-27T20:09:00.000Z",
-   "checked": "2026-12-27T07:09:03.812Z",
+   "checked": "2026-12-27T07:45:27.857Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-8",
    "surface": "synthetic",
    "reason": "",
@@ -22114,7 +26331,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:15:00.000Z",
    "post": "2026-12-27T20:15:00.000Z",
-   "checked": "2026-12-27T07:09:07.030Z",
+   "checked": "2026-12-27T07:45:31.259Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -22581,7 +26798,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:17:00.000Z",
    "post": "2026-12-27T20:17:00.000Z",
-   "checked": "2026-12-27T07:09:04.369Z",
+   "checked": "2026-12-27T07:45:28.429Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -23041,12 +27258,457 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:29.560Z",
+     "post": "2026-12-27T20:20:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:29.560Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "7",
+      "2",
+      "1"
+     ],
+     "names": [
+      "Inflect",
+      "Elegante Miz",
+      "Lucky Bernadine"
+     ],
+     "field": [
+      [
+       "1",
+       "Lucky Bernadine",
+       "5/1"
+      ],
+      [
+       "2",
+       "Elegante Miz",
+       "9/2"
+      ],
+      [
+       "3",
+       "Silver Road",
+       "10/1"
+      ],
+      [
+       "4",
+       "Sea Isle City",
+       "20/1"
+      ],
+      [
+       "5",
+       "Attachment",
+       "6/1"
+      ],
+      [
+       "6",
+       "Golden Palm",
+       "10/1"
+      ],
+      [
+       "7",
+       "Inflect",
+       "8/5"
+      ],
+      [
+       "8",
+       "Notgonnacatchher",
+       "15/1"
+      ],
+      [
+       "9",
+       "Hammy",
+       "8/1"
+      ]
+     ],
+     "surface": "turf",
+     "wps": "7",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.3007144,
+       0.5351225,
+       0.7105248
+      ],
+      [
+       0.1421559,
+       0.2905413,
+       0.4395729
+      ],
+      [
+       0.1303096,
+       0.2683987,
+       0.4101822
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "7",
+       "2",
+       "1"
+      ],
+      "C": [
+       "5",
+       "3",
+       "4"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 9,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         70,
+         66,
+         51
+        ],
+        "staff": [
+         [
+          1336,
+          15,
+          45
+         ],
+         [
+          1076,
+          25,
+          57
+         ]
+        ],
+        "market": 0.13031,
+        "typical": 66,
+        "signals": {
+         "speed": 0.166667,
+         "jockey": -0.15506,
+         "trainer": 1.06746,
+         "range": 19
+        },
+        "quality": "form",
+        "formShare": 0.09868,
+        "proxy": 0.119764,
+        "breakEven": 0.166667,
+        "index": 0.718585,
+        "score": 0.559161
+       },
+       {
+        "id": "2",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         68,
+         76,
+         65
+        ],
+        "staff": [
+         [
+          755,
+          14,
+          41
+         ],
+         [
+          157,
+          16,
+          47
+         ]
+        ],
+        "market": 0.142156,
+        "typical": 68,
+        "signals": {
+         "speed": 0.5,
+         "jockey": -0.294347,
+         "trainer": -0.203632,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.111064,
+        "proxy": 0.133125,
+        "breakEven": 0.181818,
+        "index": 0.732189,
+        "score": 0.57673
+       },
+       {
+        "id": "3",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         66,
+         61
+        ],
+        "staff": [
+         [
+          1286,
+          17,
+          43
+         ],
+         [
+          1076,
+          25,
+          57
+         ]
+        ],
+        "market": 0.071078,
+        "typical": 63.5,
+        "signals": {
+         "speed": -0.25,
+         "jockey": 0.154642,
+         "trainer": 1.06746,
+         "range": 5
+        },
+        "quality": "form",
+        "formShare": 0.081859,
+        "proxy": 0.071635,
+        "breakEven": 0.090909,
+        "index": 0.78798,
+        "score": 0.563275
+       },
+       {
+        "id": "4",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         35,
+         65,
+         65
+        ],
+        "staff": [
+         [
+          737,
+          16,
+          41
+         ],
+         [
+          870,
+          18,
+          44
+         ]
+        ],
+        "market": 0.037231,
+        "typical": 65,
+        "signals": {
+         "speed": 0,
+         "jockey": 0,
+         "trainer": 0,
+         "range": 30
+        },
+        "quality": "form",
+        "formShare": 0.064177,
+        "proxy": 0.040768,
+        "breakEven": 0.047619,
+        "index": 0.856129,
+        "score": 0.559022
+       },
+       {
+        "id": "5",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         57,
+         83,
+         69
+        ],
+        "staff": [
+         [
+          852,
+          16,
+          44
+         ],
+         [
+          429,
+          16,
+          44
+         ]
+        ],
+        "market": 0.111694,
+        "typical": 69,
+        "signals": {
+         "speed": 0.666667,
+         "jockey": 0,
+         "trainer": -0.270321,
+         "range": 26
+        },
+        "quality": "form",
+        "formShare": 0.128285,
+        "proxy": 0.11713,
+        "breakEven": 0.142857,
+        "index": 0.819909,
+        "score": 0.624384
+       },
+       {
+        "id": "6",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         69,
+         57,
+         50
+        ],
+        "staff": [
+         [
+          700,
+          19,
+          50
+         ],
+         [
+          682,
+          16,
+          43
+         ]
+        ],
+        "market": 0.071078,
+        "typical": 57,
+        "signals": {
+         "speed": -1.333333,
+         "jockey": 0.4375,
+         "trainer": -0.290708,
+         "range": 19
+        },
+        "quality": "form",
+        "formShare": 0.030645,
+        "proxy": 0.050789,
+        "breakEven": 0.090909,
+        "index": 0.558684,
+        "score": 0.399366
+       },
+       {
+        "id": "7",
+        "odds": 1.6,
+        "band": "under 5",
+        "speed": [
+         84,
+         69
+        ],
+        "staff": [
+         [
+          1330,
+          25,
+          57
+         ],
+         [
+          899,
+          23,
+          59
+         ]
+        ],
+        "market": 0.300714,
+        "typical": 76.5,
+        "signals": {
+         "speed": 1.916667,
+         "jockey": 1.395105,
+         "trainer": 0.749917,
+         "range": 15
+        },
+        "quality": "form",
+        "formShare": 0.431628,
+        "proxy": 0.372724,
+        "breakEven": 0.384615,
+        "index": 0.969082,
+        "score": 0.847743
+       },
+       {
+        "id": "8",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         52,
+         64,
+         23
+        ],
+        "staff": [
+         [
+          442,
+          11,
+          36
+         ],
+         [
+          269,
+          22,
+          51
+         ]
+        ],
+        "market": 0.048866,
+        "typical": 52,
+        "signals": {
+         "speed": -2,
+         "jockey": -0.679582,
+         "trainer": 0.485998,
+         "range": 41
+        },
+        "quality": "form",
+        "formShare": 0.017292,
+        "proxy": 0.031505,
+        "breakEven": 0.0625,
+        "index": 0.504076,
+        "score": 0.341916
+       },
+       {
+        "id": "9",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         61,
+         66,
+         55
+        ],
+        "staff": [
+         [
+          846,
+          11,
+          38
+         ],
+         [
+          319,
+          15,
+          43
+         ]
+        ],
+        "market": 0.086873,
+        "typical": 61,
+        "signals": {
+         "speed": -0.666667,
+         "jockey": -0.745243,
+         "trainer": -0.380668,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.036369,
+        "proxy": 0.06256,
+        "breakEven": 0.111111,
+        "index": 0.563041,
+        "score": 0.413948
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "5",
+       "9",
+       "3"
+      ],
+      "tie": [
+       "5",
+       "9",
+       "3"
+      ],
+      "reverse": [
+       "5",
+       "9",
+       "6"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T20:20:00.000Z",
    "post": "2026-12-27T20:20:00.000Z",
-   "checked": "2026-12-27T07:09:05.455Z",
+   "checked": "2026-12-27T07:45:29.560Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-7",
    "surface": "turf",
    "reason": "",
@@ -23345,7 +28007,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:24:00.000Z",
    "post": "2026-12-27T20:24:00.000Z",
-   "checked": "2026-12-27T07:09:07.578Z",
+   "checked": "2026-12-27T07:45:31.814Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-4",
    "surface": "dirt",
    "reason": "",
@@ -23935,7 +28597,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:28:00.000Z",
    "post": "2026-12-27T20:28:00.000Z",
-   "checked": "2026-12-27T07:09:06.493Z",
+   "checked": "2026-12-27T07:45:30.695Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-5",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13, 14",
@@ -24361,7 +29023,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:31:00.000Z",
    "post": "2026-12-27T20:31:00.000Z",
-   "checked": "2026-12-27T07:09:04.913Z",
+   "checked": "2026-12-27T07:45:28.997Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -24660,7 +29322,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:32:00.000Z",
    "post": "2026-12-27T20:32:00.000Z",
-   "checked": "2026-12-27T07:09:08.237Z",
+   "checked": "2026-12-27T07:45:32.414Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-2",
    "surface": "dirt",
    "reason": "",
@@ -25209,7 +29871,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:35:00.000Z",
    "post": "2026-12-27T20:35:00.000Z",
-   "checked": "2026-12-27T07:09:05.954Z",
+   "checked": "2026-12-27T07:45:30.126Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-7",
    "surface": "turf",
    "note": "Also eligible or main-track only · 12, 13",
@@ -25791,12 +30453,578 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.858Z",
+     "post": "2026-12-27T20:40:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.858Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "4",
+      "2",
+      "7"
+     ],
+     "names": [
+      "Miss Twitter",
+      "Grace and Grit",
+      "Ori"
+     ],
+     "field": [
+      [
+       "1",
+       "Verdant Tones",
+       "15/1"
+      ],
+      [
+       "2",
+       "Grace and Grit",
+       "9/2"
+      ],
+      [
+       "3",
+       "Determind Princess",
+       "12/1"
+      ],
+      [
+       "4",
+       "Miss Twitter",
+       "7/2"
+      ],
+      [
+       "5",
+       "So Darn Pretty (IRE)",
+       "15/1"
+      ],
+      [
+       "6",
+       "Great Mates (GB)",
+       "15/1"
+      ],
+      [
+       "7",
+       "Ori",
+       "5/1"
+      ],
+      [
+       "8",
+       "Ellesmere Island",
+       "6/1"
+      ],
+      [
+       "9",
+       "Interstatelovesong",
+       "8/1"
+      ],
+      [
+       "10",
+       "Street View",
+       "12/1"
+      ],
+      [
+       "11",
+       "Bobby M's Girl",
+       "12/1"
+      ],
+      [
+       "12",
+       "Gipoia (BRZ)",
+       "15/1"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "4",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.1702272,
+       0.3256546,
+       0.4656511
+      ],
+      [
+       0.1392768,
+       0.2724803,
+       0.3985241
+      ],
+      [
+       0.1276704,
+       0.2517472,
+       0.3712813
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "4",
+       "2",
+       "7"
+      ],
+      "C": [
+       "11",
+       "10",
+       "3"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 11,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         74,
+         67,
+         63
+        ],
+        "staff": [
+         [
+          423,
+          17,
+          48
+         ],
+         [
+          74,
+          8,
+          26
+         ]
+        ],
+        "market": 0.047876,
+        "typical": 67,
+        "signals": {
+         "speed": -0.5,
+         "jockey": 0.808795,
+         "trainer": -0.60249,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.040941,
+        "proxy": 0.043869,
+        "breakEven": 0.0625,
+        "index": 0.701897,
+        "score": 0.476099
+       },
+       {
+        "id": "2",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         85,
+         62,
+         64
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          307,
+          15,
+          46
+         ]
+        ],
+        "market": 0.139277,
+        "typical": 64,
+        "signals": {
+         "speed": -1,
+         "jockey": 1.224756,
+         "trainer": -0.188575,
+         "range": 23
+        },
+        "quality": "form",
+        "formShare": 0.041706,
+        "proxy": 0.097308,
+        "breakEven": 0.181818,
+        "index": 0.535193,
+        "score": 0.42156
+       },
+       {
+        "id": "3",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         70,
+         77,
+         68
+        ],
+        "staff": [
+         [
+          317,
+          11,
+          32
+         ],
+         [
+          80,
+          18,
+          44
+         ]
+        ],
+        "market": 0.058925,
+        "typical": 70,
+        "signals": {
+         "speed": 0,
+         "jockey": 0,
+         "trainer": 0.111111,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.064945,
+        "proxy": 0.06012,
+        "breakEven": 0.076923,
+        "index": 0.78156,
+        "score": 0.54577
+       },
+       {
+        "id": "4",
+        "odds": 3.5,
+        "band": "under 5",
+        "speed": [
+         80,
+         76,
+         70
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          899,
+          23,
+          59
+         ]
+        ],
+        "market": 0.170227,
+        "typical": 76,
+        "signals": {
+         "speed": 1,
+         "jockey": 1.558862,
+         "trainer": 0.974892,
+         "range": 10
+        },
+        "quality": "form",
+        "formShare": 0.196394,
+        "proxy": 0.194162,
+        "breakEven": 0.222222,
+        "index": 0.873728,
+        "score": 0.707826
+       },
+       {
+        "id": "5",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         60,
+         63,
+         81
+        ],
+        "staff": [
+         [
+          462,
+          9,
+          38
+         ],
+         [
+          463,
+          27,
+          59
+         ]
+        ],
+        "market": 0.047876,
+        "typical": 63,
+        "signals": {
+         "speed": -1.166667,
+         "jockey": -0.274021,
+         "trainer": 1.439165,
+         "range": 21
+        },
+        "quality": "form",
+        "formShare": 0.040368,
+        "proxy": 0.043653,
+        "breakEven": 0.0625,
+        "index": 0.698444,
+        "score": 0.473756
+       },
+       {
+        "id": "6",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [],
+        "staff": [
+         [
+          2,
+          0,
+          0
+         ],
+         [
+          115,
+          13,
+          44
+         ]
+        ],
+        "market": 0.047876,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.035948,
+         "trainer": -0.312016,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.047117,
+        "breakEven": 0.0625,
+        "index": 0.753867,
+        "score": 0.51135
+       },
+       {
+        "id": "7",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         59,
+         87,
+         80
+        ],
+        "staff": [
+         [
+          541,
+          11,
+          38
+         ],
+         [
+          1568,
+          16,
+          45
+         ]
+        ],
+        "market": 0.12767,
+        "typical": 80,
+        "signals": {
+         "speed": 1.666667,
+         "jockey": 0,
+         "trainer": -0.078337,
+         "range": 28
+        },
+        "quality": "form",
+        "formShare": 0.195517,
+        "proxy": 0.156686,
+        "breakEven": 0.166667,
+        "index": 0.940114,
+        "score": 0.731542
+       },
+       {
+        "id": "8",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         79,
+         64,
+         70
+        ],
+        "staff": [
+         [
+          877,
+          11,
+          38
+         ],
+         [
+          899,
+          23,
+          59
+         ]
+        ],
+        "market": 0.109432,
+        "typical": 70,
+        "signals": {
+         "speed": 0,
+         "jockey": 0,
+         "trainer": 0.974892,
+         "range": 15
+        },
+        "quality": "form",
+        "formShare": 0.076679,
+        "proxy": 0.100742,
+        "breakEven": 0.142857,
+        "index": 0.705194,
+        "score": 0.537025
+       },
+       {
+        "id": "9",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         75,
+         66,
+         71
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          248,
+          14,
+          47
+         ]
+        ],
+        "market": 0.085114,
+        "typical": 71,
+        "signals": {
+         "speed": 0.166667,
+         "jockey": 0.735867,
+         "trainer": -0.296935,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.070502,
+        "proxy": 0.081223,
+        "breakEven": 0.111111,
+        "index": 0.731004,
+        "score": 0.537435
+       },
+       {
+        "id": "10",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         70,
+         72,
+         71
+        ],
+        "staff": [
+         [
+          952,
+          12,
+          38
+         ],
+         [
+          70,
+          23,
+          56
+         ]
+        ],
+        "market": 0.058925,
+        "typical": 71,
+        "signals": {
+         "speed": 0.166667,
+         "jockey": 0.150824,
+         "trainer": 0.446078,
+         "range": 2
+        },
+        "quality": "form",
+        "formShare": 0.079558,
+        "proxy": 0.064546,
+        "breakEven": 0.076923,
+        "index": 0.839095,
+        "score": 0.585948
+       },
+       {
+        "id": "11",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         76,
+         66,
+         76
+        ],
+        "staff": [
+         [
+          795,
+          9,
+          33
+         ],
+         [
+          115,
+          13,
+          44
+         ]
+        ],
+        "market": 0.058925,
+        "typical": 76,
+        "signals": {
+         "speed": 1,
+         "jockey": -0.296089,
+         "trainer": -0.312016,
+         "range": 10
+        },
+        "quality": "form",
+        "formShare": 0.10332,
+        "proxy": 0.070728,
+        "breakEven": 0.076923,
+        "index": 0.919467,
+        "score": 0.642073
+       },
+       {
+        "id": "12",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         66,
+         68,
+         36
+        ],
+        "staff": [
+         [
+          200,
+          11,
+          37
+         ],
+         [
+          336,
+          17,
+          46
+         ]
+        ],
+        "market": 0.047876,
+        "typical": 66,
+        "signals": {
+         "speed": -0.666667,
+         "jockey": 0,
+         "trainer": 0.06422,
+         "range": 32
+        },
+        "quality": "form",
+        "formShare": 0.031109,
+        "proxy": 0.039848,
+        "breakEven": 0.0625,
+        "index": 0.637569,
+        "score": 0.432464
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "8",
+       "9",
+       "3"
+      ],
+      "tie": [
+       "8",
+       "9",
+       "11"
+      ],
+      "reverse": [
+       "8",
+       "9",
+       "11"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T20:40:00.000Z",
    "post": "2026-12-27T20:40:00.000Z",
-   "checked": "2026-12-27T07:09:03.813Z",
+   "checked": "2026-12-27T07:45:27.858Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-9",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14, 15, 16",
@@ -26264,7 +31492,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:45:00.000Z",
    "post": "2026-12-27T20:45:00.000Z",
-   "checked": "2026-12-27T07:09:07.030Z",
+   "checked": "2026-12-27T07:45:31.260Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-5",
    "surface": "turf",
    "reason": "",
@@ -26649,7 +31877,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:46:00.000Z",
    "post": "2026-12-27T20:46:00.000Z",
-   "checked": "2026-12-27T07:09:04.369Z",
+   "checked": "2026-12-27T07:45:28.430Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-9",
    "surface": "dirt",
    "reason": "",
@@ -27023,7 +32251,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:49:00.000Z",
    "post": "2026-12-27T20:49:00.000Z",
-   "checked": "2026-12-27T07:09:05.456Z",
+   "checked": "2026-12-27T07:45:29.561Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -27407,7 +32635,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:51:00.000Z",
    "post": "2026-12-27T20:51:00.000Z",
-   "checked": "2026-12-27T07:09:07.579Z",
+   "checked": "2026-12-27T07:45:31.814Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-5",
    "surface": "dirt",
    "reason": "",
@@ -27915,7 +33143,7 @@
    "results": [],
    "firstPost": "2026-12-27T20:58:00.000Z",
    "post": "2026-12-27T20:58:00.000Z",
-   "checked": "2026-12-27T07:09:06.494Z",
+   "checked": "2026-12-27T07:45:30.697Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -28300,7 +33528,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:02:00.000Z",
    "post": "2026-12-27T21:02:00.000Z",
-   "checked": "2026-12-27T07:09:08.237Z",
+   "checked": "2026-12-27T07:45:32.415Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-3",
    "surface": "dirt",
    "reason": "",
@@ -28726,7 +33954,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:05:00.000Z",
    "post": "2026-12-27T21:05:00.000Z",
-   "checked": "2026-12-27T07:09:05.955Z",
+   "checked": "2026-12-27T07:45:30.127Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -29309,12 +34537,580 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:27.859Z",
+     "post": "2026-12-27T21:10:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:27.859Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "10",
+      "4",
+      "12"
+     ],
+     "names": [
+      "Engraved",
+      "Violent Act",
+      "Notion in Motion"
+     ],
+     "field": [
+      [
+       "1",
+       "Baracudabobbi",
+       "20/1"
+      ],
+      [
+       "2",
+       "Thundertaker",
+       "15/1"
+      ],
+      [
+       "3",
+       "Bourbon Hangover",
+       "8/1"
+      ],
+      [
+       "4",
+       "Violent Act",
+       "7/2"
+      ],
+      [
+       "5",
+       "Klimt Master",
+       "30/1"
+      ],
+      [
+       "6",
+       "Oligarch",
+       "12/1"
+      ],
+      [
+       "7",
+       "Strobe Light",
+       "30/1"
+      ],
+      [
+       "8",
+       "Thespian",
+       "30/1"
+      ],
+      [
+       "9",
+       "Crowned Moment (GB)",
+       "30/1"
+      ],
+      [
+       "10",
+       "Engraved",
+       "8/5"
+      ],
+      [
+       "11",
+       "Nickerson",
+       "15/1"
+      ],
+      [
+       "12",
+       "Notion in Motion",
+       "9/2"
+      ]
+     ],
+     "surface": "synthetic",
+     "wps": "10",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.3008707,
+       0.5356996,
+       0.7102639
+      ],
+      [
+       0.1738364,
+       0.3477483,
+       0.5115072
+      ],
+      [
+       0.1422298,
+       0.2908649,
+       0.4402396
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "10",
+       "4",
+       "12"
+      ],
+      "C": [
+       "2",
+       "7",
+       "3"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 12,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         51,
+         34,
+         39
+        ],
+        "staff": [
+         [
+          541,
+          11,
+          38
+         ],
+         [
+          26,
+          8,
+          19
+         ]
+        ],
+        "market": 0.037251,
+        "typical": 39,
+        "signals": {
+         "speed": -1.059914,
+         "jockey": 0.140666,
+         "trainer": -0.085979,
+         "range": 17
+        },
+        "quality": "form",
+        "formShare": 0.02609,
+        "proxy": 0.030031,
+        "breakEven": 0.047619,
+        "index": 0.630649,
+        "score": 0.411791
+       },
+       {
+        "id": "2",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         30,
+         55,
+         55
+        ],
+        "staff": [
+         [
+          564,
+          17,
+          48
+         ],
+         [
+          212,
+          20,
+          46
+         ]
+        ],
+        "market": 0.048891,
+        "typical": 55,
+        "signals": {
+         "speed": 0.481779,
+         "jockey": 0.990964,
+         "trainer": 1.075855,
+         "range": 25
+        },
+        "quality": "form",
+        "formShare": 0.102142,
+        "proxy": 0.059213,
+        "breakEven": 0.0625,
+        "index": 0.947415,
+        "score": 0.642634
+       },
+       {
+        "id": "3",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         53,
+         63,
+         44
+        ],
+        "staff": [
+         [
+          347,
+          6,
+          25
+         ],
+         [
+          44,
+          2,
+          14
+         ]
+        ],
+        "market": 0.086918,
+        "typical": 53,
+        "signals": {
+         "speed": 0.289067,
+         "jockey": -0.517524,
+         "trainer": -0.43287,
+         "range": 19
+        },
+        "quality": "form",
+        "formShare": 0.061476,
+        "proxy": 0.075885,
+        "breakEven": 0.111111,
+        "index": 0.682965,
+        "score": 0.502117
+       },
+       {
+        "id": "4",
+        "odds": 3.5,
+        "band": "under 5",
+        "speed": [
+         45,
+         61
+        ],
+        "staff": [
+         [
+          1128,
+          19,
+          49
+         ],
+         [
+          84,
+          24,
+          44
+         ]
+        ],
+        "market": 0.173836,
+        "typical": 53,
+        "signals": {
+         "speed": 0.289067,
+         "jockey": 1.37785,
+         "trainer": 1.027174,
+         "range": 16
+        },
+        "quality": "form",
+        "formShare": 0.109818,
+        "proxy": 0.155277,
+        "breakEven": 0.222222,
+        "index": 0.698745,
+        "score": 0.566068
+       },
+       {
+        "id": "5",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         51,
+         43,
+         12
+        ],
+        "staff": [
+         [
+          78,
+          1,
+          8
+         ],
+         [
+          51,
+          6,
+          20
+         ]
+        ],
+        "market": 0.025234,
+        "typical": 43,
+        "signals": {
+         "speed": -0.674491,
+         "jockey": -0.657303,
+         "trainer": -0.253311,
+         "range": 39
+        },
+        "quality": "form",
+        "formShare": 0.027429,
+        "proxy": 0.022909,
+        "breakEven": 0.032258,
+        "index": 0.710193,
+        "score": 0.439123
+       },
+       {
+        "id": "6",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         47,
+         37,
+         62
+        ],
+        "staff": [
+         [
+          411,
+          9,
+          34
+         ],
+         [
+          47,
+          4,
+          15
+         ]
+        ],
+        "market": 0.060174,
+        "typical": 47,
+        "signals": {
+         "speed": -0.289067,
+         "jockey": -0.134051,
+         "trainer": -0.346372,
+         "range": 25
+        },
+        "quality": "form",
+        "formShare": 0.044157,
+        "proxy": 0.051485,
+        "breakEven": 0.076923,
+        "index": 0.669301,
+        "score": 0.467379
+       },
+       {
+        "id": "7",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         53,
+         49,
+         59
+        ],
+        "staff": [
+         [
+          462,
+          9,
+          38
+         ],
+         [
+          184,
+          9,
+          27
+         ]
+        ],
+        "market": 0.025234,
+        "typical": 53,
+        "signals": {
+         "speed": 0.289067,
+         "jockey": -0.137011,
+         "trainer": -0.161972,
+         "range": 10
+        },
+        "quality": "form",
+        "formShare": 0.071687,
+        "proxy": 0.032066,
+        "breakEven": 0.032258,
+        "index": 0.994044,
+        "score": 0.614632
+       },
+       {
+        "id": "8",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         3,
+         36,
+         0
+        ],
+        "staff": [
+         [
+          134,
+          3,
+          10
+         ],
+         [
+          9,
+          0,
+          11
+         ]
+        ],
+        "market": 0.025234,
+        "typical": 3,
+        "signals": {
+         "speed": -2,
+         "jockey": -0.668091,
+         "trainer": -0.144495,
+         "range": 36
+        },
+        "quality": "form",
+        "formShare": 0.009508,
+        "proxy": 0.015812,
+        "breakEven": 0.032258,
+        "index": 0.490161,
+        "score": 0.303074
+       },
+       {
+        "id": "9",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         27,
+         53
+        ],
+        "staff": [
+         [
+          139,
+          9,
+          32
+         ],
+         [
+          526,
+          12,
+          41
+         ]
+        ],
+        "market": 0.025234,
+        "typical": 40,
+        "signals": {
+         "speed": -0.963558,
+         "jockey": -0.096932,
+         "trainer": 0.210064,
+         "range": 26
+        },
+        "quality": "form",
+        "formShare": 0.028055,
+        "proxy": 0.023091,
+        "breakEven": 0.032258,
+        "index": 0.715823,
+        "score": 0.442604
+       },
+       {
+        "id": "10",
+        "odds": 1.6,
+        "band": "under 5",
+        "speed": [
+         65,
+         67,
+         56
+        ],
+        "staff": [
+         [
+          1446,
+          21,
+          56
+         ],
+         [
+          925,
+          22,
+          56
+         ]
+        ],
+        "market": 0.300871,
+        "typical": 65,
+        "signals": {
+         "speed": 1.445337,
+         "jockey": 1.714748,
+         "trainer": 1.729675,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.323819,
+        "proxy": 0.340231,
+        "breakEven": 0.384615,
+        "index": 0.884599,
+        "score": 0.773839
+       },
+       {
+        "id": "11",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         41,
+         50,
+         43
+        ],
+        "staff": [
+         [
+          219,
+          14,
+          47
+         ],
+         [
+          252,
+          15,
+          40
+         ]
+        ],
+        "market": 0.048891,
+        "typical": 43,
+        "signals": {
+         "speed": -0.674491,
+         "jockey": 0.45768,
+         "trainer": 0.536932,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.042838,
+        "proxy": 0.043686,
+        "breakEven": 0.0625,
+        "index": 0.698971,
+        "score": 0.474113
+       },
+       {
+        "id": "12",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         62,
+         51,
+         61
+        ],
+        "staff": [
+         [
+          755,
+          16,
+          50
+         ],
+         [
+          115,
+          13,
+          44
+         ]
+        ],
+        "market": 0.14223,
+        "typical": 61,
+        "signals": {
+         "speed": 1.059914,
+         "jockey": 0.883041,
+         "trainer": 0.222868,
+         "range": 11
+        },
+        "quality": "form",
+        "formShare": 0.152981,
+        "proxy": 0.150315,
+        "breakEven": 0.181818,
+        "index": 0.826732,
+        "score": 0.6512
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "3",
+       "6",
+       "2"
+      ],
+      "tie": [
+       "3",
+       "6",
+       "2"
+      ],
+      "reverse": [
+       "3",
+       "6",
+       "11"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T21:10:00.000Z",
    "post": "2026-12-27T21:10:00.000Z",
-   "checked": "2026-12-27T07:09:03.814Z",
+   "checked": "2026-12-27T07:45:27.859Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2026-12-27/#race-10",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13",
@@ -29823,7 +35619,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:15:00.000Z",
    "post": "2026-12-27T21:15:00.000Z",
-   "checked": "2026-12-27T07:09:04.370Z",
+   "checked": "2026-12-27T07:45:28.430Z",
    "url": "https://turfarchive.com/tracks/laurel-park/2026-12-27/#race-10",
    "surface": "dirt",
    "reason": "",
@@ -30208,7 +36004,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:15:00.000Z",
    "post": "2026-12-27T21:15:00.000Z",
-   "checked": "2026-12-27T07:09:07.031Z",
+   "checked": "2026-12-27T07:45:31.261Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-6",
    "surface": "dirt",
    "reason": "",
@@ -30667,7 +36463,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:18:00.000Z",
    "post": "2026-12-27T21:18:00.000Z",
-   "checked": "2026-12-27T07:09:05.456Z",
+   "checked": "2026-12-27T07:45:29.561Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-9",
    "surface": "dirt",
    "reason": "",
@@ -31047,7 +36843,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:18:00.000Z",
    "post": "2026-12-27T21:18:00.000Z",
-   "checked": "2026-12-27T07:09:07.579Z",
+   "checked": "2026-12-27T07:45:31.815Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-6",
    "surface": "turf",
    "reason": "",
@@ -31621,12 +37417,582 @@
       ],
       "topTie": false
      }
+    },
+    {
+     "at": "2026-12-27T07:45:30.698Z",
+     "post": "2026-12-27T21:28:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-27T07:45:30.698Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "2",
+      "12",
+      "5"
+     ],
+     "names": [
+      "Clampett",
+      "Shadow Coast",
+      "Shipsational"
+     ],
+     "field": [
+      [
+       "1",
+       "Vale",
+       "20/1"
+      ],
+      [
+       "2",
+       "Clampett",
+       "5/2"
+      ],
+      [
+       "3",
+       "Lucky Shot",
+       "12/1"
+      ],
+      [
+       "4",
+       "Last Man Standing",
+       "20/1"
+      ],
+      [
+       "5",
+       "Shipsational",
+       "4/1"
+      ],
+      [
+       "6",
+       "Gold Luck",
+       "6/1"
+      ],
+      [
+       "7",
+       "Commander Storm",
+       "30/1"
+      ],
+      [
+       "8",
+       "Konteekee",
+       "20/1"
+      ],
+      [
+       "9",
+       "Aaron",
+       "15/1"
+      ],
+      [
+       "10",
+       "Own the Field",
+       "20/1"
+      ],
+      [
+       "11",
+       "Sir Sterling",
+       "10/1"
+      ],
+      [
+       "12",
+       "Shadow Coast",
+       "3/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": "2",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.2145585,
+       0.4044494,
+       0.5676553
+      ],
+      [
+       0.1877387,
+       0.3617855,
+       0.5186796
+      ],
+      [
+       0.150191,
+       0.2975982,
+       0.4397078
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "2",
+       "12",
+       "5"
+      ],
+      "C": [
+       "10",
+       "3",
+       "11"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 12,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         24,
+         72,
+         62
+        ],
+        "staff": [
+         [
+          830,
+          19,
+          48
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ],
+        "market": 0.03576,
+        "typical": 62,
+        "signals": {
+         "speed": -0.429221,
+         "jockey": 0.594982,
+         "trainer": -0.021452,
+         "range": 48
+        },
+        "quality": "form",
+        "formShare": 0.046109,
+        "proxy": 0.037535,
+        "breakEven": 0.047619,
+        "index": 0.788238,
+        "score": 0.514691
+       },
+       {
+        "id": "2",
+        "odds": 2.5,
+        "band": "under 5",
+        "speed": [
+         61,
+         51,
+         73
+        ],
+        "staff": [
+         [
+          744,
+          14,
+          44
+         ],
+         [
+          79,
+          19,
+          47
+         ]
+        ],
+        "market": 0.214559,
+        "typical": 61,
+        "signals": {
+         "speed": -0.551856,
+         "jockey": -0.146919,
+         "trainer": 0.441341,
+         "range": 22
+        },
+        "quality": "form",
+        "formShare": 0.042666,
+        "proxy": 0.137555,
+        "breakEven": 0.285714,
+        "index": 0.481442,
+        "score": 0.403994
+       },
+       {
+        "id": "3",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         66,
+         72,
+         69
+        ],
+        "staff": [
+         [
+          111,
+          13,
+          31
+         ],
+         [
+          61,
+          18,
+          44
+         ]
+        ],
+        "market": 0.057766,
+        "typical": 69,
+        "signals": {
+         "speed": 0.429221,
+         "jockey": -0.175355,
+         "trainer": 0.315735,
+         "range": 6
+        },
+        "quality": "form",
+        "formShare": 0.088588,
+        "proxy": 0.06727,
+        "breakEven": 0.076923,
+        "index": 0.874506,
+        "score": 0.610676
+       },
+       {
+        "id": "4",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         62,
+         63,
+         68
+        ],
+        "staff": [
+         [
+          777,
+          20,
+          53
+         ],
+         [
+          29,
+          14,
+          41
+         ]
+        ],
+        "market": 0.03576,
+        "typical": 63,
+        "signals": {
+         "speed": -0.306587,
+         "jockey": 0.738312,
+         "trainer": 0.037468,
+         "range": 6
+        },
+        "quality": "form",
+        "formShare": 0.055478,
+        "proxy": 0.040046,
+        "breakEven": 0.047619,
+        "index": 0.840961,
+        "score": 0.549117
+       },
+       {
+        "id": "5",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [
+         82,
+         79,
+         68
+        ],
+        "staff": [
+         [
+          598,
+          16,
+          42
+         ],
+         [
+          385,
+          12,
+          39
+         ]
+        ],
+        "market": 0.150191,
+        "typical": 79,
+        "signals": {
+         "speed": 1.655568,
+         "jockey": 0.142789,
+         "trainer": -0.132302,
+         "range": 14
+        },
+        "quality": "form",
+        "formShare": 0.200677,
+        "proxy": 0.181632,
+        "breakEven": 0.2,
+        "index": 0.908162,
+        "score": 0.724949
+       },
+       {
+        "id": "6",
+        "odds": 6,
+        "band": "6–<10",
+        "speed": [
+         66,
+         69,
+         66
+        ],
+        "staff": [
+         [
+          760,
+          16,
+          44
+         ],
+         [
+          652,
+          14,
+          42
+         ]
+        ],
+        "market": 0.107279,
+        "typical": 66,
+        "signals": {
+         "speed": 0.061317,
+         "jockey": 0.147287,
+         "trainer": 0.144504,
+         "range": 3
+        },
+        "quality": "form",
+        "formShare": 0.069963,
+        "proxy": 0.097924,
+        "breakEven": 0.142857,
+        "index": 0.685467,
+        "score": 0.522003
+       },
+       {
+        "id": "7",
+        "odds": 30,
+        "band": "30–<50",
+        "speed": [
+         50,
+         44,
+         66
+        ],
+        "staff": [
+         [
+          165,
+          4,
+          28
+         ],
+         [
+          544,
+          12,
+          40
+         ]
+        ],
+        "market": 0.024224,
+        "typical": 50,
+        "signals": {
+         "speed": -1.900838,
+         "jockey": -1.141509,
+         "trainer": -0.140787,
+         "range": 22
+        },
+        "quality": "form",
+        "formShare": 0.012026,
+        "proxy": 0.017579,
+        "breakEven": 0.032258,
+        "index": 0.54495,
+        "score": 0.336951
+       },
+       {
+        "id": "8",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         60,
+         66,
+         65
+        ],
+        "staff": [
+         [
+          423,
+          11,
+          39
+         ],
+         [
+          247,
+          16,
+          51
+         ]
+        ],
+        "market": 0.03576,
+        "typical": 65,
+        "signals": {
+         "speed": -0.061317,
+         "jockey": -0.539197,
+         "trainer": 0.355908,
+         "range": 6
+        },
+        "quality": "form",
+        "formShare": 0.054914,
+        "proxy": 0.039903,
+        "breakEven": 0.047619,
+        "index": 0.837962,
+        "score": 0.547159
+       },
+       {
+        "id": "9",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         55,
+         58,
+         77
+        ],
+        "staff": [
+         [
+          328,
+          12,
+          42
+         ],
+         [
+          13,
+          8,
+          23
+         ]
+        ],
+        "market": 0.046935,
+        "typical": 58,
+        "signals": {
+         "speed": -0.91976,
+         "jockey": -0.383178,
+         "trainer": -0.09587,
+         "range": 22
+        },
+        "quality": "form",
+        "formShare": 0.031613,
+        "proxy": 0.040222,
+        "breakEven": 0.0625,
+        "index": 0.643545,
+        "score": 0.436518
+       },
+       {
+        "id": "10",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         57,
+         79,
+         72
+        ],
+        "staff": [
+         [
+          409,
+          19,
+          48
+         ],
+         [
+          151,
+          11,
+          36
+         ]
+        ],
+        "market": 0.03576,
+        "typical": 72,
+        "signals": {
+         "speed": 0.797125,
+         "jockey": 0.535691,
+         "trainer": -0.200531,
+         "range": 22
+        },
+        "quality": "form",
+        "formShare": 0.110886,
+        "proxy": 0.05103,
+        "breakEven": 0.047619,
+        "index": 1.07162,
+        "score": 0.699729
+       },
+       {
+        "id": "11",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         64,
+         73,
+         72
+        ],
+        "staff": [
+         [
+          480,
+          10,
+          34
+         ],
+         [
+          129,
+          11,
+          44
+         ]
+        ],
+        "market": 0.068269,
+        "typical": 72,
+        "signals": {
+         "speed": 0.797125,
+         "jockey": -0.689655,
+         "trainer": -0.187773,
+         "range": 9
+        },
+        "quality": "form",
+        "formShare": 0.091567,
+        "proxy": 0.077008,
+        "breakEven": 0.090909,
+        "index": 0.847088,
+        "score": 0.605527
+       },
+       {
+        "id": "12",
+        "odds": 3,
+        "band": "under 5",
+        "speed": [
+         89,
+         75,
+         71
+        ],
+        "staff": [
+         [
+          879,
+          22,
+          53
+         ],
+         [
+          2286,
+          18,
+          48
+         ]
+        ],
+        "market": 0.187739,
+        "typical": 75,
+        "signals": {
+         "speed": 1.165029,
+         "jockey": 1.047497,
+         "trainer": 0.798407,
+         "range": 18
+        },
+        "quality": "form",
+        "formShare": 0.195513,
+        "proxy": 0.212297,
+        "breakEven": 0.25,
+        "index": 0.849189,
+        "score": 0.699384
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "6",
+       "11",
+       "3"
+      ],
+      "tie": [
+       "6",
+       "11",
+       "3"
+      ],
+      "reverse": [
+       "6",
+       "11",
+       "3"
+      ],
+      "topTie": false
+     }
     }
    ],
    "results": [],
    "firstPost": "2026-12-27T21:28:00.000Z",
    "post": "2026-12-27T21:28:00.000Z",
-   "checked": "2026-12-27T07:09:06.495Z",
+   "checked": "2026-12-27T07:45:30.698Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-7",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13",
@@ -32011,7 +38377,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:32:00.000Z",
    "post": "2026-12-27T21:32:00.000Z",
-   "checked": "2026-12-27T07:09:08.237Z",
+   "checked": "2026-12-27T07:45:32.415Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-4",
    "surface": "turf",
    "reason": "",
@@ -32601,7 +38967,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:40:00.000Z",
    "post": "2026-12-27T21:40:00.000Z",
-   "checked": "2026-12-27T07:09:05.956Z",
+   "checked": "2026-12-27T07:45:30.128Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-27/#race-9",
    "surface": "turf",
    "note": "Also eligible or main-track only · 13, 14",
@@ -32982,7 +39348,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:45:00.000Z",
    "post": "2026-12-27T21:45:00.000Z",
-   "checked": "2026-12-27T07:09:07.031Z",
+   "checked": "2026-12-27T07:45:31.261Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-7",
    "surface": "turf",
    "reason": "",
@@ -33367,7 +39733,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:45:00.000Z",
    "post": "2026-12-27T21:45:00.000Z",
-   "checked": "2026-12-27T07:09:07.579Z",
+   "checked": "2026-12-27T07:45:31.816Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -33875,7 +40241,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:48:00.000Z",
    "post": "2026-12-27T21:48:00.000Z",
-   "checked": "2026-12-27T07:09:05.457Z",
+   "checked": "2026-12-27T07:45:29.562Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2026-12-27/#race-10",
    "surface": "turf",
    "reason": "",
@@ -34465,7 +40831,7 @@
    "results": [],
    "firstPost": "2026-12-27T21:58:00.000Z",
    "post": "2026-12-27T21:58:00.000Z",
-   "checked": "2026-12-27T07:09:06.497Z",
+   "checked": "2026-12-27T07:45:30.699Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -34888,7 +41254,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:02:00.000Z",
    "post": "2026-12-27T22:02:00.000Z",
-   "checked": "2026-12-27T07:09:08.238Z",
+   "checked": "2026-12-27T07:45:32.415Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-5",
    "surface": "dirt",
    "reason": "",
@@ -35314,7 +41680,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:12:00.000Z",
    "post": "2026-12-27T22:12:00.000Z",
-   "checked": "2026-12-27T07:09:07.580Z",
+   "checked": "2026-12-27T07:45:31.816Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -35768,7 +42134,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:15:00.000Z",
    "post": "2026-12-27T22:15:00.000Z",
-   "checked": "2026-12-27T07:09:07.032Z",
+   "checked": "2026-12-27T07:45:31.262Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2026-12-27/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -36357,7 +42723,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:26:00.000Z",
    "post": "2026-12-27T22:26:00.000Z",
-   "checked": "2026-12-27T07:09:06.499Z",
+   "checked": "2026-12-27T07:45:30.700Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-9",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13, 14",
@@ -36825,7 +43191,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:32:00.000Z",
    "post": "2026-12-27T22:32:00.000Z",
-   "checked": "2026-12-27T07:09:08.238Z",
+   "checked": "2026-12-27T07:45:32.416Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-6",
    "surface": "turf",
    "reason": "",
@@ -37415,7 +43781,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:39:00.000Z",
    "post": "2026-12-27T22:39:00.000Z",
-   "checked": "2026-12-27T07:09:07.580Z",
+   "checked": "2026-12-27T07:45:31.817Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2026-12-27/#race-9",
    "surface": "turf",
    "reason": "",
@@ -38005,7 +44371,7 @@
    "results": [],
    "firstPost": "2026-12-27T22:54:00.000Z",
    "post": "2026-12-27T22:54:00.000Z",
-   "checked": "2026-12-27T07:09:06.500Z",
+   "checked": "2026-12-27T07:45:30.702Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2026-12-27/#race-10",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13, 14",
@@ -38449,7 +44815,7 @@
    "results": [],
    "firstPost": "2026-12-27T23:02:00.000Z",
    "post": "2026-12-27T23:02:00.000Z",
-   "checked": "2026-12-27T07:09:08.239Z",
+   "checked": "2026-12-27T07:45:32.417Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-7",
    "surface": "dirt",
    "reason": "",
@@ -38871,7 +45237,7 @@
    "results": [],
    "firstPost": "2026-12-27T23:32:00.000Z",
    "post": "2026-12-27T23:32:00.000Z",
-   "checked": "2026-12-27T07:09:08.239Z",
+   "checked": "2026-12-27T07:45:32.417Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-8",
    "surface": "turf",
    "reason": "",
@@ -39288,7 +45654,7 @@
    "results": [],
    "firstPost": "2026-12-28T00:01:00.000Z",
    "post": "2026-12-28T00:01:00.000Z",
-   "checked": "2026-12-27T07:09:08.240Z",
+   "checked": "2026-12-27T07:45:32.418Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-9",
    "surface": "dirt",
    "reason": "",
@@ -39796,7 +46162,7 @@
    "results": [],
    "firstPost": "2026-12-28T00:30:00.000Z",
    "post": "2026-12-28T00:30:00.000Z",
-   "checked": "2026-12-27T07:09:08.240Z",
+   "checked": "2026-12-27T07:45:32.418Z",
    "url": "https://turfarchive.com/tracks/santa-anita/2026-12-27/#race-10",
    "surface": "turf",
    "note": "Also eligible or main-track only · 11, 12, 13, 14",
