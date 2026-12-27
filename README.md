@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-27](days/2026-12-27.md) · [2026-12-26](days/2026-12-26.md)
-Forecast feed checked 2026-12-27T14:32:31.738Z UTC · 20/20 track cards · 191 races read.
+Forecast feed checked 2026-12-27T17:30:02.401Z UTC · 9/9 track cards · 84 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -67,11 +67,12 @@ A first-pick Brier score on 3 unchanged scored races · A 0.1935 · normalized m
 
 |Model|Odds to 1|Selected|Wins / graded|Risk|Gross|Net|ROI|
 |---|---|---|---|---|---|---|---|
-|A|under 5|320|1/3|$0.00|$0.00|$0.00|—|
+|A|under 5|319|1/3|$0.00|$0.00|$0.00|—|
+|A|5–<6|1|0/0|$0.00|$0.00|$0.00|—|
 |C|5–<6|1|0/0|$0.00|$0.00|$0.00|—|
-|C|6–<10|190|0/2|$0.00|$0.00|$0.00|—|
-|C|10–<20|99|0/0|$0.00|$0.00|$0.00|—|
-|C|20–<30|24|0/0|$0.00|$0.00|$0.00|—|
+|C|6–<10|189|0/2|$0.00|$0.00|$0.00|—|
+|C|10–<20|97|0/0|$0.00|$0.00|$0.00|—|
+|C|20–<30|27|0/0|$0.00|$0.00|$0.00|—|
 |C|30–<50|6|0/1|$0.00|$0.00|$0.00|—|
 
 ### other
