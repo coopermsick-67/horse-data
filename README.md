@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-28](days/2026-12-28.md) · [2026-12-27](days/2026-12-27.md)
-Forecast feed checked 2026-12-28T08:51:44.796Z UTC · 14/14 track cards · 120 races read.
+Forecast feed checked 2026-12-28T17:43:26.841Z UTC · 5/5 track cards · 36 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -48,7 +48,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 #### Model C research checks
 
-356 of 356 boards have frozen checks. 195 of 356 eligible first picks differ from prices alone. 90 have equal leading prices.
+356 of 356 boards have frozen checks. 196 of 356 eligible first picks differ from prices alone. 90 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
@@ -311,7 +311,7 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 
 ## Five paper strategies · Provisional
 
-440 rankings · 26 without a separate WPS leader · 2 skipped · 416 unresolved.
+440 rankings · 25 without a separate WPS leader · 2 skipped · 416 unresolved.
 Separate scenarios using the same first pick and top three. Do not add rows. Box pays once in any order. Gross includes winning stakes. ROI excludes refunds, pending and unavailable amounts. Partial tickets contribute settled legs only to money totals. Counts and streaks use closed active tickets in post order. Single-source figures remain provisional.
 
 |Strategy|Settled races|Paid|Profitable|Stake|Gross|Refund|Net|ROI|Pending|Off|Max drawdown|Longest loss streak|
