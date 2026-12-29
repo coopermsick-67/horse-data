@@ -94,8 +94,8 @@
     "box": {
      "stake": 0,
      "gross": 0,
-     "refund": 2400,
-     "pending": 18600,
+     "refund": 3000,
+     "pending": 18000,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -111,14 +111,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 31,
+     "open": 30,
      "withoutLargest": 0
     },
     "combined": {
      "stake": 0,
      "gross": 0,
      "refund": 1200,
-     "pending": 39000,
+     "pending": 38400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -148,8 +148,8 @@
     "win": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 600,
+     "pending": 20400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -165,14 +165,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 34,
      "withoutLargest": 0
     },
     "wp": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 600,
+     "pending": 20400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -188,14 +188,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 34,
      "withoutLargest": 0
     },
     "wps": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 21000,
+     "refund": 600,
+     "pending": 20400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -211,14 +211,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 35,
-     "open": 35,
+     "open": 34,
      "withoutLargest": 0
     },
     "box": {
      "stake": 0,
      "gross": 0,
-     "refund": 1800,
-     "pending": 17400,
+     "refund": 2400,
+     "pending": 16800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -234,14 +234,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 32,
-     "open": 29,
+     "open": 28,
      "withoutLargest": 0
     },
     "combined": {
      "stake": 0,
      "gross": 0,
-     "refund": 0,
-     "pending": 36600,
+     "refund": 1200,
+     "pending": 35400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -257,7 +257,7 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 32,
-     "open": 32,
+     "open": 31,
      "withoutLargest": 0
     }
    }
@@ -1113,8 +1113,8 @@
   "box": {
    "stake": 0,
    "gross": 0,
-   "refund": 2400,
-   "pending": 18600,
+   "refund": 3000,
+   "pending": 18000,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1133,8 +1133,8 @@
   "combined": {
    "stake": 0,
    "gross": 0,
-   "refund": 3000,
-   "pending": 39000,
+   "refund": 3600,
+   "pending": 38400,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1769,7 +1769,7 @@
    ],
    "firstPost": "2026-12-29T17:05:00.000Z",
    "post": "2026-12-29T17:05:00.000Z",
-   "checked": "2026-12-29T22:24:45.932Z",
+   "checked": "2026-12-29T23:32:05.160Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-1",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -2158,7 +2158,7 @@
    ],
    "firstPost": "2026-12-29T17:15:00.000Z",
    "post": "2026-12-29T17:15:00.000Z",
-   "checked": "2026-12-29T22:24:46.939Z",
+   "checked": "2026-12-29T23:32:05.762Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -2591,7 +2591,7 @@
    ],
    "firstPost": "2026-12-29T17:32:00.000Z",
    "post": "2026-12-29T17:32:00.000Z",
-   "checked": "2026-12-29T22:24:45.932Z",
+   "checked": "2026-12-29T23:32:05.161Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -2980,7 +2980,7 @@
    ],
    "firstPost": "2026-12-29T17:43:00.000Z",
    "post": "2026-12-29T17:43:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
+   "checked": "2026-12-29T23:32:05.762Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -3370,7 +3370,7 @@
    ],
    "firstPost": "2026-12-29T17:59:00.000Z",
    "post": "2026-12-29T17:59:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.161Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-3",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -3845,7 +3845,7 @@
    ],
    "firstPost": "2026-12-29T18:11:00.000Z",
    "post": "2026-12-29T18:10:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
+   "checked": "2026-12-29T23:32:05.762Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-3",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -4238,7 +4238,7 @@
    ],
    "firstPost": "2026-12-29T18:26:00.000Z",
    "post": "2026-12-29T18:26:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.161Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-4",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -4705,7 +4705,7 @@
    ],
    "firstPost": "2026-12-29T18:39:00.000Z",
    "post": "2026-12-29T18:38:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
+   "checked": "2026-12-29T23:32:05.762Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-4",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -5132,7 +5132,7 @@
    ],
    "firstPost": "2026-12-29T18:53:00.000Z",
    "post": "2026-12-29T18:53:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.161Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-5",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -5648,7 +5648,7 @@
    ],
    "firstPost": "2026-12-29T19:07:00.000Z",
    "post": "2026-12-29T19:14:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
+   "checked": "2026-12-29T23:32:05.762Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-5",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -6082,7 +6082,7 @@
    ],
    "firstPost": "2026-12-29T19:15:00.000Z",
    "post": "2026-12-29T19:15:00.000Z",
-   "checked": "2026-12-29T22:24:45.219Z",
+   "checked": "2026-12-29T23:32:06.320Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -6557,7 +6557,7 @@
    ],
    "firstPost": "2026-12-29T19:20:00.000Z",
    "post": "2026-12-29T19:20:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.162Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -7031,8 +7031,8 @@
     }
    ],
    "firstPost": "2026-12-29T19:43:00.000Z",
-   "post": "2026-12-29T19:43:00.000Z",
-   "checked": "2026-12-29T22:24:45.220Z",
+   "post": "2026-12-29T19:40:00.000Z",
+   "checked": "2026-12-29T23:32:06.320Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -7425,7 +7425,7 @@
    ],
    "firstPost": "2026-12-29T19:35:00.000Z",
    "post": "2026-12-29T19:44:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
+   "checked": "2026-12-29T23:32:05.763Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -7845,7 +7845,7 @@
    ],
    "firstPost": "2026-12-29T19:47:00.000Z",
    "post": "2026-12-29T19:47:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.162Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-7",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -8174,442 +8174,8 @@
    ],
    "firstPost": "2026-12-29T20:00:00.000Z",
    "post": "2026-12-29T20:00:00.000Z",
-   "checked": "2026-12-29T22:24:46.421Z",
+   "checked": "2026-12-29T23:32:04.584Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-1",
-   "surface": "dirt",
-   "reason": "Horse identity mismatch",
-   "score": null,
-   "state": "Review",
-   "blocked": false,
-   "closed": true
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-29\",\"mahoning-valley\",7]",
-   "date": "2026-12-29",
-   "track": "Mahoning Valley",
-   "trackId": "mahoning-valley",
-   "source": "Turf Archive",
-   "number": 7,
-   "versions": [
-    {
-     "at": "2026-12-29T01:50:32.033Z",
-     "post": "2026-12-29T20:03:00.000Z",
-     "kind": "morning_line",
-     "source": "Turf Archive",
-     "observed": "2026-12-29T01:50:32.033Z",
-     "model": "MAC-MKT-1.0",
-     "picks": [
-      "4",
-      "3",
-      "2"
-     ],
-     "names": [
-      "Fashion King",
-      "Captain Carney",
-      "Joker Went Wild"
-     ],
-     "field": [
-      [
-       "1",
-       "Run David Run",
-       "10/1"
-      ],
-      [
-       "2",
-       "Joker Went Wild",
-       "4/1"
-      ],
-      [
-       "3",
-       "Captain Carney",
-       "5/2"
-      ],
-      [
-       "4",
-       "Fashion King",
-       "2/1"
-      ],
-      [
-       "5",
-       "My Friend Wilson",
-       "8/1"
-      ],
-      [
-       "6",
-       "Out Flat",
-       "5/1"
-      ],
-      [
-       "7",
-       "Sammich Me",
-       "12/1"
-      ]
-     ],
-     "surface": "dirt",
-     "wps": "4",
-     "tie": false,
-     "pool": "unknown",
-     "prob": [
-      [
-       0.263576,
-       0.4928986,
-       0.6829216
-      ],
-      [
-       0.2259223,
-       0.4374075,
-       0.6264557
-      ],
-      [
-       0.1581456,
-       0.3226333,
-       0.4923185
-      ]
-     ],
-     "abc": {
-      "version": "AC-1.0",
-      "discipline": "flat_thoroughbred",
-      "A": [
-       "4",
-       "3",
-       "2"
-      ],
-      "C": [
-       "1",
-       "5",
-       "7"
-      ],
-      "reasonC": "6+ preferred",
-      "formCoverage": 7,
-      "rows": [
-       {
-        "id": "1",
-        "odds": 10,
-        "band": "10–<20",
-        "speed": [
-         39,
-         57,
-         50
-        ],
-        "staff": [
-         [
-          668,
-          17,
-          47
-         ],
-         [
-          207,
-          7,
-          32
-         ]
-        ],
-        "market": 0.071884,
-        "typical": 50,
-        "signals": {
-         "speed": -0.22483,
-         "jockey": 0.579861,
-         "trainer": -0.224756,
-         "range": 18
-        },
-        "quality": "form",
-        "formShare": 0.068572,
-        "proxy": 0.066576,
-        "breakEven": 0.090909,
-        "index": 0.732341,
-        "score": 0.523502
-       },
-       {
-        "id": "2",
-        "odds": 4,
-        "band": "under 5",
-        "speed": [
-         56,
-         63,
-         59
-        ],
-        "staff": [
-         [
-          462,
-          11,
-          37
-         ],
-         [
-          35,
-          9,
-          51
-         ]
-        ],
-        "market": 0.158146,
-        "typical": 59,
-        "signals": {
-         "speed": 0.786906,
-         "jockey": -0.274021,
-         "trainer": 0,
-         "range": 7
-        },
-        "quality": "form",
-        "formShare": 0.155363,
-        "proxy": 0.158866,
-        "breakEven": 0.2,
-        "index": 0.794332,
-        "score": 0.634083
-       },
-       {
-        "id": "3",
-        "odds": 2.5,
-        "band": "under 5",
-        "speed": [
-         64,
-         24,
-         58
-        ],
-        "staff": [
-         [
-          924,
-          16,
-          48
-         ],
-         [
-          114,
-          13,
-          43
-         ]
-        ],
-        "market": 0.225922,
-        "typical": 58,
-        "signals": {
-         "speed": 0.674491,
-         "jockey": 0.451172,
-         "trainer": 0.35514,
-         "range": 40
-        },
-        "quality": "form",
-        "formShare": 0.152328,
-        "proxy": 0.205429,
-        "breakEven": 0.285714,
-        "index": 0.719001,
-        "score": 0.603337
-       },
-       {
-        "id": "4",
-        "odds": 2,
-        "band": "under 5",
-        "speed": [
-         55,
-         68,
-         80
-        ],
-        "staff": [
-         [
-          656,
-          21,
-          52
-         ],
-         [
-          106,
-          20,
-          53
-         ]
-        ],
-        "market": 0.263576,
-        "typical": 68,
-        "signals": {
-         "speed": 1.798642,
-         "jockey": 1.156966,
-         "trainer": 0.943366,
-         "range": 25
-        },
-        "quality": "form",
-        "formShare": 0.434055,
-        "proxy": 0.332177,
-        "breakEven": 0.333333,
-        "index": 0.996531,
-        "score": 0.854464
-       },
-       {
-        "id": "5",
-        "odds": 8,
-        "band": "6–<10",
-        "speed": [
-         61,
-         48,
-         35
-        ],
-        "staff": [
-         [
-          160,
-          12,
-          38
-         ],
-         [
-          207,
-          7,
-          32
-         ]
-        ],
-        "market": 0.087859,
-        "typical": 48,
-        "signals": {
-         "speed": -0.449661,
-         "jockey": -0.102564,
-         "trainer": -0.224756,
-         "range": 26
-        },
-        "quality": "form",
-        "formShare": 0.057603,
-        "proxy": 0.072663,
-        "breakEven": 0.111111,
-        "index": 0.653971,
-        "score": 0.4808
-       },
-       {
-        "id": "6",
-        "odds": 5,
-        "band": "5–<6",
-        "speed": [
-         48,
-         58,
-         52
-        ],
-        "staff": [
-         [
-          287,
-          10,
-          36
-         ],
-         [
-          549,
-          13,
-          45
-         ]
-        ],
-        "market": 0.131788,
-        "typical": 52,
-        "signals": {
-         "speed": 0,
-         "jockey": -0.370801,
-         "trainer": 0.563945,
-         "range": 10
-        },
-        "quality": "form",
-        "formShare": 0.090923,
-        "proxy": 0.115081,
-        "breakEven": 0.166667,
-        "index": 0.690484,
-        "score": 0.537294
-       },
-       {
-        "id": "7",
-        "odds": 12,
-        "band": "10–<20",
-        "speed": [
-         45,
-         48,
-         35
-        ],
-        "staff": [
-         [
-          419,
-          13,
-          39
-         ],
-         [
-          4,
-          0,
-          25
-         ]
-        ],
-        "market": 0.060825,
-        "typical": 45,
-        "signals": {
-         "speed": -0.786906,
-         "jockey": 0,
-         "trainer": -0.057692,
-         "range": 13
-        },
-        "quality": "form",
-        "formShare": 0.041155,
-        "proxy": 0.049207,
-        "breakEven": 0.076923,
-        "index": 0.639695,
-        "score": 0.446705
-       }
-      ]
-     },
-     "research": {
-      "revision": "C-audit-1",
-      "price": [
-       "5",
-       "1",
-       "7"
-      ],
-      "tie": [
-       "5",
-       "1",
-       "7"
-      ],
-      "reverse": [
-       "5",
-       "1",
-       "7"
-      ],
-      "topTie": false
-     }
-    }
-   ],
-   "results": [
-    {
-     "finish": [
-      "3",
-      "2",
-      "1"
-     ],
-     "scratches": [],
-     "starters": 7,
-     "prices": {
-      "win": {
-       "base": 200,
-       "paid": [
-        1220
-       ],
-       "basis": "US standard $2 convention"
-      },
-      "place": {
-       "base": 200,
-       "paid": [
-        440,
-        440
-       ],
-       "basis": "US standard $2 convention"
-      },
-      "show": {
-       "base": 200,
-       "paid": [
-        360,
-        320,
-        380
-       ],
-       "basis": "US standard $2 convention"
-      },
-      "tri": {
-       "base": 50,
-       "paid": [
-        5765
-       ],
-       "order": [
-        "3",
-        "2",
-        "1"
-       ]
-      }
-     },
-     "at": "2026-12-29T22:24:46.940Z"
-    }
-   ],
-   "firstPost": "2026-12-29T20:03:00.000Z",
-   "post": "2026-12-29T20:09:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
-   "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-7",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
    "score": null,
@@ -9162,9 +8728,443 @@
     }
    ],
    "firstPost": "2026-12-29T20:11:00.000Z",
-   "post": "2026-12-29T20:11:00.000Z",
-   "checked": "2026-12-29T22:24:45.220Z",
+   "post": "2026-12-29T20:05:00.000Z",
+   "checked": "2026-12-29T23:32:06.320Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-3",
+   "surface": "dirt",
+   "reason": "Horse identity mismatch",
+   "score": null,
+   "state": "Review",
+   "blocked": false,
+   "closed": true
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-29\",\"mahoning-valley\",7]",
+   "date": "2026-12-29",
+   "track": "Mahoning Valley",
+   "trackId": "mahoning-valley",
+   "source": "Turf Archive",
+   "number": 7,
+   "versions": [
+    {
+     "at": "2026-12-29T01:50:32.033Z",
+     "post": "2026-12-29T20:03:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-29T01:50:32.033Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "4",
+      "3",
+      "2"
+     ],
+     "names": [
+      "Fashion King",
+      "Captain Carney",
+      "Joker Went Wild"
+     ],
+     "field": [
+      [
+       "1",
+       "Run David Run",
+       "10/1"
+      ],
+      [
+       "2",
+       "Joker Went Wild",
+       "4/1"
+      ],
+      [
+       "3",
+       "Captain Carney",
+       "5/2"
+      ],
+      [
+       "4",
+       "Fashion King",
+       "2/1"
+      ],
+      [
+       "5",
+       "My Friend Wilson",
+       "8/1"
+      ],
+      [
+       "6",
+       "Out Flat",
+       "5/1"
+      ],
+      [
+       "7",
+       "Sammich Me",
+       "12/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": "4",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.263576,
+       0.4928986,
+       0.6829216
+      ],
+      [
+       0.2259223,
+       0.4374075,
+       0.6264557
+      ],
+      [
+       0.1581456,
+       0.3226333,
+       0.4923185
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "4",
+       "3",
+       "2"
+      ],
+      "C": [
+       "1",
+       "5",
+       "7"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 7,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         39,
+         57,
+         50
+        ],
+        "staff": [
+         [
+          668,
+          17,
+          47
+         ],
+         [
+          207,
+          7,
+          32
+         ]
+        ],
+        "market": 0.071884,
+        "typical": 50,
+        "signals": {
+         "speed": -0.22483,
+         "jockey": 0.579861,
+         "trainer": -0.224756,
+         "range": 18
+        },
+        "quality": "form",
+        "formShare": 0.068572,
+        "proxy": 0.066576,
+        "breakEven": 0.090909,
+        "index": 0.732341,
+        "score": 0.523502
+       },
+       {
+        "id": "2",
+        "odds": 4,
+        "band": "under 5",
+        "speed": [
+         56,
+         63,
+         59
+        ],
+        "staff": [
+         [
+          462,
+          11,
+          37
+         ],
+         [
+          35,
+          9,
+          51
+         ]
+        ],
+        "market": 0.158146,
+        "typical": 59,
+        "signals": {
+         "speed": 0.786906,
+         "jockey": -0.274021,
+         "trainer": 0,
+         "range": 7
+        },
+        "quality": "form",
+        "formShare": 0.155363,
+        "proxy": 0.158866,
+        "breakEven": 0.2,
+        "index": 0.794332,
+        "score": 0.634083
+       },
+       {
+        "id": "3",
+        "odds": 2.5,
+        "band": "under 5",
+        "speed": [
+         64,
+         24,
+         58
+        ],
+        "staff": [
+         [
+          924,
+          16,
+          48
+         ],
+         [
+          114,
+          13,
+          43
+         ]
+        ],
+        "market": 0.225922,
+        "typical": 58,
+        "signals": {
+         "speed": 0.674491,
+         "jockey": 0.451172,
+         "trainer": 0.35514,
+         "range": 40
+        },
+        "quality": "form",
+        "formShare": 0.152328,
+        "proxy": 0.205429,
+        "breakEven": 0.285714,
+        "index": 0.719001,
+        "score": 0.603337
+       },
+       {
+        "id": "4",
+        "odds": 2,
+        "band": "under 5",
+        "speed": [
+         55,
+         68,
+         80
+        ],
+        "staff": [
+         [
+          656,
+          21,
+          52
+         ],
+         [
+          106,
+          20,
+          53
+         ]
+        ],
+        "market": 0.263576,
+        "typical": 68,
+        "signals": {
+         "speed": 1.798642,
+         "jockey": 1.156966,
+         "trainer": 0.943366,
+         "range": 25
+        },
+        "quality": "form",
+        "formShare": 0.434055,
+        "proxy": 0.332177,
+        "breakEven": 0.333333,
+        "index": 0.996531,
+        "score": 0.854464
+       },
+       {
+        "id": "5",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         61,
+         48,
+         35
+        ],
+        "staff": [
+         [
+          160,
+          12,
+          38
+         ],
+         [
+          207,
+          7,
+          32
+         ]
+        ],
+        "market": 0.087859,
+        "typical": 48,
+        "signals": {
+         "speed": -0.449661,
+         "jockey": -0.102564,
+         "trainer": -0.224756,
+         "range": 26
+        },
+        "quality": "form",
+        "formShare": 0.057603,
+        "proxy": 0.072663,
+        "breakEven": 0.111111,
+        "index": 0.653971,
+        "score": 0.4808
+       },
+       {
+        "id": "6",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [
+         48,
+         58,
+         52
+        ],
+        "staff": [
+         [
+          287,
+          10,
+          36
+         ],
+         [
+          549,
+          13,
+          45
+         ]
+        ],
+        "market": 0.131788,
+        "typical": 52,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.370801,
+         "trainer": 0.563945,
+         "range": 10
+        },
+        "quality": "form",
+        "formShare": 0.090923,
+        "proxy": 0.115081,
+        "breakEven": 0.166667,
+        "index": 0.690484,
+        "score": 0.537294
+       },
+       {
+        "id": "7",
+        "odds": 12,
+        "band": "10–<20",
+        "speed": [
+         45,
+         48,
+         35
+        ],
+        "staff": [
+         [
+          419,
+          13,
+          39
+         ],
+         [
+          4,
+          0,
+          25
+         ]
+        ],
+        "market": 0.060825,
+        "typical": 45,
+        "signals": {
+         "speed": -0.786906,
+         "jockey": 0,
+         "trainer": -0.057692,
+         "range": 13
+        },
+        "quality": "form",
+        "formShare": 0.041155,
+        "proxy": 0.049207,
+        "breakEven": 0.076923,
+        "index": 0.639695,
+        "score": 0.446705
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "5",
+       "1",
+       "7"
+      ],
+      "tie": [
+       "5",
+       "1",
+       "7"
+      ],
+      "reverse": [
+       "5",
+       "1",
+       "7"
+      ],
+      "topTie": false
+     }
+    }
+   ],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        440,
+        440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        360,
+        320,
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        5765
+       ],
+       "order": [
+        "3",
+        "2",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-29T22:24:46.940Z"
+    }
+   ],
+   "firstPost": "2026-12-29T20:03:00.000Z",
+   "post": "2026-12-29T20:09:00.000Z",
+   "checked": "2026-12-29T23:32:05.763Z",
+   "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-7",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
    "score": null,
@@ -9599,7 +9599,7 @@
    ],
    "firstPost": "2026-12-29T20:14:00.000Z",
    "post": "2026-12-29T20:18:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.162Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-8",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -10004,12 +10004,575 @@
       }
      },
      "at": "2026-12-29T22:24:46.421Z"
+    },
+    {
+     "finish": [
+      "9",
+      "2",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        300,
+        1520
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        540,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        7920
+       ],
+       "order": [
+        "9",
+        "2",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:04.585Z"
     }
    ],
    "firstPost": "2026-12-29T20:27:00.000Z",
-   "post": "2026-12-29T20:26:00.000Z",
-   "checked": "2026-12-29T22:24:46.421Z",
+   "post": "2026-12-29T20:27:00.000Z",
+   "checked": "2026-12-29T23:32:04.585Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-2",
+   "surface": "dirt",
+   "reason": "Starter count changed",
+   "score": null,
+   "state": "Review",
+   "blocked": false,
+   "closed": true
+  },
+  {
+   "id": "[\"Turf Archive\",\"2026-12-29\",\"delta-downs\",4]",
+   "date": "2026-12-29",
+   "track": "Delta Downs",
+   "trackId": "delta-downs",
+   "source": "Turf Archive",
+   "number": 4,
+   "versions": [
+    {
+     "at": "2026-12-29T01:50:32.645Z",
+     "post": "2026-12-29T20:39:00.000Z",
+     "kind": "morning_line",
+     "source": "Turf Archive",
+     "observed": "2026-12-29T01:50:32.645Z",
+     "model": "MAC-MKT-1.0",
+     "picks": [
+      "5",
+      "4",
+      "7"
+     ],
+     "names": [
+      "Cabanabobanna",
+      "Daring Hussar",
+      "Expect Victory"
+     ],
+     "field": [
+      [
+       "1",
+       "El Gansito",
+       "20/1"
+      ],
+      [
+       "2",
+       "El Avion",
+       "15/1"
+      ],
+      [
+       "3",
+       "Danzing Tiger",
+       "5/1"
+      ],
+      [
+       "4",
+       "Daring Hussar",
+       "3/1"
+      ],
+      [
+       "5",
+       "Cabanabobanna",
+       "2/1"
+      ],
+      [
+       "6",
+       "Track Rocket",
+       "8/1"
+      ],
+      [
+       "7",
+       "Expect Victory",
+       "9/2"
+      ],
+      [
+       "8",
+       "Noisemaker",
+       "10/1"
+      ]
+     ],
+     "surface": "dirt",
+     "wps": "5",
+     "tie": false,
+     "pool": "unknown",
+     "prob": [
+      [
+       0.267962,
+       0.4949362,
+       0.6788201
+      ],
+      [
+       0.2009715,
+       0.3942193,
+       0.5726169
+      ],
+      [
+       0.1461611,
+       0.2984473,
+       0.4553432
+      ]
+     ],
+     "abc": {
+      "version": "AC-1.0",
+      "discipline": "flat_thoroughbred",
+      "A": [
+       "5",
+       "4",
+       "7"
+      ],
+      "C": [
+       "6",
+       "8",
+       "2"
+      ],
+      "reasonC": "6+ preferred",
+      "formCoverage": 5,
+      "rows": [
+       {
+        "id": "1",
+        "odds": 20,
+        "band": "20–<30",
+        "speed": [
+         18,
+         26,
+         32
+        ],
+        "staff": [
+         [
+          154,
+          9,
+          25
+         ],
+         [
+          150,
+          5,
+          25
+         ]
+        ],
+        "market": 0.03828,
+        "typical": 26,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.10105,
+         "trainer": -0.6,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.037057,
+        "breakEven": 0.047619,
+        "index": 0.778189,
+        "score": 0.50813
+       },
+       {
+        "id": "2",
+        "odds": 15,
+        "band": "10–<20",
+        "speed": [
+         30,
+         13,
+         0
+        ],
+        "staff": [
+         [
+          55,
+          4,
+          29
+         ],
+         [
+          150,
+          5,
+          25
+         ]
+        ],
+        "market": 0.050243,
+        "typical": 13,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.354839,
+         "trainer": -0.6,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.048621,
+        "breakEven": 0.0625,
+        "index": 0.777936,
+        "score": 0.527675
+       },
+       {
+        "id": "3",
+        "odds": 5,
+        "band": "5–<6",
+        "speed": [],
+        "staff": [
+         [
+          682,
+          11,
+          39
+         ],
+         [
+          190,
+          19,
+          51
+         ]
+        ],
+        "market": 0.133981,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.145354,
+         "trainer": 0.873563,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.134865,
+        "breakEven": 0.166667,
+        "index": 0.809188,
+        "score": 0.629663
+       },
+       {
+        "id": "4",
+        "odds": 3,
+        "band": "under 5",
+        "speed": [
+         38
+        ],
+        "staff": [
+         [
+          596,
+          9,
+          32
+         ],
+         [
+          182,
+          20,
+          54
+         ]
+        ],
+        "market": 0.200972,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.14272,
+         "trainer": 0.968085,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.202724,
+        "breakEven": 0.25,
+        "index": 0.810897,
+        "score": 0.667848
+       },
+       {
+        "id": "5",
+        "odds": 2,
+        "band": "under 5",
+        "speed": [
+         39,
+         10,
+         22
+        ],
+        "staff": [
+         [
+          911,
+          20,
+          51
+         ],
+         [
+          162,
+          9,
+          36
+         ]
+        ],
+        "market": 0.267962,
+        "typical": 22,
+        "signals": {
+         "speed": 0,
+         "jockey": 1.501813,
+         "trainer": -0.206107,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.271335,
+        "breakEven": 0.333333,
+        "index": 0.814004,
+        "score": 0.697959
+       },
+       {
+        "id": "6",
+        "odds": 8,
+        "band": "6–<10",
+        "speed": [
+         41
+        ],
+        "staff": [
+         [
+          585,
+          11,
+          41
+         ],
+         [
+          320,
+          10,
+          34
+         ]
+        ],
+        "market": 0.089321,
+        "typical": null,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.142336,
+         "trainer": -0.126984,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.088121,
+        "breakEven": 0.111111,
+        "index": 0.793086,
+        "score": 0.583078
+       },
+       {
+        "id": "7",
+        "odds": 4.5,
+        "band": "under 5",
+        "speed": [
+         40,
+         12,
+         0
+        ],
+        "staff": [
+         [
+          678,
+          9,
+          33
+         ],
+         [
+          55,
+          13,
+          29
+         ]
+        ],
+        "market": 0.146161,
+        "typical": 12,
+        "signals": {
+         "speed": 0,
+         "jockey": -0.145244,
+         "trainer": 0.11828,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.144978,
+        "breakEven": 0.181818,
+        "index": 0.797379,
+        "score": 0.628078
+       },
+       {
+        "id": "8",
+        "odds": 10,
+        "band": "10–<20",
+        "speed": [
+         18,
+         37,
+         0
+        ],
+        "staff": [
+         [
+          150,
+          12,
+          39
+         ],
+         [
+          347,
+          12,
+          39
+         ]
+        ],
+        "market": 0.073081,
+        "typical": 18,
+        "signals": {
+         "speed": 0,
+         "jockey": 0.2,
+         "trainer": 0.129381,
+         "range": 0
+        },
+        "quality": "connections only",
+        "formShare": null,
+        "proxy": 0.0723,
+        "breakEven": 0.090909,
+        "index": 0.7953,
+        "score": 0.568507
+       }
+      ]
+     },
+     "research": {
+      "revision": "C-audit-1",
+      "price": [
+       "6",
+       "8",
+       "2"
+      ],
+      "tie": [
+       "6",
+       "8",
+       "2"
+      ],
+      "reverse": [
+       "6",
+       "8",
+       "2"
+      ],
+      "topTie": false
+     }
+    }
+   ],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "5",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        460
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        300,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        300,
+        720
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2735
+       ],
+       "order": [
+        "6",
+        "5",
+        "2"
+       ]
+      }
+     },
+     "at": "2026-12-29T22:24:45.220Z"
+    },
+    {
+     "finish": [
+      "6",
+      "5",
+      "2"
+     ],
+     "scratches": [
+      "1"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        460
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        300,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        300,
+        720
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2735
+       ],
+       "order": [
+        "6",
+        "5",
+        "2"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:06.320Z"
+    }
+   ],
+   "firstPost": "2026-12-29T20:39:00.000Z",
+   "post": "2026-12-29T20:35:00.000Z",
+   "checked": "2026-12-29T23:32:06.320Z",
+   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-4",
    "surface": "dirt",
    "reason": "Field changed after forecast",
    "score": null,
@@ -10482,477 +11045,10 @@
    ],
    "firstPost": "2026-12-29T20:31:00.000Z",
    "post": "2026-12-29T20:37:00.000Z",
-   "checked": "2026-12-29T22:24:46.940Z",
+   "checked": "2026-12-29T23:32:05.763Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-29/#race-8",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
-   "score": null,
-   "state": "Review",
-   "blocked": false,
-   "closed": true
-  },
-  {
-   "id": "[\"Turf Archive\",\"2026-12-29\",\"delta-downs\",4]",
-   "date": "2026-12-29",
-   "track": "Delta Downs",
-   "trackId": "delta-downs",
-   "source": "Turf Archive",
-   "number": 4,
-   "versions": [
-    {
-     "at": "2026-12-29T01:50:32.645Z",
-     "post": "2026-12-29T20:39:00.000Z",
-     "kind": "morning_line",
-     "source": "Turf Archive",
-     "observed": "2026-12-29T01:50:32.645Z",
-     "model": "MAC-MKT-1.0",
-     "picks": [
-      "5",
-      "4",
-      "7"
-     ],
-     "names": [
-      "Cabanabobanna",
-      "Daring Hussar",
-      "Expect Victory"
-     ],
-     "field": [
-      [
-       "1",
-       "El Gansito",
-       "20/1"
-      ],
-      [
-       "2",
-       "El Avion",
-       "15/1"
-      ],
-      [
-       "3",
-       "Danzing Tiger",
-       "5/1"
-      ],
-      [
-       "4",
-       "Daring Hussar",
-       "3/1"
-      ],
-      [
-       "5",
-       "Cabanabobanna",
-       "2/1"
-      ],
-      [
-       "6",
-       "Track Rocket",
-       "8/1"
-      ],
-      [
-       "7",
-       "Expect Victory",
-       "9/2"
-      ],
-      [
-       "8",
-       "Noisemaker",
-       "10/1"
-      ]
-     ],
-     "surface": "dirt",
-     "wps": "5",
-     "tie": false,
-     "pool": "unknown",
-     "prob": [
-      [
-       0.267962,
-       0.4949362,
-       0.6788201
-      ],
-      [
-       0.2009715,
-       0.3942193,
-       0.5726169
-      ],
-      [
-       0.1461611,
-       0.2984473,
-       0.4553432
-      ]
-     ],
-     "abc": {
-      "version": "AC-1.0",
-      "discipline": "flat_thoroughbred",
-      "A": [
-       "5",
-       "4",
-       "7"
-      ],
-      "C": [
-       "6",
-       "8",
-       "2"
-      ],
-      "reasonC": "6+ preferred",
-      "formCoverage": 5,
-      "rows": [
-       {
-        "id": "1",
-        "odds": 20,
-        "band": "20–<30",
-        "speed": [
-         18,
-         26,
-         32
-        ],
-        "staff": [
-         [
-          154,
-          9,
-          25
-         ],
-         [
-          150,
-          5,
-          25
-         ]
-        ],
-        "market": 0.03828,
-        "typical": 26,
-        "signals": {
-         "speed": 0,
-         "jockey": -0.10105,
-         "trainer": -0.6,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.037057,
-        "breakEven": 0.047619,
-        "index": 0.778189,
-        "score": 0.50813
-       },
-       {
-        "id": "2",
-        "odds": 15,
-        "band": "10–<20",
-        "speed": [
-         30,
-         13,
-         0
-        ],
-        "staff": [
-         [
-          55,
-          4,
-          29
-         ],
-         [
-          150,
-          5,
-          25
-         ]
-        ],
-        "market": 0.050243,
-        "typical": 13,
-        "signals": {
-         "speed": 0,
-         "jockey": -0.354839,
-         "trainer": -0.6,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.048621,
-        "breakEven": 0.0625,
-        "index": 0.777936,
-        "score": 0.527675
-       },
-       {
-        "id": "3",
-        "odds": 5,
-        "band": "5–<6",
-        "speed": [],
-        "staff": [
-         [
-          682,
-          11,
-          39
-         ],
-         [
-          190,
-          19,
-          51
-         ]
-        ],
-        "market": 0.133981,
-        "typical": null,
-        "signals": {
-         "speed": 0,
-         "jockey": 0.145354,
-         "trainer": 0.873563,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.134865,
-        "breakEven": 0.166667,
-        "index": 0.809188,
-        "score": 0.629663
-       },
-       {
-        "id": "4",
-        "odds": 3,
-        "band": "under 5",
-        "speed": [
-         38
-        ],
-        "staff": [
-         [
-          596,
-          9,
-          32
-         ],
-         [
-          182,
-          20,
-          54
-         ]
-        ],
-        "market": 0.200972,
-        "typical": null,
-        "signals": {
-         "speed": 0,
-         "jockey": -0.14272,
-         "trainer": 0.968085,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.202724,
-        "breakEven": 0.25,
-        "index": 0.810897,
-        "score": 0.667848
-       },
-       {
-        "id": "5",
-        "odds": 2,
-        "band": "under 5",
-        "speed": [
-         39,
-         10,
-         22
-        ],
-        "staff": [
-         [
-          911,
-          20,
-          51
-         ],
-         [
-          162,
-          9,
-          36
-         ]
-        ],
-        "market": 0.267962,
-        "typical": 22,
-        "signals": {
-         "speed": 0,
-         "jockey": 1.501813,
-         "trainer": -0.206107,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.271335,
-        "breakEven": 0.333333,
-        "index": 0.814004,
-        "score": 0.697959
-       },
-       {
-        "id": "6",
-        "odds": 8,
-        "band": "6–<10",
-        "speed": [
-         41
-        ],
-        "staff": [
-         [
-          585,
-          11,
-          41
-         ],
-         [
-          320,
-          10,
-          34
-         ]
-        ],
-        "market": 0.089321,
-        "typical": null,
-        "signals": {
-         "speed": 0,
-         "jockey": 0.142336,
-         "trainer": -0.126984,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.088121,
-        "breakEven": 0.111111,
-        "index": 0.793086,
-        "score": 0.583078
-       },
-       {
-        "id": "7",
-        "odds": 4.5,
-        "band": "under 5",
-        "speed": [
-         40,
-         12,
-         0
-        ],
-        "staff": [
-         [
-          678,
-          9,
-          33
-         ],
-         [
-          55,
-          13,
-          29
-         ]
-        ],
-        "market": 0.146161,
-        "typical": 12,
-        "signals": {
-         "speed": 0,
-         "jockey": -0.145244,
-         "trainer": 0.11828,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.144978,
-        "breakEven": 0.181818,
-        "index": 0.797379,
-        "score": 0.628078
-       },
-       {
-        "id": "8",
-        "odds": 10,
-        "band": "10–<20",
-        "speed": [
-         18,
-         37,
-         0
-        ],
-        "staff": [
-         [
-          150,
-          12,
-          39
-         ],
-         [
-          347,
-          12,
-          39
-         ]
-        ],
-        "market": 0.073081,
-        "typical": 18,
-        "signals": {
-         "speed": 0,
-         "jockey": 0.2,
-         "trainer": 0.129381,
-         "range": 0
-        },
-        "quality": "connections only",
-        "formShare": null,
-        "proxy": 0.0723,
-        "breakEven": 0.090909,
-        "index": 0.7953,
-        "score": 0.568507
-       }
-      ]
-     },
-     "research": {
-      "revision": "C-audit-1",
-      "price": [
-       "6",
-       "8",
-       "2"
-      ],
-      "tie": [
-       "6",
-       "8",
-       "2"
-      ],
-      "reverse": [
-       "6",
-       "8",
-       "2"
-      ],
-      "topTie": false
-     }
-    }
-   ],
-   "results": [
-    {
-     "finish": [
-      "6",
-      "5",
-      "2"
-     ],
-     "scratches": [],
-     "starters": 7,
-     "prices": {
-      "win": {
-       "base": 200,
-       "paid": [
-        460
-       ],
-       "basis": "US standard $2 convention"
-      },
-      "place": {
-       "base": 200,
-       "paid": [
-        300,
-        360
-       ],
-       "basis": "US standard $2 convention"
-      },
-      "show": {
-       "base": 200,
-       "paid": [
-        260,
-        300,
-        720
-       ],
-       "basis": "US standard $2 convention"
-      },
-      "tri": {
-       "base": 50,
-       "paid": [
-        2735
-       ],
-       "order": [
-        "6",
-        "5",
-        "2"
-       ]
-      }
-     },
-     "at": "2026-12-29T22:24:45.220Z"
-    }
-   ],
-   "firstPost": "2026-12-29T20:39:00.000Z",
-   "post": "2026-12-29T20:39:00.000Z",
-   "checked": "2026-12-29T22:24:45.220Z",
-   "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-4",
-   "surface": "dirt",
-   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -11510,7 +11606,7 @@
    ],
    "firstPost": "2026-12-29T20:41:00.000Z",
    "post": "2026-12-29T20:47:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.162Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-9",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -11981,14 +12077,61 @@
       }
      },
      "at": "2026-12-29T22:24:46.421Z"
+    },
+    {
+     "finish": [
+      "7",
+      "4",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        320,
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        240,
+        360,
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        4780
+       ],
+       "order": [
+        "7",
+        "4",
+        "2"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:04.585Z"
     }
    ],
    "firstPost": "2026-12-29T20:55:00.000Z",
-   "post": "2026-12-29T20:54:00.000Z",
-   "checked": "2026-12-29T22:24:46.421Z",
+   "post": "2026-12-29T20:55:00.000Z",
+   "checked": "2026-12-29T23:32:04.585Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-3",
    "surface": "dirt",
-   "reason": "Starter count changed",
+   "reason": "Horse identity mismatch",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -12418,8 +12561,8 @@
     }
    ],
    "firstPost": "2026-12-29T21:07:00.000Z",
-   "post": "2026-12-29T21:07:00.000Z",
-   "checked": "2026-12-29T22:24:45.221Z",
+   "post": "2026-12-29T21:03:00.000Z",
+   "checked": "2026-12-29T23:32:06.321Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-5",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -12884,15 +13027,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "5",
+      "7"
+     ],
+     "scratches": [
+      "1",
+      "3",
+      "4"
+     ],
+     "starters": 60,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        210,
+        860
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        210,
+        440,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        895
+       ],
+       "order": [
+        "2",
+        "5",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:05.162Z"
+    }
+   ],
    "firstPost": "2026-12-29T21:08:00.000Z",
    "post": "2026-12-29T21:14:00.000Z",
-   "checked": "2026-12-29T22:24:45.933Z",
+   "checked": "2026-12-29T23:32:05.162Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-29/#race-10",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -13358,14 +13553,61 @@
       }
      },
      "at": "2026-12-29T22:24:46.421Z"
+    },
+    {
+     "finish": [
+      "5",
+      "3",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1080
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        540,
+        740
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        440,
+        460,
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        8540
+       ],
+       "order": [
+        "5",
+        "3",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:04.586Z"
     }
    ],
    "firstPost": "2026-12-29T21:23:00.000Z",
-   "post": "2026-12-29T21:22:00.000Z",
-   "checked": "2026-12-29T22:24:46.421Z",
+   "post": "2026-12-29T21:23:00.000Z",
+   "checked": "2026-12-29T23:32:04.586Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-4",
    "surface": "turf",
-   "reason": "Starter count changed",
+   "reason": "Horse identity mismatch",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -13915,15 +14157,65 @@
       }
      },
      "at": "2026-12-29T22:24:45.221Z"
+    },
+    {
+     "finish": [
+      "10",
+      "1",
+      "3"
+     ],
+     "scratches": [
+      "2",
+      "12"
+     ],
+     "starters": 10,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        3120
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        1700,
+        1680
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        1100,
+        860,
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        79825
+       ],
+       "order": [
+        "10",
+        "1",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:06.321Z"
     }
    ],
    "firstPost": "2026-12-29T21:35:00.000Z",
-   "post": "2026-12-29T21:35:00.000Z",
-   "checked": "2026-12-29T22:24:45.221Z",
+   "post": "2026-12-29T21:32:00.000Z",
+   "checked": "2026-12-29T23:32:06.321Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-6",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 11, 12",
-   "reason": "Starter count changed",
+   "reason": "Field changed after forecast",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -14385,15 +14677,63 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "1",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        780
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        420,
+        500
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        360,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2980
+       ],
+       "order": [
+        "7",
+        "1",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:04.587Z"
+    }
+   ],
    "firstPost": "2026-12-29T21:51:00.000Z",
-   "post": "2026-12-29T21:50:00.000Z",
-   "checked": "2026-12-29T22:24:46.422Z",
+   "post": "2026-12-29T21:51:00.000Z",
+   "checked": "2026-12-29T23:32:04.587Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-5",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -14812,15 +15152,63 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "8",
+      "6",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        760
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        340,
+        220
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        210,
+        360
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1165
+       ],
+       "order": [
+        "8",
+        "6",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:06.321Z"
+    }
+   ],
    "firstPost": "2026-12-29T22:03:00.000Z",
    "post": "2026-12-29T22:03:00.000Z",
-   "checked": "2026-12-29T22:24:45.221Z",
+   "checked": "2026-12-29T23:32:06.321Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-7",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -15196,15 +15584,63 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "2",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        4400
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        860,
+        440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        360,
+        280,
+        240
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        14515
+       ],
+       "order": [
+        "5",
+        "2",
+        "6"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:04.587Z"
+    }
+   ],
    "firstPost": "2026-12-29T22:19:00.000Z",
    "post": "2026-12-29T22:19:00.000Z",
-   "checked": "2026-12-29T22:24:46.422Z",
+   "checked": "2026-12-29T23:32:04.587Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-6",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -15661,16 +16097,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "1",
+      "2"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 8,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        2260
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        820,
+        520
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        460,
+        380,
+        580
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        15390
+       ],
+       "order": [
+        "9",
+        "1",
+        "2"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:06.321Z"
+    }
+   ],
    "firstPost": "2026-12-29T22:31:00.000Z",
-   "post": "2026-12-29T22:31:00.000Z",
-   "checked": "2026-12-29T22:24:45.221Z",
+   "post": "2026-12-29T22:30:00.000Z",
+   "checked": "2026-12-29T23:32:06.321Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-8",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-29\",\"turf-paradise\",7]",
@@ -16087,16 +16574,65 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "1",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 3,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        400
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        320,
+        480
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        440,
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2115
+       ],
+       "order": [
+        "4",
+        "1",
+        "8"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:04.587Z"
+    }
+   ],
    "firstPost": "2026-12-29T22:47:00.000Z",
    "post": "2026-12-29T22:47:00.000Z",
-   "checked": "2026-12-29T22:24:46.422Z",
+   "checked": "2026-12-29T23:32:04.587Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-7",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-29\",\"delta-downs\",9]",
@@ -16580,16 +17116,67 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "1",
+      "4"
+     ],
+     "scratches": [
+      "7"
+     ],
+     "starters": 3,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        880
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        420,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        300,
+        260,
+        640
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        4010
+       ],
+       "order": [
+        "5",
+        "1",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-29T23:32:06.321Z"
+    }
+   ],
    "firstPost": "2026-12-29T22:59:00.000Z",
    "post": "2026-12-29T22:59:00.000Z",
-   "checked": "2026-12-29T22:24:45.446Z",
+   "checked": "2026-12-29T23:32:06.321Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-29/#race-9",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-29\",\"turf-paradise\",8]",
@@ -17352,13 +17939,14 @@
    "results": [],
    "firstPost": "2026-12-29T23:15:00.000Z",
    "post": "2026-12-29T23:15:00.000Z",
-   "checked": "2026-12-29T22:24:46.423Z",
+   "checked": "2026-12-29T23:32:04.587Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-29/#race-8",
    "surface": "turf",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   }
  ]
 }
