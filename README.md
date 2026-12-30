@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-30](days/2026-12-30.md) · [2026-12-29](days/2026-12-29.md)
-Forecast feed checked 2026-12-30T15:03:45.705Z UTC · 10/10 track cards · 90 races read.
+Forecast feed checked 2026-12-30T18:42:16.968Z UTC · 6/6 track cards · 55 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -8,7 +8,7 @@ Public cards only. TwinSpires availability unconfirmed.
 
 A original · C longshots only. Prices are pre-race quotes. Form signals are experimental. No qualifying horse means no action. Short C lists skip both box strategies.
 
-460 snapshots · 1 C passes · 434 C boxes available.
+460 snapshots · 1 C passes · 433 C boxes available.
 
 All uses each model’s closed tickets. AC includes only full tickets on identical races for each strategy. Accuracy requires a confirmed start. Open tickets are omitted from net. Partial refunds count only in all.
 
@@ -31,10 +31,10 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 |all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$54.00|433|
 |all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$42.00|435|
 |all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$54.00|433|
-|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$156.00|416|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$216.00|386|
+|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$162.00|415|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$216.00|385|
 |all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$84.00|435|
-|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$96.00|414|
+|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$96.00|413|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
@@ -70,9 +70,9 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 |A|under 5|441|0/0|$0.00|$0.00|$0.00|—|
 |A|5–<6|1|0/0|$0.00|$0.00|$0.00|—|
 |C|5–<6|2|0/0|$0.00|$0.00|$0.00|—|
-|C|6–<10|269|0/0|$0.00|$0.00|$0.00|—|
+|C|6–<10|268|0/0|$0.00|$0.00|$0.00|—|
 |C|10–<20|133|0/0|$0.00|$0.00|$0.00|—|
-|C|20–<30|32|0/0|$0.00|$0.00|$0.00|—|
+|C|20–<30|33|0/0|$0.00|$0.00|$0.00|—|
 |C|30–<50|6|0/0|$0.00|$0.00|$0.00|—|
 
 ### other
@@ -269,8 +269,8 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 |[2026-12-30](days/2026-12-30.md)|Win $6|0|$330.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-30](days/2026-12-30.md)|Win/place $3 each|0|$330.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-30](days/2026-12-30.md)|WPS $2 each|0|$330.00|$0.00|$0.00|$0.00|—|Pending|
-|[2026-12-30](days/2026-12-30.md)|Box 6 × $1|0|$330.00|$0.00|$0.00|$0.00|—|Pending|
-|[2026-12-30](days/2026-12-30.md)|WPS + box $12|0|$660.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-30](days/2026-12-30.md)|Box 6 × $1|0|$324.00|$0.00|$0.00|$0.00|—|Pending|
+|[2026-12-30](days/2026-12-30.md)|WPS + box $12|0|$654.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-29](days/2026-12-29.md)|Win $6|0|$204.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-29](days/2026-12-29.md)|Win/place $3 each|0|$204.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-29](days/2026-12-29.md)|WPS $2 each|0|$204.00|$0.00|$0.00|$0.00|—|Pending|
@@ -329,8 +329,8 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 |Win $6|14|2|2|$84.00|$61.20|$60.00|−$22.80|-27.14%|$3036.00|$0.00|$42.00|7|
 |Win/place $3 each|14|5|2|$84.00|$63.90|$60.00|−$20.10|-23.93%|$3036.00|$0.00|$27.90|7|
 |WPS $2 each|14|9|3|$84.00|$65.24|$60.00|−$18.76|-22.33%|$3036.00|$0.00|$21.40|4|
-|Box 6 × $1|11|1|1|$66.00|$34.50|$216.00|−$31.50|-47.73%|$2898.00|$0.00|$48.00|8|
-|WPS + box $12|14|9|4|$150.00|$99.74|$276.00|−$50.26|-33.51%|$5934.00|$0.00|$55.40|4|
+|Box 6 × $1|11|1|1|$66.00|$34.50|$222.00|−$31.50|-47.73%|$2892.00|$0.00|$48.00|8|
+|WPS + box $12|14|9|4|$150.00|$99.74|$282.00|−$50.26|-33.51%|$5928.00|$0.00|$55.40|4|
 
 ### Matched full tickets · 11
 
@@ -389,8 +389,8 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 |Parx Racing · Win $6|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$408.00|$0.00|$0.00|0|
 |Parx Racing · Win/place $3 each|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$408.00|$0.00|$0.00|0|
 |Parx Racing · WPS $2 each|0|0|0|$0.00|$0.00|$12.00|$0.00|—|$408.00|$0.00|$0.00|0|
-|Parx Racing · Box 6 × $1|0|0|0|$0.00|$0.00|$54.00|$0.00|—|$366.00|$0.00|$0.00|0|
-|Parx Racing · WPS + box $12|0|0|0|$0.00|$0.00|$66.00|$0.00|—|$774.00|$0.00|$0.00|0|
+|Parx Racing · Box 6 × $1|0|0|0|$0.00|$0.00|$60.00|$0.00|—|$360.00|$0.00|$0.00|0|
+|Parx Racing · WPS + box $12|0|0|0|$0.00|$0.00|$72.00|$0.00|—|$768.00|$0.00|$0.00|0|
 |Sam Houston · Win $6|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$102.00|$0.00|$0.00|0|
 |Sam Houston · Win/place $3 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$102.00|$0.00|$0.00|0|
 |Sam Houston · WPS $2 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$102.00|$0.00|$0.00|0|
