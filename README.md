@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
-[2026-12-30](days/2026-12-30.md) · [2026-12-29](days/2026-12-29.md)
-Forecast feed checked 2026-12-31T00:03:51.427Z UTC · 6/6 track cards · 55 races read.
+[2026-12-30](days/2026-12-30.md) · [2026-12-31](days/2026-12-31.md) · [2026-12-29](days/2026-12-29.md)
+Forecast feed checked 2026-12-31T02:38:08.281Z UTC · 10/10 track cards · 94 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -424,7 +424,8 @@ The first pick counts for win, top two and top three. Covered means any selectio
 
 |Race date|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|
 |---|---|---|---|---|---|---|---|---|---|---|
-|All dates|669|535|4|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|1/4 (25.0%)|1/4 (25.0%)|0/4 (0.0%)|
+|All dates|708|574|4|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|4/4 (100.0%)|1/4 (25.0%)|1/4 (25.0%)|0/4 (0.0%)|
+|[2026-12-31](days/2026-12-31.md)|39|39|0|—|—|—|—|—|—|—|
 |[2026-12-30](days/2026-12-30.md)|55|55|0|—|—|—|—|—|—|—|
 |[2026-12-29](days/2026-12-29.md)|35|35|0|—|—|—|—|—|—|—|
 |[2026-12-28](days/2026-12-28.md)|36|36|0|—|—|—|—|—|—|—|
@@ -441,17 +442,17 @@ The first pick counts for win, top two and top three. Covered means any selectio
 
 |Track|Races|Forecast|Scored|Win|Top 2|Top 3|Covered|Pair|Box|Exact|
 |---|---|---|---|---|---|---|---|---|---|---|
-|Belmont Park|41|31|0|—|—|—|—|—|—|—|
+|Belmont Park|51|41|0|—|—|—|—|—|—|—|
 |Charles Town|9|1|0|—|—|—|—|—|—|—|
 |Delta Downs|63|54|0|—|—|—|—|—|—|—|
 |Evangeline Downs|12|0|0|—|—|—|—|—|—|—|
-|Fair Grounds|46|34|0|—|—|—|—|—|—|—|
-|Gulfstream Park|53|42|0|—|—|—|—|—|—|—|
+|Fair Grounds|55|43|0|—|—|—|—|—|—|—|
+|Gulfstream Park|63|52|0|—|—|—|—|—|—|—|
 |Laurel Park|36|26|0|—|—|—|—|—|—|—|
 |Los Alamitos Quarter Horse|25|19|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|0/2 (0.0%)|1/2 (50.0%)|0/2 (0.0%)|
 |Mahoning Valley|65|65|0|—|—|—|—|—|—|—|
 |Oaklawn Park|40|29|0|—|—|—|—|—|—|—|
-|Parx Racing|70|70|0|—|—|—|—|—|—|—|
+|Parx Racing|80|80|0|—|—|—|—|—|—|—|
 |Remington Park|12|2|2|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|2/2 (100.0%)|1/2 (50.0%)|0/2 (0.0%)|0/2 (0.0%)|
 |Sam Houston|26|18|0|—|—|—|—|—|—|—|
 |Santa Anita|21|21|0|—|—|—|—|—|—|—|
