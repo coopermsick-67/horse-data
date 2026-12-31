@@ -25,8 +25,8 @@
     "win": {
      "stake": 0,
      "gross": 0,
-     "refund": 2400,
-     "pending": 30600,
+     "refund": 1200,
+     "pending": 31800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -42,14 +42,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 55,
-     "open": 51,
+     "open": 53,
      "withoutLargest": 0
     },
     "wp": {
      "stake": 0,
      "gross": 0,
-     "refund": 2400,
-     "pending": 30600,
+     "refund": 1200,
+     "pending": 31800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -65,12 +65,35 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 55,
-     "open": 51,
+     "open": 53,
      "withoutLargest": 0
     },
     "wps": {
      "stake": 0,
      "gross": 0,
+     "refund": 1200,
+     "pending": 31800,
+     "off": 0,
+     "hit": 0,
+     "settled": 0,
+     "net": 0,
+     "roi": null,
+     "verdict": "No action",
+     "count": 0,
+     "full": 0,
+     "partial": 0,
+     "hits": 0,
+     "profitable": 0,
+     "drawdown": 0,
+     "longest": 0,
+     "nextReview": 500,
+     "eligible": 55,
+     "open": 53,
+     "withoutLargest": 0
+    },
+    "box": {
+     "stake": 0,
+     "gross": 0,
      "refund": 2400,
      "pending": 30600,
      "off": 0,
@@ -91,34 +114,11 @@
      "open": 51,
      "withoutLargest": 0
     },
-    "box": {
-     "stake": 0,
-     "gross": 0,
-     "refund": 4200,
-     "pending": 28800,
-     "off": 0,
-     "hit": 0,
-     "settled": 0,
-     "net": 0,
-     "roi": null,
-     "verdict": "No action",
-     "count": 0,
-     "full": 0,
-     "partial": 0,
-     "hits": 0,
-     "profitable": 0,
-     "drawdown": 0,
-     "longest": 0,
-     "nextReview": 500,
-     "eligible": 55,
-     "open": 48,
-     "withoutLargest": 0
-    },
     "combined": {
      "stake": 0,
      "gross": 0,
-     "refund": 4800,
-     "pending": 59400,
+     "refund": 2400,
+     "pending": 62400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -134,7 +134,7 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 55,
-     "open": 51,
+     "open": 53,
      "withoutLargest": 0
     }
    },
@@ -148,8 +148,8 @@
     "win": {
      "stake": 0,
      "gross": 0,
-     "refund": 600,
-     "pending": 32400,
+     "refund": 0,
+     "pending": 33000,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -165,14 +165,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 55,
-     "open": 54,
+     "open": 55,
      "withoutLargest": 0
     },
     "wp": {
      "stake": 0,
      "gross": 0,
-     "refund": 600,
-     "pending": 32400,
+     "refund": 0,
+     "pending": 33000,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -188,14 +188,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 55,
-     "open": 54,
+     "open": 55,
      "withoutLargest": 0
     },
     "wps": {
      "stake": 0,
      "gross": 0,
-     "refund": 600,
-     "pending": 32400,
+     "refund": 0,
+     "pending": 33000,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -211,14 +211,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 55,
-     "open": 54,
+     "open": 55,
      "withoutLargest": 0
     },
     "box": {
      "stake": 0,
      "gross": 0,
-     "refund": 1200,
-     "pending": 30000,
+     "refund": 0,
+     "pending": 31200,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -234,14 +234,14 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 52,
-     "open": 50,
+     "open": 52,
      "withoutLargest": 0
     },
     "combined": {
      "stake": 0,
      "gross": 0,
-     "refund": 1200,
-     "pending": 60600,
+     "refund": 0,
+     "pending": 62400,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -257,7 +257,7 @@
      "longest": 0,
      "nextReview": 500,
      "eligible": 52,
-     "open": 51,
+     "open": 52,
      "withoutLargest": 0
     }
    }
@@ -1048,13 +1048,13 @@
  "paper": {
   "races": 55,
   "baseline": 2,
-  "unresolved": 51,
+  "unresolved": 53,
   "skipped": 0,
   "win": {
    "stake": 0,
    "gross": 0,
-   "refund": 2400,
-   "pending": 30600,
+   "refund": 1200,
+   "pending": 31800,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1073,8 +1073,8 @@
   "wp": {
    "stake": 0,
    "gross": 0,
-   "refund": 2400,
-   "pending": 30600,
+   "refund": 1200,
+   "pending": 31800,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1093,8 +1093,8 @@
   "wps": {
    "stake": 0,
    "gross": 0,
-   "refund": 2400,
-   "pending": 30600,
+   "refund": 1200,
+   "pending": 31800,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1113,8 +1113,8 @@
   "box": {
    "stake": 0,
    "gross": 0,
-   "refund": 4200,
-   "pending": 28800,
+   "refund": 2400,
+   "pending": 30600,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1133,8 +1133,8 @@
   "combined": {
    "stake": 0,
    "gross": 0,
-   "refund": 6600,
-   "pending": 59400,
+   "refund": 3600,
+   "pending": 62400,
    "off": 0,
    "hit": 0,
    "settled": 0,
@@ -1720,7 +1720,7 @@
    ],
    "firstPost": "2026-12-30T17:05:00.000Z",
    "post": "2026-12-30T17:05:00.000Z",
-   "checked": "2026-12-31T02:38:04.281Z",
+   "checked": "2026-12-31T07:19:02.462Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -2103,7 +2103,7 @@
    ],
    "firstPost": "2026-12-30T17:15:00.000Z",
    "post": "2026-12-30T17:15:00.000Z",
-   "checked": "2026-12-31T02:38:04.765Z",
+   "checked": "2026-12-31T07:19:02.941Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -2486,7 +2486,7 @@
    ],
    "firstPost": "2026-12-30T17:25:00.000Z",
    "post": "2026-12-30T17:25:00.000Z",
-   "checked": "2026-12-31T02:38:05.251Z",
+   "checked": "2026-12-31T07:19:03.584Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -2922,7 +2922,7 @@
    ],
    "firstPost": "2026-12-30T17:32:00.000Z",
    "post": "2026-12-30T17:32:00.000Z",
-   "checked": "2026-12-31T02:38:04.281Z",
+   "checked": "2026-12-31T07:19:02.463Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-2",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -3356,7 +3356,7 @@
    ],
    "firstPost": "2026-12-30T17:43:00.000Z",
    "post": "2026-12-30T17:42:00.000Z",
-   "checked": "2026-12-31T02:38:04.765Z",
+   "checked": "2026-12-31T07:19:02.941Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -3796,7 +3796,7 @@
    ],
    "firstPost": "2026-12-30T17:55:00.000Z",
    "post": "2026-12-30T17:55:00.000Z",
-   "checked": "2026-12-31T02:38:05.252Z",
+   "checked": "2026-12-31T07:19:03.584Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -4189,7 +4189,7 @@
    ],
    "firstPost": "2026-12-30T17:59:00.000Z",
    "post": "2026-12-30T18:00:00.000Z",
-   "checked": "2026-12-31T02:38:04.282Z",
+   "checked": "2026-12-31T07:19:02.464Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-3",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -4582,7 +4582,7 @@
    ],
    "firstPost": "2026-12-30T18:11:00.000Z",
    "post": "2026-12-30T18:12:00.000Z",
-   "checked": "2026-12-31T02:38:04.765Z",
+   "checked": "2026-12-31T07:19:02.941Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-3",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -5054,7 +5054,7 @@
    ],
    "firstPost": "2026-12-30T18:32:00.000Z",
    "post": "2026-12-30T18:24:00.000Z",
-   "checked": "2026-12-31T02:38:05.252Z",
+   "checked": "2026-12-31T07:19:03.585Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-3",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -5447,7 +5447,7 @@
    ],
    "firstPost": "2026-12-30T18:26:00.000Z",
    "post": "2026-12-30T18:28:00.000Z",
-   "checked": "2026-12-31T02:38:04.282Z",
+   "checked": "2026-12-31T07:19:02.464Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-4",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -5922,7 +5922,7 @@
    ],
    "firstPost": "2026-12-30T18:39:00.000Z",
    "post": "2026-12-30T18:39:00.000Z",
-   "checked": "2026-12-31T02:38:04.765Z",
+   "checked": "2026-12-31T07:19:02.941Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-4",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -6762,7 +6762,7 @@
    ],
    "firstPost": "2026-12-30T19:02:00.000Z",
    "post": "2026-12-30T18:53:00.000Z",
-   "checked": "2026-12-31T02:38:05.252Z",
+   "checked": "2026-12-31T07:19:03.585Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-4",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -7518,7 +7518,7 @@
    ],
    "firstPost": "2026-12-30T18:53:00.000Z",
    "post": "2026-12-30T18:55:00.000Z",
-   "checked": "2026-12-31T02:38:04.282Z",
+   "checked": "2026-12-31T07:19:02.464Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-5",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -8116,7 +8116,7 @@
    ],
    "firstPost": "2026-12-30T19:07:00.000Z",
    "post": "2026-12-30T19:10:00.000Z",
-   "checked": "2026-12-31T02:38:04.766Z",
+   "checked": "2026-12-31T07:19:02.942Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-5",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -8890,7 +8890,7 @@
    ],
    "firstPost": "2026-12-30T19:15:00.000Z",
    "post": "2026-12-30T19:15:00.000Z",
-   "checked": "2026-12-31T02:38:05.732Z",
+   "checked": "2026-12-31T07:19:04.211Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -9691,7 +9691,7 @@
    ],
    "firstPost": "2026-12-30T19:20:00.000Z",
    "post": "2026-12-30T19:23:00.000Z",
-   "checked": "2026-12-31T02:38:04.282Z",
+   "checked": "2026-12-31T07:19:02.464Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -10690,7 +10690,7 @@
    ],
    "firstPost": "2026-12-30T19:32:00.000Z",
    "post": "2026-12-30T19:29:00.000Z",
-   "checked": "2026-12-31T02:38:05.252Z",
+   "checked": "2026-12-31T07:19:03.585Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-5",
    "surface": "turf",
    "note": "Also eligible or main-track only · 11, 12, 13",
@@ -11365,7 +11365,7 @@
    ],
    "firstPost": "2026-12-30T19:43:00.000Z",
    "post": "2026-12-30T19:39:00.000Z",
-   "checked": "2026-12-31T02:38:05.732Z",
+   "checked": "2026-12-31T07:19:04.211Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -11922,7 +11922,7 @@
    ],
    "firstPost": "2026-12-30T19:35:00.000Z",
    "post": "2026-12-30T19:43:00.000Z",
-   "checked": "2026-12-31T02:38:04.766Z",
+   "checked": "2026-12-31T07:19:02.942Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -12356,7 +12356,7 @@
    ],
    "firstPost": "2026-12-30T19:47:00.000Z",
    "post": "2026-12-30T19:51:00.000Z",
-   "checked": "2026-12-31T02:38:04.283Z",
+   "checked": "2026-12-31T07:19:02.464Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-7",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -12749,7 +12749,7 @@
    ],
    "firstPost": "2026-12-30T20:02:00.000Z",
    "post": "2026-12-30T19:59:00.000Z",
-   "checked": "2026-12-31T02:38:05.253Z",
+   "checked": "2026-12-31T07:19:03.585Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -13123,14 +13123,61 @@
       }
      },
      "at": "2026-12-31T00:03:51.425Z"
+    },
+    {
+     "finish": [
+      "7",
+      "1",
+      "4"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        540
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        920,
+        1380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        260,
+        280,
+        280
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        2395
+       ],
+       "order": [
+        "7",
+        "1",
+        "4"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:04.848Z"
     }
    ],
    "firstPost": "2026-12-30T20:00:00.000Z",
    "post": "2026-12-30T20:00:00.000Z",
-   "checked": "2026-12-31T02:38:06.219Z",
+   "checked": "2026-12-31T07:19:04.848Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-1",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -13660,7 +13707,7 @@
    ],
    "firstPost": "2026-12-30T20:11:00.000Z",
    "post": "2026-12-30T20:07:00.000Z",
-   "checked": "2026-12-31T02:38:05.733Z",
+   "checked": "2026-12-31T07:19:04.212Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-3",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 11, 12",
@@ -14218,7 +14265,7 @@
    ],
    "firstPost": "2026-12-30T20:03:00.000Z",
    "post": "2026-12-30T20:12:00.000Z",
-   "checked": "2026-12-31T02:38:04.766Z",
+   "checked": "2026-12-31T07:19:02.942Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-7",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -14607,7 +14654,7 @@
    ],
    "firstPost": "2026-12-30T20:14:00.000Z",
    "post": "2026-12-30T20:20:00.000Z",
-   "checked": "2026-12-31T02:38:04.283Z",
+   "checked": "2026-12-31T07:19:02.465Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-8",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -15060,8 +15107,8 @@
     }
    ],
    "firstPost": "2026-12-30T20:27:00.000Z",
-   "post": "2026-12-30T20:26:00.000Z",
-   "checked": "2026-12-31T02:38:06.220Z",
+   "post": "2026-12-30T20:27:00.000Z",
+   "checked": "2026-12-31T07:19:04.848Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -16063,7 +16110,7 @@
    ],
    "firstPost": "2026-12-30T20:32:00.000Z",
    "post": "2026-12-30T20:29:00.000Z",
-   "checked": "2026-12-31T02:38:05.253Z",
+   "checked": "2026-12-31T07:19:03.585Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-7",
    "surface": "turf",
    "note": "Also eligible or main-track only · 12",
@@ -16538,7 +16585,7 @@
    ],
    "firstPost": "2026-12-30T20:39:00.000Z",
    "post": "2026-12-30T20:37:00.000Z",
-   "checked": "2026-12-31T02:38:05.733Z",
+   "checked": "2026-12-31T07:19:04.212Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-4",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -17097,7 +17144,7 @@
    ],
    "firstPost": "2026-12-30T20:31:00.000Z",
    "post": "2026-12-30T20:41:00.000Z",
-   "checked": "2026-12-31T02:38:04.766Z",
+   "checked": "2026-12-31T07:19:02.942Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-8",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -17817,7 +17864,7 @@
    ],
    "firstPost": "2026-12-30T20:41:00.000Z",
    "post": "2026-12-30T20:47:00.000Z",
-   "checked": "2026-12-31T02:38:04.283Z",
+   "checked": "2026-12-31T07:19:02.465Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-9",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -18251,14 +18298,61 @@
       }
      },
      "at": "2026-12-31T00:03:51.426Z"
+    },
+    {
+     "finish": [
+      "2",
+      "6",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1000
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        760,
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        980,
+        340,
+        380
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        4500
+       ],
+       "order": [
+        "2",
+        "6",
+        "1"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:04.848Z"
     }
    ],
    "firstPost": "2026-12-30T20:55:00.000Z",
-   "post": "2026-12-30T20:54:00.000Z",
-   "checked": "2026-12-31T02:38:06.220Z",
+   "post": "2026-12-30T20:55:00.000Z",
+   "checked": "2026-12-31T07:19:04.848Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-3",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -19224,7 +19318,7 @@
    ],
    "firstPost": "2026-12-30T21:02:00.000Z",
    "post": "2026-12-30T21:00:00.000Z",
-   "checked": "2026-12-31T02:38:05.253Z",
+   "checked": "2026-12-31T07:19:03.586Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-8",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -19783,7 +19877,7 @@
    ],
    "firstPost": "2026-12-30T20:59:00.000Z",
    "post": "2026-12-30T21:06:00.000Z",
-   "checked": "2026-12-31T02:38:04.766Z",
+   "checked": "2026-12-31T07:19:02.942Z",
    "url": "https://turfarchive.com/tracks/mahoning-valley/2026-12-30/#race-9",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -20625,7 +20719,7 @@
    ],
    "firstPost": "2026-12-30T21:07:00.000Z",
    "post": "2026-12-30T21:06:00.000Z",
-   "checked": "2026-12-31T02:38:05.733Z",
+   "checked": "2026-12-31T07:19:04.212Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-5",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -21427,7 +21521,7 @@
    ],
    "firstPost": "2026-12-30T21:08:00.000Z",
    "post": "2026-12-30T21:16:00.000Z",
-   "checked": "2026-12-31T02:38:04.283Z",
+   "checked": "2026-12-31T07:19:02.465Z",
    "url": "https://turfarchive.com/tracks/parx-racing/2026-12-30/#race-10",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -21842,14 +21936,61 @@
       }
      },
      "at": "2026-12-31T00:03:51.426Z"
+    },
+    {
+     "finish": [
+      "6",
+      "4",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 5,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        600
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        440,
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        320,
+        260,
+        300
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1115
+       ],
+       "order": [
+        "6",
+        "4",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:04.849Z"
     }
    ],
    "firstPost": "2026-12-30T21:23:00.000Z",
-   "post": "2026-12-30T21:22:00.000Z",
-   "checked": "2026-12-31T02:38:06.220Z",
+   "post": "2026-12-30T21:23:00.000Z",
+   "checked": "2026-12-31T07:19:04.849Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-4",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -23016,7 +23157,7 @@
    ],
    "firstPost": "2026-12-30T21:40:00.000Z",
    "post": "2026-12-30T21:29:00.000Z",
-   "checked": "2026-12-31T02:38:05.254Z",
+   "checked": "2026-12-31T07:19:03.586Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2026-12-30/#race-9",
    "surface": "turf",
    "reason": "Field changed after forecast",
@@ -23940,7 +24081,7 @@
    ],
    "firstPost": "2026-12-30T21:35:00.000Z",
    "post": "2026-12-30T21:35:00.000Z",
-   "checked": "2026-12-31T02:38:05.734Z",
+   "checked": "2026-12-31T07:19:04.212Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -24496,8 +24637,8 @@
     }
    ],
    "firstPost": "2026-12-30T21:51:00.000Z",
-   "post": "2026-12-30T21:50:00.000Z",
-   "checked": "2026-12-31T02:38:06.220Z",
+   "post": "2026-12-30T21:51:00.000Z",
+   "checked": "2026-12-31T07:19:04.849Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-5",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -25054,7 +25195,7 @@
    ],
    "firstPost": "2026-12-30T22:03:00.000Z",
    "post": "2026-12-30T22:02:00.000Z",
-   "checked": "2026-12-31T02:38:05.734Z",
+   "checked": "2026-12-31T07:19:04.212Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-7",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -25512,14 +25653,61 @@
       }
      },
      "at": "2026-12-31T00:03:51.426Z"
+    },
+    {
+     "finish": [
+      "5",
+      "2",
+      "3"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        520
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        460,
+        420
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        240,
+        340,
+        320
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1765
+       ],
+       "order": [
+        "5",
+        "2",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:04.849Z"
     }
    ],
    "firstPost": "2026-12-30T22:19:00.000Z",
-   "post": "2026-12-30T22:18:00.000Z",
-   "checked": "2026-12-31T02:38:06.221Z",
+   "post": "2026-12-30T22:19:00.000Z",
+   "checked": "2026-12-31T07:19:04.849Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-6",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -26848,7 +27036,7 @@
    ],
    "firstPost": "2026-12-30T22:31:00.000Z",
    "post": "2026-12-30T22:28:00.000Z",
-   "checked": "2026-12-31T02:38:05.734Z",
+   "checked": "2026-12-31T07:19:04.212Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-8",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -27442,14 +27630,61 @@
       }
      },
      "at": "2026-12-31T00:03:51.426Z"
+    },
+    {
+     "finish": [
+      "2",
+      "3",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 10,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        340
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        340,
+        820
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        280,
+        680,
+        440
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        4715
+       ],
+       "order": [
+        "2",
+        "3",
+        "5"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:04.849Z"
     }
    ],
    "firstPost": "2026-12-30T22:47:00.000Z",
-   "post": "2026-12-30T22:46:00.000Z",
-   "checked": "2026-12-31T02:38:06.221Z",
+   "post": "2026-12-30T22:47:00.000Z",
+   "checked": "2026-12-31T07:19:04.849Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-7",
    "surface": "dirt",
-   "reason": "Field changed after forecast",
+   "reason": "Starter count changed",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -28541,7 +28776,7 @@
    ],
    "firstPost": "2026-12-30T22:55:00.000Z",
    "post": "2026-12-30T22:55:00.000Z",
-   "checked": "2026-12-31T02:38:03.690Z",
+   "checked": "2026-12-31T07:19:05.430Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-1",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 14",
@@ -29152,7 +29387,7 @@
    ],
    "firstPost": "2026-12-30T22:59:00.000Z",
    "post": "2026-12-30T23:00:00.000Z",
-   "checked": "2026-12-31T02:38:05.735Z",
+   "checked": "2026-12-31T07:19:04.213Z",
    "url": "https://turfarchive.com/tracks/delta-downs/2026-12-30/#race-9",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 11, 12",
@@ -29745,8 +29980,8 @@
     }
    ],
    "firstPost": "2026-12-30T23:15:00.000Z",
-   "post": "2026-12-30T23:14:00.000Z",
-   "checked": "2026-12-31T02:38:06.221Z",
+   "post": "2026-12-30T23:15:00.000Z",
+   "checked": "2026-12-31T07:19:04.849Z",
    "url": "https://turfarchive.com/tracks/turf-paradise/2026-12-30/#race-8",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -30391,7 +30626,7 @@
    ],
    "firstPost": "2026-12-30T23:25:00.000Z",
    "post": "2026-12-30T23:25:00.000Z",
-   "checked": "2026-12-31T02:38:03.692Z",
+   "checked": "2026-12-31T07:19:05.431Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-2",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -31233,7 +31468,7 @@
    ],
    "firstPost": "2026-12-30T23:55:00.000Z",
    "post": "2026-12-30T23:55:00.000Z",
-   "checked": "2026-12-31T02:38:03.693Z",
+   "checked": "2026-12-31T07:19:05.431Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-3",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -32768,7 +33003,7 @@
    ],
    "firstPost": "2026-12-31T00:25:00.000Z",
    "post": "2026-12-31T00:25:00.000Z",
-   "checked": "2026-12-31T02:38:03.693Z",
+   "checked": "2026-12-31T07:19:05.431Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-4",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -33883,7 +34118,7 @@
    ],
    "firstPost": "2026-12-31T00:55:00.000Z",
    "post": "2026-12-31T00:55:00.000Z",
-   "checked": "2026-12-31T02:38:03.693Z",
+   "checked": "2026-12-31T07:19:05.431Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-5",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13",
@@ -34808,7 +35043,7 @@
    ],
    "firstPost": "2026-12-31T01:25:00.000Z",
    "post": "2026-12-31T01:25:00.000Z",
-   "checked": "2026-12-31T02:38:03.694Z",
+   "checked": "2026-12-31T07:19:05.432Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-6",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -35935,15 +36170,66 @@
       }
      },
      "at": "2026-12-31T02:38:03.694Z"
+    },
+    {
+     "finish": [
+      "11",
+      "6",
+      "12"
+     ],
+     "scratches": [
+      "3",
+      "10",
+      "13"
+     ],
+     "starters": 10,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        1580
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        702,
+        358
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        444,
+        306,
+        354
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        7072
+       ],
+       "order": [
+        "11",
+        "6",
+        "12"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:05.432Z"
     }
    ],
    "firstPost": "2026-12-31T01:55:00.000Z",
    "post": "2026-12-31T01:55:00.000Z",
-   "checked": "2026-12-31T02:38:03.694Z",
+   "checked": "2026-12-31T07:19:05.432Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-7",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13",
-   "reason": "Starter count changed",
+   "reason": "Horse identity mismatch",
    "score": null,
    "state": "Review",
    "blocked": false,
@@ -37001,15 +37287,68 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "5",
+      "1",
+      "6"
+     ],
+     "scratches": [
+      "4",
+      "7",
+      "8",
+      "9"
+     ],
+     "starters": 5,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        984
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        294,
+        224
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        246,
+        210,
+        282
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        1915
+       ],
+       "order": [
+        "5",
+        "1",
+        "6"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:05.432Z"
+    }
+   ],
    "firstPost": "2026-12-31T02:25:00.000Z",
    "post": "2026-12-31T02:24:00.000Z",
-   "checked": "2026-12-31T02:38:03.695Z",
+   "checked": "2026-12-31T07:19:05.432Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-8",
    "surface": "synthetic",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -37592,17 +37931,69 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "1",
+      "4",
+      "7"
+     ],
+     "scratches": [
+      "13",
+      "14"
+     ],
+     "starters": 12,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        858
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        472,
+        464
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        364,
+        388,
+        1644
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        15155
+       ],
+       "order": [
+        "1",
+        "4",
+        "7"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:05.432Z"
+    }
+   ],
    "firstPost": "2026-12-31T02:55:00.000Z",
-   "post": "2026-12-31T02:55:00.000Z",
-   "checked": "2026-12-31T02:38:03.695Z",
+   "post": "2026-12-31T02:54:00.000Z",
+   "checked": "2026-12-31T07:19:05.432Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-9",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2026-12-30\",\"turfway-park\",10]",
@@ -39118,17 +39509,70 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "10",
+      "3"
+     ],
+     "scratches": [
+      "6",
+      "7",
+      "12"
+     ],
+     "starters": 11,
+     "prices": {
+      "win": {
+       "base": 200,
+       "paid": [
+        636
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "place": {
+       "base": 200,
+       "paid": [
+        506,
+        5102
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "show": {
+       "base": 200,
+       "paid": [
+        402,
+        2562,
+        612
+       ],
+       "basis": "US standard $2 convention"
+      },
+      "tri": {
+       "base": 50,
+       "paid": [
+        39167
+       ],
+       "order": [
+        "9",
+        "10",
+        "3"
+       ]
+      }
+     },
+     "at": "2026-12-31T07:19:05.433Z"
+    }
+   ],
    "firstPost": "2026-12-31T03:25:00.000Z",
-   "post": "2026-12-31T03:25:00.000Z",
-   "checked": "2026-12-31T02:38:03.794Z",
+   "post": "2026-12-31T03:24:00.000Z",
+   "checked": "2026-12-31T07:19:05.433Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2026-12-30/#race-10",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   }
  ]
 }
