@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2026-12-31](days/2026-12-31.md) · [2026-12-30](days/2026-12-30.md)
-Forecast feed checked 2026-12-31T10:46:29.759Z UTC · 10/10 track cards · 94 races read.
+Forecast feed checked 2026-12-31T18:41:56.851Z UTC · 4/4 track cards · 39 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -8,7 +8,7 @@ Public cards only. TwinSpires availability unconfirmed.
 
 A original · C longshots only. Prices are pre-race quotes. Form signals are experimental. No qualifying horse means no action. Short C lists skip both box strategies.
 
-499 snapshots · 1 C passes · 471 C boxes available.
+499 snapshots · 1 C passes · 470 C boxes available.
 
 All uses each model’s closed tickets. AC includes only full tickets on identical races for each strategy. Accuracy requires a confirmed start. Open tickets are omitted from net. Partial refunds count only in all.
 
@@ -32,9 +32,9 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 |all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$54.00|472|
 |all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$54.00|472|
 |all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$180.00|451|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$216.00|423|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$216.00|422|
 |all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$108.00|472|
-|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$96.00|451|
+|all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$96.00|450|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win $6|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
 |AC|Win/place $3 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
@@ -48,7 +48,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 #### Model C research checks
 
-481 of 481 boards have frozen checks. 258 of 481 eligible first picks differ from prices alone. 125 have equal leading prices.
+481 of 481 boards have frozen checks. 256 of 481 eligible first picks differ from prices alone. 123 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
