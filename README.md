@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2027-01-01](days/2027-01-01.md) · [2026-12-31](days/2026-12-31.md)
-Forecast feed checked 2027-01-01T16:45:04.479Z UTC · 46/46 track cards · 421 races read.
+Forecast feed checked 2027-01-01T19:01:42.623Z UTC · 7/7 track cards · 65 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -31,8 +31,8 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 |all|Win/place $3 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$60.00|536|
 |all|WPS $2 each|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$60.00|536|
 |all|WPS $2 each|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$60.00|536|
-|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$198.00|513|
-|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$234.00|481|
+|all|Box 6 × $1|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$204.00|512|
+|all|Box 6 × $1|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$240.00|480|
 |all|WPS + box $12|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$120.00|536|
 |all|WPS + box $12|C|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$108.00|511|
 |AC|Win $6|A|0|0|0|$0.00|$0.00|$0.00|—|$0.00|$0.00|$0.00|0|
@@ -48,7 +48,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 #### Model C research checks
 
-546 of 546 boards have frozen checks. 288 of 546 eligible first picks differ from prices alone. 137 have equal leading prices.
+546 of 546 boards have frozen checks. 289 of 546 eligible first picks differ from prices alone. 136 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
@@ -71,9 +71,9 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 |A|5–<6|1|0/0|$0.00|$0.00|$0.00|—|
 |C|5–<6|2|0/0|$0.00|$0.00|$0.00|—|
 |C|6–<10|334|0/0|$0.00|$0.00|$0.00|—|
-|C|10–<20|161|0/0|$0.00|$0.00|$0.00|—|
+|C|10–<20|162|0/0|$0.00|$0.00|$0.00|—|
 |C|20–<30|40|0/0|$0.00|$0.00|$0.00|—|
-|C|30–<50|9|0/0|$0.00|$0.00|$0.00|—|
+|C|30–<50|8|0/0|$0.00|$0.00|$0.00|—|
 
 ### other
 
@@ -269,8 +269,8 @@ A first-pick Brier score on 0 unchanged scored races · A — · normalized mark
 |[2027-01-01](days/2027-01-01.md)|Win $6|0|$390.00|$0.00|$0.00|$0.00|—|Pending|
 |[2027-01-01](days/2027-01-01.md)|Win/place $3 each|0|$390.00|$0.00|$0.00|$0.00|—|Pending|
 |[2027-01-01](days/2027-01-01.md)|WPS $2 each|0|$390.00|$0.00|$0.00|$0.00|—|Pending|
-|[2027-01-01](days/2027-01-01.md)|Box 6 × $1|0|$390.00|$0.00|$0.00|$0.00|—|Pending|
-|[2027-01-01](days/2027-01-01.md)|WPS + box $12|0|$780.00|$0.00|$0.00|$0.00|—|Pending|
+|[2027-01-01](days/2027-01-01.md)|Box 6 × $1|0|$384.00|$0.00|$0.00|$0.00|—|Pending|
+|[2027-01-01](days/2027-01-01.md)|WPS + box $12|0|$774.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-31](days/2026-12-31.md)|Win $6|0|$228.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-31](days/2026-12-31.md)|Win/place $3 each|0|$228.00|$0.00|$0.00|$0.00|—|Pending|
 |[2026-12-31](days/2026-12-31.md)|WPS $2 each|0|$228.00|$0.00|$0.00|$0.00|—|Pending|
@@ -339,8 +339,8 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 |Win $6|14|2|2|$84.00|$61.20|$78.00|−$22.80|-27.14%|$3642.00|$0.00|$42.00|7|
 |Win/place $3 each|14|5|2|$84.00|$63.90|$78.00|−$20.10|-23.93%|$3642.00|$0.00|$27.90|7|
 |WPS $2 each|14|9|3|$84.00|$65.24|$78.00|−$18.76|-22.33%|$3642.00|$0.00|$21.40|4|
-|Box 6 × $1|11|1|1|$66.00|$34.50|$258.00|−$31.50|-47.73%|$3480.00|$0.00|$48.00|8|
-|WPS + box $12|14|9|4|$150.00|$99.74|$336.00|−$50.26|-33.51%|$7122.00|$0.00|$55.40|4|
+|Box 6 × $1|11|1|1|$66.00|$34.50|$264.00|−$31.50|-47.73%|$3474.00|$0.00|$48.00|8|
+|WPS + box $12|14|9|4|$150.00|$99.74|$342.00|−$50.26|-33.51%|$7116.00|$0.00|$55.40|4|
 
 ### Matched full tickets · 11
 
@@ -359,8 +359,8 @@ Separate scenarios using the same first pick and top three. Do not add rows. Box
 |Belmont Park · Win $6|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$282.00|$0.00|$24.00|4|
 |Belmont Park · Win/place $3 each|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$282.00|$0.00|$24.00|4|
 |Belmont Park · WPS $2 each|4|1|0|$24.00|$2.34|$0.00|−$21.66|-90.25%|$282.00|$0.00|$21.66|4|
-|Belmont Park · Box 6 × $1|4|0|0|$24.00|$0.00|$0.00|−$24.00|-100.00%|$282.00|$0.00|$24.00|4|
-|Belmont Park · WPS + box $12|4|1|0|$48.00|$2.34|$0.00|−$45.66|-95.13%|$564.00|$0.00|$45.66|4|
+|Belmont Park · Box 6 × $1|4|0|0|$24.00|$0.00|$6.00|−$24.00|-100.00%|$276.00|$0.00|$24.00|4|
+|Belmont Park · WPS + box $12|4|1|0|$48.00|$2.34|$6.00|−$45.66|-95.13%|$558.00|$0.00|$45.66|4|
 |Delta Downs · Win $6|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$318.00|$0.00|$0.00|0|
 |Delta Downs · Win/place $3 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$318.00|$0.00|$0.00|0|
 |Delta Downs · WPS $2 each|0|0|0|$0.00|$0.00|$6.00|$0.00|—|$318.00|$0.00|$0.00|0|
