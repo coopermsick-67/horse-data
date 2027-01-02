@@ -3,24 +3,24 @@
  "stats": {
   "total": 65,
   "forecast": 65,
-  "scored": 0,
-  "win": 0,
-  "place": 0,
-  "show": 0,
-  "pair": 0,
+  "scored": 2,
+  "win": 2,
+  "place": 2,
+  "show": 2,
+  "pair": 1,
   "exact": 0,
   "box": 0,
-  "covered": 0,
-  "hits": 0
+  "covered": 2,
+  "hits": 3
  },
  "trial": {
   "all": {
    "A": {
     "stats": {
-     "n": 0,
-     "win": 0,
-     "place": 0,
-     "show": 0
+     "n": 2,
+     "win": 2,
+     "place": 2,
+     "show": 2
     },
     "win": {
      "stake": 0,
@@ -92,33 +92,33 @@
      "withoutLargest": 0
     },
     "box": {
-     "stake": 0,
+     "stake": 1200,
      "gross": 0,
      "refund": 4800,
-     "pending": 34200,
+     "pending": 33000,
      "off": 0,
      "hit": 0,
-     "settled": 0,
-     "net": 0,
-     "roi": null,
-     "verdict": "No action",
-     "count": 0,
-     "full": 0,
+     "settled": 2,
+     "net": -1200,
+     "roi": -100,
+     "verdict": "Loss",
+     "count": 2,
+     "full": 2,
      "partial": 0,
      "hits": 0,
      "profitable": 0,
-     "drawdown": 0,
-     "longest": 0,
+     "drawdown": 1200,
+     "longest": 2,
      "nextReview": 500,
      "eligible": 65,
-     "open": 57,
-     "withoutLargest": 0
+     "open": 55,
+     "withoutLargest": -1200
     },
     "combined": {
      "stake": 0,
      "gross": 0,
      "refund": 4800,
-     "pending": 70800,
+     "pending": 69600,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -140,10 +140,10 @@
    },
    "C": {
     "stats": {
-     "n": 0,
+     "n": 2,
      "win": 0,
      "place": 0,
-     "show": 0
+     "show": 1
     },
     "win": {
      "stake": 0,
@@ -215,33 +215,33 @@
      "withoutLargest": 0
     },
     "box": {
-     "stake": 0,
+     "stake": 1200,
      "gross": 0,
      "refund": 5400,
-     "pending": 32400,
+     "pending": 31200,
      "off": 0,
      "hit": 0,
-     "settled": 0,
-     "net": 0,
-     "roi": null,
-     "verdict": "No action",
-     "count": 0,
-     "full": 0,
+     "settled": 2,
+     "net": -1200,
+     "roi": -100,
+     "verdict": "Loss",
+     "count": 2,
+     "full": 2,
      "partial": 0,
      "hits": 0,
      "profitable": 0,
-     "drawdown": 0,
-     "longest": 0,
+     "drawdown": 1200,
+     "longest": 2,
      "nextReview": 500,
      "eligible": 63,
-     "open": 54,
-     "withoutLargest": 0
+     "open": 52,
+     "withoutLargest": -1200
     },
     "combined": {
      "stake": 0,
      "gross": 0,
      "refund": 2400,
-     "pending": 69000,
+     "pending": 67800,
      "off": 0,
      "hit": 0,
      "settled": 0,
@@ -265,10 +265,10 @@
   "AC": {
    "A": {
     "stats": {
-     "n": 0,
-     "win": 0,
-     "place": 0,
-     "show": 0
+     "n": 2,
+     "win": 2,
+     "place": 2,
+     "show": 2
     },
     "win": {
      "stake": 0,
@@ -340,27 +340,27 @@
      "withoutLargest": 0
     },
     "box": {
-     "stake": 0,
+     "stake": 1200,
      "gross": 0,
      "refund": 0,
      "pending": 0,
      "off": 0,
      "hit": 0,
-     "settled": 0,
-     "net": 0,
-     "roi": null,
-     "verdict": "No action",
-     "count": 0,
-     "full": 0,
+     "settled": 2,
+     "net": -1200,
+     "roi": -100,
+     "verdict": "Loss",
+     "count": 2,
+     "full": 2,
      "partial": 0,
      "hits": 0,
      "profitable": 0,
-     "drawdown": 0,
-     "longest": 0,
+     "drawdown": 1200,
+     "longest": 2,
      "nextReview": 500,
-     "eligible": 0,
+     "eligible": 2,
      "open": 0,
-     "withoutLargest": 0
+     "withoutLargest": -1200
     },
     "combined": {
      "stake": 0,
@@ -388,10 +388,10 @@
    },
    "C": {
     "stats": {
-     "n": 0,
+     "n": 2,
      "win": 0,
      "place": 0,
-     "show": 0
+     "show": 1
     },
     "win": {
      "stake": 0,
@@ -463,27 +463,27 @@
      "withoutLargest": 0
     },
     "box": {
-     "stake": 0,
+     "stake": 1200,
      "gross": 0,
      "refund": 0,
      "pending": 0,
      "off": 0,
      "hit": 0,
-     "settled": 0,
-     "net": 0,
-     "roi": null,
-     "verdict": "No action",
-     "count": 0,
-     "full": 0,
+     "settled": 2,
+     "net": -1200,
+     "roi": -100,
+     "verdict": "Loss",
+     "count": 2,
+     "full": 2,
      "partial": 0,
      "hits": 0,
      "profitable": 0,
-     "drawdown": 0,
-     "longest": 0,
+     "drawdown": 1200,
+     "longest": 2,
      "nextReview": 500,
-     "eligible": 0,
+     "eligible": 2,
      "open": 0,
-     "withoutLargest": 0
+     "withoutLargest": -1200
     },
     "combined": {
      "stake": 0,
@@ -647,44 +647,44 @@
     },
     "box": {
      "C": {
-      "n": 0,
+      "n": 2,
       "hits": 0,
-      "net": 0,
-      "risk": 0,
-      "roi": null,
-      "exLargest": 0,
-      "omitLow": null,
-      "omitHigh": null
+      "net": -1200,
+      "risk": 1200,
+      "roi": -100,
+      "exLargest": -1200,
+      "omitLow": -600,
+      "omitHigh": -600
      },
      "price": {
-      "n": 0,
+      "n": 2,
       "hits": 0,
-      "net": 0,
-      "risk": 0,
-      "roi": null,
-      "exLargest": 0,
-      "omitLow": null,
-      "omitHigh": null
+      "net": -1200,
+      "risk": 1200,
+      "roi": -100,
+      "exLargest": -1200,
+      "omitLow": -600,
+      "omitHigh": -600
      },
      "tie": {
-      "n": 0,
+      "n": 2,
       "hits": 0,
-      "net": 0,
-      "risk": 0,
-      "roi": null,
-      "exLargest": 0,
-      "omitLow": null,
-      "omitHigh": null
+      "net": -1200,
+      "risk": 1200,
+      "roi": -100,
+      "exLargest": -1200,
+      "omitLow": -600,
+      "omitHigh": -600
      },
      "reverse": {
-      "n": 0,
+      "n": 2,
       "hits": 0,
-      "net": 0,
-      "risk": 0,
-      "roi": null,
-      "exLargest": 0,
-      "omitLow": null,
-      "omitHigh": null
+      "net": -1200,
+      "risk": 1200,
+      "roi": -100,
+      "exLargest": -1200,
+      "omitLow": -600,
+      "omitHigh": -600
      }
     },
     "combined": {
@@ -773,9 +773,9 @@
     }
    },
    "calibration": {
-    "n": 0,
-    "A": null,
-    "market": null
+    "n": 2,
+    "A": 0.54221048893125,
+    "market": 0.5422104960701527
    }
   }
  },
@@ -845,39 +845,39 @@
    "nextReview": 500
   },
   "box": {
-   "stake": 0,
+   "stake": 1200,
    "gross": 0,
    "refund": 4800,
-   "pending": 34200,
+   "pending": 33000,
    "off": 0,
    "hit": 0,
-   "settled": 0,
-   "net": 0,
-   "roi": null,
+   "settled": 2,
+   "net": -1200,
+   "roi": -100,
    "verdict": "Pending",
-   "count": 0,
-   "full": 0,
+   "count": 2,
+   "full": 2,
    "partial": 0,
    "hits": 0,
    "profitable": 0,
-   "drawdown": 0,
-   "longest": 0,
+   "drawdown": 1200,
+   "longest": 2,
    "nextReview": 500
   },
   "combined": {
-   "stake": 0,
+   "stake": 1200,
    "gross": 0,
    "refund": 7200,
-   "pending": 70800,
+   "pending": 69600,
    "off": 0,
    "hit": 0,
-   "settled": 0,
-   "net": 0,
-   "roi": null,
+   "settled": 2,
+   "net": -1200,
+   "roi": -100,
    "verdict": "Pending",
    "count": 0,
    "full": 0,
-   "partial": 0,
+   "partial": 2,
    "hits": 0,
    "profitable": 0,
    "drawdown": 0,
@@ -1465,7 +1465,7 @@
    ],
    "firstPost": "2027-01-01T16:40:00.000Z",
    "post": "2027-01-01T16:40:00.000Z",
-   "checked": "2027-01-02T00:56:01.703Z",
+   "checked": "2027-01-02T03:26:25.304Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-1",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -1963,7 +1963,7 @@
    ],
    "firstPost": "2027-01-01T17:10:00.000Z",
    "post": "2027-01-01T17:10:00.000Z",
-   "checked": "2027-01-02T00:56:01.704Z",
+   "checked": "2027-01-02T03:26:25.304Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-2",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -2459,7 +2459,7 @@
    ],
    "firstPost": "2027-01-01T17:20:00.000Z",
    "post": "2027-01-01T17:20:00.000Z",
-   "checked": "2027-01-02T00:56:02.257Z",
+   "checked": "2027-01-02T03:26:25.874Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-1",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -2878,7 +2878,7 @@
    ],
    "firstPost": "2027-01-01T17:33:00.000Z",
    "post": "2027-01-01T17:33:00.000Z",
-   "checked": "2027-01-02T00:56:02.838Z",
+   "checked": "2027-01-02T03:26:26.500Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -3379,7 +3379,7 @@
    ],
    "firstPost": "2027-01-01T17:39:00.000Z",
    "post": "2027-01-01T17:38:00.000Z",
-   "checked": "2027-01-02T00:56:01.704Z",
+   "checked": "2027-01-02T03:26:25.304Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-3",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -4152,7 +4152,7 @@
    ],
    "firstPost": "2027-01-01T17:49:00.000Z",
    "post": "2027-01-01T17:48:00.000Z",
-   "checked": "2027-01-02T00:56:02.257Z",
+   "checked": "2027-01-02T03:26:25.874Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-2",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -4571,7 +4571,7 @@
    ],
    "firstPost": "2027-01-01T18:03:00.000Z",
    "post": "2027-01-01T18:02:00.000Z",
-   "checked": "2027-01-02T00:56:02.839Z",
+   "checked": "2027-01-02T03:26:26.500Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -5220,7 +5220,7 @@
    ],
    "firstPost": "2027-01-01T18:08:00.000Z",
    "post": "2027-01-01T18:07:00.000Z",
-   "checked": "2027-01-02T00:56:01.704Z",
+   "checked": "2027-01-02T03:26:25.304Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-4",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -6079,7 +6079,7 @@
    ],
    "firstPost": "2027-01-01T18:18:00.000Z",
    "post": "2027-01-01T18:17:00.000Z",
-   "checked": "2027-01-02T00:56:02.258Z",
+   "checked": "2027-01-02T03:26:25.875Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-3",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -6580,7 +6580,7 @@
    ],
    "firstPost": "2027-01-01T18:30:00.000Z",
    "post": "2027-01-01T18:30:00.000Z",
-   "checked": "2027-01-02T00:56:03.412Z",
+   "checked": "2027-01-02T03:26:27.127Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -7122,7 +7122,7 @@
    ],
    "firstPost": "2027-01-01T18:34:00.000Z",
    "post": "2027-01-01T18:33:00.000Z",
-   "checked": "2027-01-02T00:56:02.839Z",
+   "checked": "2027-01-02T03:26:26.500Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-3",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -7799,7 +7799,7 @@
    ],
    "firstPost": "2027-01-01T18:38:00.000Z",
    "post": "2027-01-01T18:37:00.000Z",
-   "checked": "2027-01-02T00:56:01.704Z",
+   "checked": "2027-01-02T03:26:25.305Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-5",
    "surface": "synthetic",
    "reason": "Field changed after forecast",
@@ -8259,7 +8259,7 @@
    ],
    "firstPost": "2027-01-01T18:47:00.000Z",
    "post": "2027-01-01T18:46:00.000Z",
-   "checked": "2027-01-02T00:56:02.258Z",
+   "checked": "2027-01-02T03:26:25.875Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-4",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -8928,7 +8928,7 @@
    ],
    "firstPost": "2027-01-01T18:58:00.000Z",
    "post": "2027-01-01T18:58:00.000Z",
-   "checked": "2027-01-02T00:56:03.413Z",
+   "checked": "2027-01-02T03:26:27.127Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-2",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 1A",
@@ -9511,7 +9511,7 @@
    ],
    "firstPost": "2027-01-01T19:04:00.000Z",
    "post": "2027-01-01T19:03:00.000Z",
-   "checked": "2027-01-02T00:56:02.839Z",
+   "checked": "2027-01-02T03:26:26.501Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-4",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -10511,7 +10511,7 @@
    ],
    "firstPost": "2027-01-01T19:08:00.000Z",
    "post": "2027-01-01T19:07:00.000Z",
-   "checked": "2027-01-02T00:56:01.704Z",
+   "checked": "2027-01-02T03:26:25.305Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-6",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -11070,7 +11070,7 @@
    ],
    "firstPost": "2027-01-01T19:17:00.000Z",
    "post": "2027-01-01T19:16:00.000Z",
-   "checked": "2027-01-02T00:56:02.258Z",
+   "checked": "2027-01-02T03:26:25.875Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-5",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -11571,7 +11571,7 @@
    ],
    "firstPost": "2027-01-01T19:28:00.000Z",
    "post": "2027-01-01T19:27:00.000Z",
-   "checked": "2027-01-02T00:56:03.413Z",
+   "checked": "2027-01-02T03:26:27.128Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-3",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -12113,7 +12113,7 @@
    ],
    "firstPost": "2027-01-01T19:33:00.000Z",
    "post": "2027-01-01T19:32:00.000Z",
-   "checked": "2027-01-02T00:56:02.839Z",
+   "checked": "2027-01-02T03:26:26.501Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-5",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -12566,7 +12566,7 @@
    ],
    "firstPost": "2027-01-01T19:35:00.000Z",
    "post": "2027-01-01T19:35:00.000Z",
-   "checked": "2027-01-02T00:56:03.975Z",
+   "checked": "2027-01-02T03:26:27.604Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-1",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -13108,7 +13108,7 @@
    ],
    "firstPost": "2027-01-01T19:38:00.000Z",
    "post": "2027-01-01T19:37:00.000Z",
-   "checked": "2027-01-02T00:56:01.705Z",
+   "checked": "2027-01-02T03:26:25.305Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-7",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -14507,7 +14507,7 @@
    ],
    "firstPost": "2027-01-01T19:47:00.000Z",
    "post": "2027-01-01T19:46:00.000Z",
-   "checked": "2027-01-02T00:56:02.258Z",
+   "checked": "2027-01-02T03:26:25.875Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-6",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -15055,7 +15055,7 @@
    ],
    "firstPost": "2027-01-01T19:58:00.000Z",
    "post": "2027-01-01T19:57:00.000Z",
-   "checked": "2027-01-02T00:56:03.413Z",
+   "checked": "2027-01-02T03:26:27.128Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-4",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -15504,7 +15504,7 @@
    ],
    "firstPost": "2027-01-01T20:03:00.000Z",
    "post": "2027-01-01T20:02:00.000Z",
-   "checked": "2027-01-02T00:56:02.839Z",
+   "checked": "2027-01-02T03:26:26.501Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -16370,11 +16370,37 @@
       }
      },
      "at": "2027-01-02T00:56:03.975Z"
+    },
+    {
+     "finish": [
+      "3",
+      "7",
+      "6"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        5895
+       ],
+       "order": [
+        "3",
+        "7",
+        "6"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:27.605Z"
     }
    ],
    "firstPost": "2027-01-01T20:05:00.000Z",
    "post": "2027-01-01T20:05:00.000Z",
-   "checked": "2027-01-02T00:56:03.975Z",
+   "checked": "2027-01-02T03:26:27.605Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-2",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -17574,7 +17600,7 @@
    ],
    "firstPost": "2027-01-01T20:09:00.000Z",
    "post": "2027-01-01T20:08:00.000Z",
-   "checked": "2027-01-02T00:56:01.705Z",
+   "checked": "2027-01-02T03:26:25.306Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-8",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13",
@@ -18812,7 +18838,7 @@
    ],
    "firstPost": "2027-01-01T20:18:00.000Z",
    "post": "2027-01-01T20:17:00.000Z",
-   "checked": "2027-01-02T00:56:02.258Z",
+   "checked": "2027-01-02T03:26:25.876Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-7",
    "surface": "turf",
    "reason": "Field changed after forecast",
@@ -19471,7 +19497,7 @@
    ],
    "firstPost": "2027-01-01T20:28:00.000Z",
    "post": "2027-01-01T20:27:00.000Z",
-   "checked": "2027-01-02T00:56:03.413Z",
+   "checked": "2027-01-02T03:26:27.128Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-5",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13, 14",
@@ -20062,7 +20088,7 @@
    ],
    "firstPost": "2027-01-01T20:33:00.000Z",
    "post": "2027-01-01T20:32:00.000Z",
-   "checked": "2027-01-02T00:56:02.839Z",
+   "checked": "2027-01-02T03:26:26.501Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-7",
    "surface": "turf",
    "note": "Also eligible or main-track only · 11, 12, 13, 14",
@@ -20558,8 +20584,8 @@
     }
    ],
    "firstPost": "2027-01-01T20:35:00.000Z",
-   "post": "2027-01-01T20:34:00.000Z",
-   "checked": "2027-01-02T00:56:03.975Z",
+   "post": "2027-01-01T20:35:00.000Z",
+   "checked": "2027-01-02T03:26:27.605Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-3",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -21101,7 +21127,7 @@
    ],
    "firstPost": "2027-01-01T20:40:00.000Z",
    "post": "2027-01-01T20:39:00.000Z",
-   "checked": "2027-01-02T00:56:01.705Z",
+   "checked": "2027-01-02T03:26:25.306Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-9",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -22213,7 +22239,7 @@
    ],
    "firstPost": "2027-01-01T20:49:00.000Z",
    "post": "2027-01-01T20:48:00.000Z",
-   "checked": "2027-01-02T00:56:02.259Z",
+   "checked": "2027-01-02T03:26:25.876Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-8",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -22867,7 +22893,7 @@
    ],
    "firstPost": "2027-01-01T20:58:00.000Z",
    "post": "2027-01-01T20:57:00.000Z",
-   "checked": "2027-01-02T00:56:03.413Z",
+   "checked": "2027-01-02T03:26:27.129Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-6",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -23389,7 +23415,7 @@
    ],
    "firstPost": "2027-01-01T21:03:00.000Z",
    "post": "2027-01-01T21:02:00.000Z",
-   "checked": "2027-01-02T00:56:02.840Z",
+   "checked": "2027-01-02T03:26:26.501Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-8",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -23849,7 +23875,7 @@
    ],
    "firstPost": "2027-01-01T21:05:00.000Z",
    "post": "2027-01-01T21:05:00.000Z",
-   "checked": "2027-01-02T00:56:03.975Z",
+   "checked": "2027-01-02T03:26:27.605Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-4",
    "surface": "dirt",
    "reason": "Starter count changed",
@@ -24430,7 +24456,7 @@
    ],
    "firstPost": "2027-01-01T21:10:00.000Z",
    "post": "2027-01-01T21:09:00.000Z",
-   "checked": "2027-01-02T00:56:01.705Z",
+   "checked": "2027-01-02T03:26:25.306Z",
    "url": "https://turfarchive.com/tracks/belmont-park/2027-01-01/#race-10",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -25790,7 +25816,7 @@
    ],
    "firstPost": "2027-01-01T21:19:00.000Z",
    "post": "2027-01-01T21:18:00.000Z",
-   "checked": "2027-01-02T00:56:02.259Z",
+   "checked": "2027-01-02T03:26:25.876Z",
    "url": "https://turfarchive.com/tracks/gulfstream-park/2027-01-01/#race-9",
    "surface": "turf",
    "reason": "Field changed after forecast",
@@ -26418,7 +26444,7 @@
    ],
    "firstPost": "2027-01-01T21:28:00.000Z",
    "post": "2027-01-01T21:27:00.000Z",
-   "checked": "2027-01-02T00:56:03.413Z",
+   "checked": "2027-01-02T03:26:27.129Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-7",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -27661,7 +27687,7 @@
    ],
    "firstPost": "2027-01-01T21:40:00.000Z",
    "post": "2027-01-01T21:33:00.000Z",
-   "checked": "2027-01-02T00:56:02.840Z",
+   "checked": "2027-01-02T03:26:26.502Z",
    "url": "https://turfarchive.com/tracks/tampa-bay-downs/2027-01-01/#race-9",
    "surface": "turf",
    "note": "Also eligible or main-track only · 14",
@@ -28285,8 +28311,8 @@
     }
    ],
    "firstPost": "2027-01-01T21:35:00.000Z",
-   "post": "2027-01-01T21:34:00.000Z",
-   "checked": "2027-01-02T00:56:03.976Z",
+   "post": "2027-01-01T21:35:00.000Z",
+   "checked": "2027-01-02T03:26:27.606Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-5",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -28875,7 +28901,7 @@
    ],
    "firstPost": "2027-01-01T21:58:00.000Z",
    "post": "2027-01-01T21:59:00.000Z",
-   "checked": "2027-01-02T00:56:03.414Z",
+   "checked": "2027-01-02T03:26:27.129Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-8",
    "surface": "dirt",
    "reason": "Field changed after forecast",
@@ -29290,7 +29316,7 @@
    ],
    "firstPost": "2027-01-01T22:05:00.000Z",
    "post": "2027-01-01T22:05:00.000Z",
-   "checked": "2027-01-02T00:56:03.976Z",
+   "checked": "2027-01-02T03:26:27.606Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-6",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -29912,7 +29938,7 @@
    ],
    "firstPost": "2027-01-01T22:26:00.000Z",
    "post": "2027-01-01T22:29:00.000Z",
-   "checked": "2027-01-02T00:56:03.414Z",
+   "checked": "2027-01-02T03:26:27.129Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-9",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13",
@@ -30401,8 +30427,8 @@
     }
    ],
    "firstPost": "2027-01-01T22:35:00.000Z",
-   "post": "2027-01-01T22:37:00.000Z",
-   "checked": "2027-01-02T00:56:03.976Z",
+   "post": "2027-01-01T22:35:00.000Z",
+   "checked": "2027-01-02T03:26:27.606Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-7",
    "surface": "turf",
    "reason": "Horse identity mismatch",
@@ -31005,7 +31031,7 @@
    ],
    "firstPost": "2027-01-01T22:55:00.000Z",
    "post": "2027-01-01T22:55:00.000Z",
-   "checked": "2027-01-02T00:56:01.127Z",
+   "checked": "2027-01-02T03:26:28.089Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-1",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14",
@@ -32036,7 +32062,7 @@
    ],
    "firstPost": "2027-01-01T22:54:00.000Z",
    "post": "2027-01-01T22:58:00.000Z",
-   "checked": "2027-01-02T00:56:03.414Z",
+   "checked": "2027-01-02T03:26:27.129Z",
    "url": "https://turfarchive.com/tracks/oaklawn-park/2027-01-01/#race-10",
    "surface": "dirt",
    "note": "Also eligible or main-track only · 13",
@@ -32490,8 +32516,8 @@
     }
    ],
    "firstPost": "2027-01-01T23:05:00.000Z",
-   "post": "2027-01-01T23:07:00.000Z",
-   "checked": "2027-01-02T00:56:03.976Z",
+   "post": "2027-01-01T23:05:00.000Z",
+   "checked": "2027-01-02T03:26:27.606Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-8",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -33518,7 +33544,7 @@
    ],
    "firstPost": "2027-01-01T23:25:00.000Z",
    "post": "2027-01-01T23:25:00.000Z",
-   "checked": "2027-01-02T00:56:01.127Z",
+   "checked": "2027-01-02T03:26:28.090Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-2",
    "surface": "synthetic",
    "reason": "Horse identity mismatch",
@@ -34499,11 +34525,37 @@
       }
      },
      "at": "2027-01-02T00:56:03.976Z"
+    },
+    {
+     "finish": [
+      "10",
+      "4",
+      "2"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        11740
+       ],
+       "order": [
+        "10",
+        "4",
+        "2"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:27.606Z"
     }
    ],
    "firstPost": "2027-01-01T23:35:00.000Z",
-   "post": "2027-01-01T23:38:00.000Z",
-   "checked": "2027-01-02T00:56:03.976Z",
+   "post": "2027-01-01T23:35:00.000Z",
+   "checked": "2027-01-02T03:26:27.606Z",
    "url": "https://turfarchive.com/tracks/fair-grounds/2027-01-01/#race-9",
    "surface": "dirt",
    "reason": "Horse identity mismatch",
@@ -35602,7 +35654,7 @@
    ],
    "firstPost": "2027-01-01T23:55:00.000Z",
    "post": "2027-01-01T23:55:00.000Z",
-   "checked": "2027-01-02T00:56:01.128Z",
+   "checked": "2027-01-02T03:26:28.090Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-3",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13",
@@ -36096,11 +36148,39 @@
       }
      },
      "at": "2027-01-02T00:56:01.128Z"
+    },
+    {
+     "finish": [
+      "4",
+      "7",
+      "9"
+     ],
+     "scratches": [
+      "5"
+     ],
+     "starters": 8,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        44930
+       ],
+       "order": [
+        "4",
+        "7",
+        "9"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:28.090Z"
     }
    ],
    "firstPost": "2027-01-02T00:25:00.000Z",
    "post": "2027-01-02T00:27:00.000Z",
-   "checked": "2027-01-02T00:56:01.128Z",
+   "checked": "2027-01-02T03:26:28.090Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-4",
    "surface": "synthetic",
    "reason": "Field changed after forecast",
@@ -36470,15 +36550,42 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "6",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        2800
+       ],
+       "order": [
+        "4",
+        "6",
+        "5"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:24.596Z"
+    }
+   ],
    "firstPost": "2027-01-02T00:30:00.000Z",
    "post": "2027-01-02T00:30:00.000Z",
-   "checked": "2027-01-02T00:56:00.473Z",
+   "checked": "2027-01-02T03:26:24.596Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-1",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -37546,16 +37653,48 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "3",
+      "2"
+     ],
+     "scratches": [
+      "6",
+      "11",
+      "13",
+      "14"
+     ],
+     "starters": 10,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        4220
+       ],
+       "order": [
+        "4",
+        "3",
+        "2"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:28.091Z"
+    }
+   ],
    "firstPost": "2027-01-02T00:55:00.000Z",
    "post": "2027-01-02T00:55:00.000Z",
-   "checked": "2027-01-02T00:56:01.128Z",
+   "checked": "2027-01-02T03:26:28.091Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-5",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14",
-   "reason": "",
+   "reason": "Field changed after forecast",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -37882,15 +38021,42 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "6",
+      "3",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        2310
+       ],
+       "order": [
+        "6",
+        "3",
+        "1"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:24.597Z"
+    }
+   ],
    "firstPost": "2027-01-02T00:57:00.000Z",
    "post": "2027-01-02T00:57:00.000Z",
-   "checked": "2027-01-02T00:56:00.474Z",
+   "checked": "2027-01-02T03:26:24.597Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-2",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Pending",
+   "state": "Review",
    "blocked": false,
    "closed": true
   },
@@ -38683,17 +38849,45 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "7",
+      "1",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 8,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        4460
+       ],
+       "order": [
+        "7",
+        "1",
+        "8"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:24.598Z"
+    }
+   ],
    "firstPost": "2027-01-02T01:24:00.000Z",
    "post": "2027-01-02T01:24:00.000Z",
-   "checked": "2027-01-02T00:56:00.474Z",
+   "checked": "2027-01-02T03:26:24.598Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-3",
    "surface": "turf",
    "note": "Also eligible or main-track only · 9, 10",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"turfway-park\",6]",
@@ -39894,16 +40088,48 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "5",
+      "4"
+     ],
+     "scratches": [
+      "3",
+      "6",
+      "7"
+     ],
+     "starters": 7,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        1388
+       ],
+       "order": [
+        "9",
+        "5",
+        "4"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:28.091Z"
+    }
+   ],
    "firstPost": "2027-01-02T01:25:00.000Z",
-   "post": "2027-01-02T01:25:00.000Z",
-   "checked": "2027-01-02T00:56:01.128Z",
+   "post": "2027-01-02T01:24:00.000Z",
+   "checked": "2027-01-02T03:26:28.091Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-6",
    "surface": "synthetic",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"sam-houston\",4]",
@@ -40616,16 +40842,44 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "1"
+     ],
+     "scratches": [],
+     "starters": 6,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        1235
+       ],
+       "order": [
+        "3",
+        "2",
+        "1"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:24.598Z"
+    }
+   ],
    "firstPost": "2027-01-02T01:51:00.000Z",
    "post": "2027-01-02T01:51:00.000Z",
-   "checked": "2027-01-02T00:56:00.479Z",
+   "checked": "2027-01-02T03:26:24.598Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-4",
    "surface": "dirt",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"turfway-park\",7]",
@@ -42185,17 +42439,49 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "2",
+      "1",
+      "8"
+     ],
+     "scratches": [
+      "3",
+      "13",
+      "14"
+     ],
+     "starters": 11,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        98681
+       ],
+       "order": [
+        "2",
+        "1",
+        "8"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:28.092Z"
+    }
+   ],
    "firstPost": "2027-01-02T01:55:00.000Z",
-   "post": "2027-01-02T01:55:00.000Z",
-   "checked": "2027-01-02T00:56:01.129Z",
+   "post": "2027-01-02T01:54:00.000Z",
+   "checked": "2027-01-02T03:26:28.092Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-7",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13, 14",
-   "reason": "",
+   "reason": "Horse identity mismatch",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"sam-houston\",5]",
@@ -42908,16 +43194,58 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "5"
+     ],
+     "scratches": [],
+     "starters": 7,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        710
+       ],
+       "order": [
+        "3",
+        "2",
+        "5"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:24.598Z"
+    }
+   ],
    "firstPost": "2027-01-02T02:18:00.000Z",
    "post": "2027-01-02T02:18:00.000Z",
-   "checked": "2027-01-02T00:56:00.558Z",
+   "checked": "2027-01-02T03:26:24.598Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-5",
    "surface": "dirt",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 2,
+    "pair": true,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": true,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"turfway-park\",8]",
@@ -43782,16 +44110,58 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "3",
+      "2",
+      "7"
+     ],
+     "scratches": [],
+     "starters": 9,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        22081
+       ],
+       "order": [
+        "3",
+        "2",
+        "7"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:28.092Z"
+    }
+   ],
    "firstPost": "2027-01-02T02:25:00.000Z",
-   "post": "2027-01-02T02:25:00.000Z",
-   "checked": "2027-01-02T00:56:01.131Z",
+   "post": "2027-01-02T02:24:00.000Z",
+   "checked": "2027-01-02T03:26:28.092Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-8",
    "surface": "synthetic",
    "reason": "",
-   "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "score": {
+    "win": true,
+    "place": true,
+    "show": true,
+    "covered": true,
+    "hits": 1,
+    "pair": false,
+    "box": false,
+    "exact": false,
+    "wps": {
+     "win": true,
+     "place": true,
+     "show": true
+    }
+   },
+   "state": "Scored",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"sam-houston\",6]",
@@ -44582,17 +44952,45 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "4",
+      "7",
+      "8"
+     ],
+     "scratches": [],
+     "starters": 3,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        1015
+       ],
+       "order": [
+        "4",
+        "7",
+        "8"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:24.599Z"
+    }
+   ],
    "firstPost": "2027-01-02T02:45:00.000Z",
    "post": "2027-01-02T02:45:00.000Z",
-   "checked": "2027-01-02T00:56:00.558Z",
+   "checked": "2027-01-02T03:26:24.599Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-6",
    "surface": "turf",
    "note": "Also eligible or main-track only · 9, 10, 11",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"turfway-park\",9]",
@@ -46068,17 +46466,49 @@
      }
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "finish": [
+      "9",
+      "3",
+      "1"
+     ],
+     "scratches": [
+      "10",
+      "11",
+      "14"
+     ],
+     "starters": 3,
+     "prices": {
+      "win": null,
+      "place": null,
+      "show": null,
+      "tri": {
+       "base": 50,
+       "paid": [
+        38054
+       ],
+       "order": [
+        "9",
+        "3",
+        "1"
+       ]
+      }
+     },
+     "at": "2027-01-02T03:26:28.092Z"
+    }
+   ],
    "firstPost": "2027-01-02T02:55:00.000Z",
-   "post": "2027-01-02T02:55:00.000Z",
-   "checked": "2027-01-02T00:56:01.132Z",
+   "post": "2027-01-02T02:54:00.000Z",
+   "checked": "2027-01-02T03:26:28.092Z",
    "url": "https://turfarchive.com/tracks/turfway-park/2027-01-01/#race-9",
    "surface": "synthetic",
    "note": "Also eligible or main-track only · 13",
-   "reason": "",
+   "reason": "Starter count changed",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Review",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"sam-houston\",7]",
@@ -47028,13 +47458,14 @@
    "results": [],
    "firstPost": "2027-01-02T03:12:00.000Z",
    "post": "2027-01-02T03:12:00.000Z",
-   "checked": "2027-01-02T00:56:00.559Z",
+   "checked": "2027-01-02T03:26:24.599Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-7",
    "surface": "dirt",
    "reason": "",
    "score": null,
-   "state": "Forecast",
-   "blocked": false
+   "state": "Pending",
+   "blocked": false,
+   "closed": true
   },
   {
    "id": "[\"Turf Archive\",\"2027-01-01\",\"sam-houston\",8]",
@@ -47749,7 +48180,7 @@
    "results": [],
    "firstPost": "2027-01-02T03:39:00.000Z",
    "post": "2027-01-02T03:39:00.000Z",
-   "checked": "2027-01-02T00:56:00.561Z",
+   "checked": "2027-01-02T03:26:24.600Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-8",
    "surface": "dirt",
    "reason": "",
@@ -48627,7 +49058,7 @@
    "results": [],
    "firstPost": "2027-01-02T04:06:00.000Z",
    "post": "2027-01-02T04:06:00.000Z",
-   "checked": "2027-01-02T00:56:00.561Z",
+   "checked": "2027-01-02T03:26:24.604Z",
    "url": "https://turfarchive.com/tracks/sam-houston/2027-01-01/#race-9",
    "surface": "turf",
    "note": "Also eligible or main-track only · 10, 11, 12",
