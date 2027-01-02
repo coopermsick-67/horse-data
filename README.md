@@ -1,6 +1,6 @@
 # MAC Equine · Daily journal
 [2027-01-02](days/2027-01-02.md) · [2027-01-01](days/2027-01-01.md)
-Forecast feed checked 2027-01-02T08:28:50.654Z UTC · 16/16 track cards · 150 races read.
+Forecast feed checked 2027-01-02T11:26:04.232Z UTC · 16/16 track cards · 150 races read.
 Public cards only. TwinSpires availability unconfirmed.
 [Windows setup and grading rules](https://github.com/coopermsick-67/horse-data/tree/main#readme)
 
@@ -48,7 +48,7 @@ All uses each model’s closed tickets. AC includes only full tickets on identic
 
 #### Model C research checks
 
-629 of 629 boards have frozen checks. 297 of 629 eligible first picks differ from prices alone. 157 have equal leading prices.
+629 of 629 boards have frozen checks. 284 of 629 eligible first picks differ from prices alone. 157 have equal leading prices.
 These checks compare the same fully settled races. Price uses lower program numbers for ties, form tie uses C scores only at equal prices, and reverse favors higher numbers. No check replaces a live selection.
 
 |Scenario|Active per rule|C net|Price net|Form tie net|Reverse net|C ex largest|C net range omitting one track|
